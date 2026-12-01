@@ -1,0 +1,51 @@
+{
+  "sourceCommit": "164df040dddffbb0859bb9853ea4ccc1c1341b01",
+  "launcher": {
+    "exitCode": 1,
+    "output": "ERROR: These scripts are for Linux on a 64-bit Intel / AMD processor (x86_64);\nthis is Darwin on arm64. On Windows use the .bat files."
+  },
+  "hubMode": "Official ASGI app with real adapters, temporary project store and no background installer",
+  "cases": [
+    {
+      "input": "hero.png",
+      "sha256": "3cf6495f6e8fcbb299f27845f33702bda4cd5e862b3142caf08add91aedb2075",
+      "bytes": 1573906,
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "uploadHttp": 200,
+      "downloadHttp": 200,
+      "downloadSha256": "3cf6495f6e8fcbb299f27845f33702bda4cd5e862b3142caf08add91aedb2075",
+      "chosenImage": "images/upload_001.png",
+      "jobHttp": 409,
+      "jobDetail": "No NVIDIA GPU was found. Pixal3D needs an NVIDIA GTX 1060 or newer.",
+      "glbGenerated": false
+    },
+    {
+      "input": "hero-tpose-front-v2.png",
+      "sha256": "9cfaa29b43e87d33f8fd60879d80094e69dd5e20bc2daa9b370c732272b91f91",
+      "bytes": 1375563,
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "uploadHttp": 200,
+      "downloadHttp": 200,
+      "downloadSha256": "9cfaa29b43e87d33f8fd60879d80094e69dd5e20bc2daa9b370c732272b91f91",
+      "chosenImage": "images/upload_001.png",
+      "jobHttp": 409,
+      "jobDetail": "No NVIDIA GPU was found. Pixal3D needs an NVIDIA GTX 1060 or newer.",
+      "glbGenerated": false
+    }
+  ],
+  "hub": {
+    "http": 200,
+    "version": "1.0.3",
+    "gpu": null,
+    "pixal3d": "unsupported"
+  },
+  "queuedJobs": 0
+}
