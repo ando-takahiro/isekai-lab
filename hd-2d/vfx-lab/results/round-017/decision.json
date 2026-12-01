@@ -1,0 +1,25 @@
+{
+  "round": "round-017",
+  "build": "720e264faa68",
+  "renderSourceHash": "8762b802b9c231590ddaba6611bf8f25fd74e42762bc9dd35475f368ec675147",
+  "decision": "Adopt as the requested cleanup draft after parent native frame review; user evaluation pending.",
+  "observation": "実画面の0.76秒では首や接点の小さな折れ線が見え、0.88秒には肩・腕・足元に分かれた短いジグザグが見えます。身体を縦につなぐ白い配線はなく、0.98秒には周囲の火花と折れ線も消えます。点状の火花は小さく控えめで、主役の枝分かれ落雷を邪魔しません。",
+  "limits": "主役の雷路は前版の固定形状を維持しています。音、焼け、任意の敵表面への追従は対象外です。実機スマートフォンのGPU性能は未計測です。",
+  "checks": {
+    "round": "round-017",
+    "baseline": "round-016",
+    "unchangedRecipes": 15,
+    "imagesExactlyMatched": 252,
+    "fireCapturesExactlyMatched": 31,
+    "iceCapturesExactlyMatched": 29,
+    "lightning": {
+      "main": 0.735,
+      "gap": 0.82,
+      "restrike": 0.85,
+      "localScatterClears": 0.98,
+      "cleanup": 2.25
+    },
+    "passed": true,
+    "limit": "Structural and pixel-preservation checks do not certify art quality or GPU performance."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "round": "round-017",
+  "baseline": "round-016",
+  "unchangedRecipes": 15,
+  "imagesExactlyMatched": 252,
+  "fireCapturesExactlyMatched": 31,
+  "iceCapturesExactlyMatched": 29,
+  "lightning": {
+    "main": 0.735,
+    "gap": 0.82,
+    "restrike": 0.85,
+    "localScatterClears": 0.98,
+    "cleanup": 2.25
+  },
+  "passed": true,
+  "limit": "Structural and pixel-preservation checks do not certify art quality or GPU performance."
+}

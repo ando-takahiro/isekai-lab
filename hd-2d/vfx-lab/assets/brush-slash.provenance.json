@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "path": "brush-slash.png",
+  "origin": "Original AI-generated asset",
+  "tool": "Built-in image_gen.imagegen",
+  "createdOn": "2026-11-28",
+  "prompt": "Use case: stylized-concept. Asset type: transparent game VFX texture, one hand-painted stylized crescent slash mask for a 3D RPG. A single sweeping C-shaped ivory-white ink arc on actual transparent background, open on the right, broad strong crescent center with narrow elegant sharp tapered endpoints top-right and bottom-right, dynamic calligraphic Japanese animation effect silhouette. Only ONE connected main arc with a few detached expressive bristle streaks following the same direction, rough hand-painted inner edge and crisp sculpted outer cutting edge. Bold large readable shape, opaque white ink with very subtle pale grey brush texture inside the stroke. Centered square canvas, whole arc comfortably within central 75 percent, all other space completely transparent including the hollow middle and opening. No circle sigil, no glyphs, no letters, no weapon, no character, no paper, no scene, no glow, no bloom, no drop shadow, no colored background, no black background, no checkerboard. Flat orthographic 2D texture for emission and alpha mask; lighting/color will be added by game shader.",
+  "referenceImages": [],
+  "transparentBackgroundRequested": true,
+  "usage": "Artistic crescent alpha texture for comparison against analytic 3D ribbon geometry.",
+  "observedLimitations": [
+    "The bitmap is a single painted arc, so its shape is tied to a plane; verify camera angle and alpha sorting in 3D.",
+    "Fine bristles can disappear at small sizes."
+  ],
+  "licensingNote": "Generated for this project; no third-party reference artwork supplied. Not classified as CC0.",
+  "sha256": "f73777596709060823fd2f574c0df4112361cba1c931d8568370b440419c2891"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "arcane-ink.png",
+      "sha256": "e44533700646b030c04260abfafc07a1c5cae0675a3e0975fd499256f81b8a58",
+      "provenance": "arcane-ink.provenance.json"
+    },
+    {
+      "path": "brush-slash.png",
+      "sha256": "f73777596709060823fd2f574c0df4112361cba1c931d8568370b440419c2891",
+      "provenance": "brush-slash.provenance.json"
+    },
+    {
+      "path": "fire-sheet.png",
+      "sha256": "205a5f8c9631a70a4c44ff5ffed426dc14e745213ff931cd724b40fd1d1f12b0",
+      "provenance": "fire-sheet.provenance.json"
+    }
+  ]
+}

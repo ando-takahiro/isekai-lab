@@ -1,0 +1,26 @@
+{
+  "round": "round-018",
+  "build": "de62188a2457",
+  "renderSourceHash": "8683106275aec55c6ca1eea2fdfad63ded14b399b80af8df0321fcdd42d6a831",
+  "viewerSha256": "e1a04a3bc2efba34516dd58e770fd964462282de0ba59044c2365d8f4784e462",
+  "rootBuild": "passed",
+  "rootTests": "42/42",
+  "rootTypecheck": "passed",
+  "vfxTests": "29/29",
+  "vfxTypecheck": "passed",
+  "geometryVsR17": "lightningChannels function byte-identical",
+  "nativeControls": {
+    "status": "passed",
+    "browser": "Native Brave via cua_repl",
+    "desktop": "New overhead-only controls and R18 link present; .08 shows head-only leader, .175 shows strike without caster/hand effect.",
+    "narrow": "375x645 Desktop emulation; main strike and.42 clear controls changed time/state; wrapped controls fit.",
+    "restored": "1262x645 Fit Desktop, DevTools closed, latest catalog paused on main strike.",
+    "limit": "No new all16 PNG capture or physical phone GPU measurement."
+  },
+  "allRecipePixelRecapture": false,
+  "thumbnail": "R17 peak image retained as historical main-strike thumbnail; no new thumbnail capture",
+  "userDecision": {
+    "status": "accepted",
+    "evidence": "User: 合格。コミット。"
+  }
+}

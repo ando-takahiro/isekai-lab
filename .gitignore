@@ -17,3 +17,6 @@ infra/cloudflare/.env*
 .wrangler/
 .local/
 /tools/__pycache__/
+
+# Rebuilt by npm run vfx:build.
+/hd-2d/vfx-lab/index.html

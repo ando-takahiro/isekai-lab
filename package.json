@@ -28,7 +28,11 @@
     "cf:worker:typecheck": "tsc --project infra/cloudflare/tsconfig.worker.json",
     "cf:terraform:check": "terraform -chdir=infra/cloudflare fmt -check && terraform -chdir=infra/cloudflare validate",
     "cf:check": "npm run build && npm run hd2d:build && npm run typecheck && npm run hd2d:typecheck && npm run hd2d:test && npm run cf:assets && npm run cf:worker:typecheck && node --test infra/cloudflare/worker/*.test.ts infra/cloudflare/scripts/*.test.mjs",
-    "cf:deploy:private": "npm run cf:check && npm run cf:prepare && wrangler deploy --config infra/cloudflare/.generated/wrangler.private.jsonc"
+    "cf:deploy:private": "npm run cf:check && npm run cf:prepare && wrangler deploy --config infra/cloudflare/.generated/wrangler.private.jsonc",
+    "vfx:build": "node hd-2d/vfx-lab/scripts/build.mjs",
+    "vfx:typecheck": "tsc --project hd-2d/vfx-lab/tsconfig.json",
+    "vfx:test": "node --disable-warning=ExperimentalWarning --test hd-2d/vfx-lab/tests/*.test.ts",
+    "vfx:check": "node hd-2d/vfx-lab/scripts/check.mjs"
   },
   "devDependencies": {
     "@babylonjs/core": "9.37.2",

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "path": "arcane-ink.png",
+  "origin": "Original AI-generated asset",
+  "tool": "Built-in image_gen.imagegen",
+  "createdOn": "2026-11-28",
+  "prompt": "Use case: stylized-concept. Asset type: game VFX emissive alpha texture for a 3D RPG magic sigil research experiment. Create ONE exquisite original hand-inked arcane ritual circle, seen perfectly straight from above, centered square composition. Actual transparent background. White and pale ivory ink ONLY, opaque strong uneven brushstroke arcs, intricately interwoven botanical knots, a bold elegant central eight-point star with a hollow center, a ring of unique abstract fantasy glyph marks (no real language), radial ornamental flourishes, asymmetric worn breaks and delicate ink speckles. An intentional large-medium-small hierarchy of line thickness; prominent broad primary rings so design remains readable when small. Beautiful engraved fantasy manuscript artistry, expressive scanned ink texture, high contrast white marks. Entire design within 85% of square with generous fully transparent margin. Flat 2D texture, no perspective, no surface, no paper, no scene, no cast shadows, no baked lighting, no bloom, no glow halo, no color background, no checkerboard, no watermark. Transparent holes between all ink strokes. This will be laid on a plane and glow will be added in engine.",
+  "referenceImages": [],
+  "transparentBackgroundRequested": true,
+  "usage": "Compare an artistic painted sigil texture with analytic/procedural geometry in a 3D magic VFX lab.",
+  "observedLimitations": [
+    "Interior grey tonal regions and irregular outer margins may add a visible plate when mapped to a glowing plane. Evaluate in-engine alpha/luminance masking and low-resolution readability.",
+    "Not a guaranteed exact geometric or glyph construction; the procedural counterpart supplies exact symmetry."
+  ],
+  "licensingNote": "Generated for this project; no third-party reference artwork supplied. Not classified as CC0.",
+  "sha256": "e44533700646b030c04260abfafc07a1c5cae0675a3e0975fd499256f81b8a58"
+}

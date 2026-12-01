@@ -1,0 +1,39 @@
+{
+  "round": "round-018",
+  "status": "specification sent before implementation",
+  "baseline": "round-017",
+  "userRequest": "Remove hand seed; begin directly with lightning from above.",
+  "scope": "lightning-branch only",
+  "remove": [
+    "hand casting arc meshes",
+    "target precharge streamers",
+    "lightning-only caster visibility",
+    "obsolete charge controls/text/state"
+  ],
+  "timeline": {
+    "leader": [
+      0.02,
+      0.14
+    ],
+    "main": [
+      0.16,
+      0.24
+    ],
+    "peak": 0.175,
+    "darkGap": [
+      0.24,
+      0.28
+    ],
+    "restrike": [
+      0.28,
+      0.325
+    ],
+    "clear": 0.42
+  },
+  "preserve": [
+    "main/branch/secondary geometry and material",
+    "R17 localized zigzags and point sparks",
+    "all other15 recipes"
+  ],
+  "verification": "Native PC/375px stage checks, code diff vs frozen R17, existing tests/typecheck/build. This small revision does not recapture all16 recipes or claim new pixel equality."
+}

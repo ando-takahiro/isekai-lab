@@ -1,0 +1,4 @@
+interface:
+  display_name: "RPG魔法エフェクト制作"
+  short_description: "属性の質感と命中の緩急を設計し、実画面で磨く3D魔法エフェクト制作"
+  default_prompt: "$game-magic-vfx で、この魔法の設定と参考との差を整理し、ブラウザで確認できる試作を改善して。"
