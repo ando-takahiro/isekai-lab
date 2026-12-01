@@ -1,0 +1,46 @@
+{
+  "browser": "native Safari",
+  "entry": "hd-2d/character-lab/paint-viewer/index.html",
+  "indexSha256": "da825715d88b73dc8f746838cc83fadf9de19b55e9849f2a5d1d93f621c4acfc",
+  "bytes": 6952002,
+  "observed": [
+    "final local mesh45212faces rendered",
+    "mesh before45270faces rendered",
+    "same315,-30,.55 neck camera with screenLeft half before/after",
+    "right half115.6,-32,.62 shoulder-side before/after",
+    "full45 vertexRGB shown",
+    "camera/half/mode retained through candidate switching",
+    "first Poisson enclosure failure excluded from bundled datasets",
+    "global binary closing roughness rejected"
+  ],
+  "readback": {
+    "glError": 0,
+    "complete": true,
+    "cssSize": [
+      1090,
+      617
+    ],
+    "framebuffer": [
+      1280,
+      725
+    ],
+    "aspectStretch": 1.0006204416531606,
+    "projection": "perspective-w=z",
+    "halfClip": "fragment-world-x",
+    "doubleSided": true,
+    "uncapped": true
+  },
+  "decision": "partial diagnostic only; not art adopted",
+  "visualFindings": [
+    "Local closing visibly narrows small underarm/neck gaps at examined half views",
+    "Broad hair silhouette and upturned tips retained better than failed Poisson",
+    "Thin layers, residual cavities and lumpy surface remain; topology closure is not anatomy correctness",
+    "RGB is provisional smeared vertex transfer; approved AI projection texture has not been transferred"
+  ],
+  "limits": [
+    "Half cuts are artificial uncapped diagnostic cuts",
+    "No exhaustive arbitrary-angle or animation validation",
+    "Before scalar used float32; local after starts float16 preserved cache",
+    "OutsideROI scalar unchanged relative to cached field; global decimation may move outsideROI vertices"
+  ]
+}

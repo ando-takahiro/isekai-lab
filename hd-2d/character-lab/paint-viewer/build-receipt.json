@@ -1,0 +1,41 @@
+{
+  "schema": "isekai.paint-viewer",
+  "version": 1,
+  "default": "default.paint.json",
+  "defaultSha256": "c9f12f3192c80a72b0e2ca5cc5d5fb40b0190913e91ad91991337c8815cf3b0d",
+  "defaultPresetId": "mesh-after",
+  "indexSha256": "da825715d88b73dc8f746838cc83fadf9de19b55e9849f2a5d1d93f621c4acfc",
+  "bytes": 6952002,
+  "catalogSha256": "6bff85fac6e826f7b38432e2c3e2bacb6d969b54745e8bac5047d80aeaa3489f",
+  "datasets": [
+    {
+      "id": "original-gs",
+      "kind": "gs",
+      "sourceSha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+      "data": "original-gs.paint.json",
+      "dataSha256": "ba343cd50b876686d6d88ae3027b3d6256b128de47a33ff542a4f19686910b6c"
+    },
+    {
+      "id": "mesh-before",
+      "kind": "mesh",
+      "sourceSha256": "f44b1bff106341195b89f2fdff877c36a79669ca7cf7dc2e70eeca6b5f6dec26",
+      "data": "mesh-before.mesh.json",
+      "dataSha256": "026ed92cae15e2303f1da95befdc338815ecf27db5b6bd289db3b095541d0b82"
+    },
+    {
+      "id": "mesh-after",
+      "kind": "mesh",
+      "sourceSha256": "23dd0f8befa107f40ff43b9b2648c6955e5bc059dc5cd1bde89fb65328415797",
+      "data": "default.paint.json",
+      "dataSha256": "c9f12f3192c80a72b0e2ca5cc5d5fb40b0190913e91ad91991337c8815cf3b0d"
+    }
+  ],
+  "sourceFiles": {
+    "build_paint_viewer.py": "9ed3f085122a0c3fa2b4c080ac4ed7603695049ad6618bddb94d3b6b86ba9c91",
+    "renderer.js": "8be26b2904977a07395bae3e7d90f1f0e676382a5126c6da24dd1e6388d5efe7",
+    "mesh_renderer.js": "edbcd668ff10e419b6ddd5d613d5cf6564f86d0384d820c63f0884d28a5fa15d",
+    "loader.js": "00f025ae6648a15e75a613732132f47350d8c30479c73d6bf8861514ff9884f5",
+    "outer.template.html": "9adfdeaef4b13210f171557d4fe40906de5be32bd939348c49c106bb01267b93"
+  },
+  "provenance": "Shared offline GS/triangle-mesh viewer; dataset geometry and provenance are separate from visual adoption."
+}

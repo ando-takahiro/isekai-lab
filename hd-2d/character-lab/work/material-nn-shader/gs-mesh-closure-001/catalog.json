@@ -1,0 +1,102 @@
+{
+  "default": "mesh-after",
+  "datasets": [
+    {
+      "id": "original-gs",
+      "kind": "gs",
+      "name": "元の新GS",
+      "source": "hd-2d/character-lab/work/shared-art/master-013/implementation/official-run-001/branch-a-infer/branch-a-flat-inferred.ply",
+      "expectedSha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+      "capeMask": ".local/artifacts/material-anatomy-gs-001/candidates/profile-v4-strong/cape_mask.npy",
+      "note": "元の新GS。マント非表示でメッシュと比較してください。"
+    },
+    {
+      "id": "mesh-before",
+      "name": "メッシュ化直後",
+      "kind": "mesh",
+      "source": ".local/artifacts/material-gs-mesh-001/final-r160-close2/before-main-outward.npz",
+      "expectedSha256": "f44b1bff106341195b89f2fdff877c36a79669ca7cf7dc2e70eeca6b5f6dec26",
+      "note": "マントを分離してGS密度から面を抽出。主要な連結成分を保持。色は元GSからの仮転写で、承認済みの投影ペイントではありません。"
+    },
+    {
+      "id": "mesh-after",
+      "name": "首・肩を局所補修（実験）",
+      "kind": "mesh",
+      "source": ".local/artifacts/material-gs-mesh-001/final-local-close-r3/after-local-close-main-outward.npz",
+      "expectedSha256": "23dd0f8befa107f40ff43b9b2648c6955e5bc059dc5cd1bde89fb65328415797",
+      "note": "首・左右肩の接合部だけを補修した三角形メッシュ。髪・顔の粗さや大きな欠損は要確認。マント分離・仮の頂点色。完成版ではありません。"
+    }
+  ],
+  "viewConfig": {
+    "initialHalf": "all",
+    "initialMode": "shape",
+    "initialCamera": {
+      "yaw": 45,
+      "pitch": 0,
+      "radius": 1.5,
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "initialCapeVisible": false
+  },
+  "focusViews": [
+    {
+      "label": "画面左の脇を拡大",
+      "yaw": 270,
+      "pitch": -25,
+      "radius": 0.62,
+      "target": [
+        -0.17,
+        0.18,
+        0
+      ]
+    },
+    {
+      "label": "画面右の脇を拡大",
+      "yaw": 90,
+      "pitch": -25,
+      "radius": 0.62,
+      "target": [
+        0.17,
+        0.18,
+        0
+      ]
+    },
+    {
+      "label": "首の下を拡大",
+      "yaw": 315,
+      "pitch": -30,
+      "radius": 0.55,
+      "target": [
+        0,
+        0.265,
+        0
+      ]
+    },
+    {
+      "label": "背中側から確認",
+      "yaw": 180,
+      "pitch": -15,
+      "radius": 1.0,
+      "target": [
+        0,
+        0.12,
+        0
+      ]
+    },
+    {
+      "label": "正面の上半身",
+      "yaw": 0,
+      "pitch": 0,
+      "radius": 1.0,
+      "target": [
+        0,
+        0.18,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "isekai.gs-mesh-repair-status-v1",
+  "experiment": "material-gs-mesh-001",
+  "state": "complete_partial_not_adopted",
+  "source": {
+    "path": "hd-2d/character-lab/work/shared-art/master-013/implementation/official-run-001/branch-a-infer/branch-a-flat-inferred.ply",
+    "sha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+    "rows": 33511,
+    "unchanged": true
+  },
+  "runtime": {
+    "path": ".local/character-master/mesh-repair",
+    "isolated": true,
+    "packages": {"open3d":"0.20.0","numpy":"2.4.6","scipy":"1.17.1","trimesh":"4.9.0","scikit-image":"0.25.2"}
+  },
+  "capeOwnership": {
+    "mask": ".local/artifacts/material-anatomy-gs-001/candidates/profile-v4-strong/cape_mask.npy",
+    "rows": 8447,
+    "qualification": "Approximate audited cape ownership; scarf remains body-side; cape mesh was not merged into the body reconstruction."
+  },
+  "finalComparison": {
+    "before": {
+      "method": "anisotropic Gaussian scalar occupancy, smoothing sigma .55 voxel, Marching Cubes level .10, largest connected component, outward winding",
+      "npz": ".local/artifacts/material-gs-mesh-001/final-r160-close2/before-main-outward.npz",
+      "npzSha256": "f44b1bff106341195b89f2fdff877c36a79669ca7cf7dc2e70eeca6b5f6dec26",
+      "plySha256": "03032a47e856f1946692133b31892a2dd5b9bf5f92a5b508b6870e2105330f4b",
+      "vertices": 22603,
+      "faces": 45270,
+      "topology": {"boundaryEdges":0,"nonManifoldEdges":0,"components":1,"watertight":true,"area":2.0190947049714882,"signedVolume":0.046595898982008506},
+      "sourceFit": {"mean":0.01417511235922575,"median":0.011724629439413548,"p95":0.02986321412026882,"max":0.1359529197216034},
+      "discardedDisconnectedFaces": 2730
+    },
+    "after": {
+      "method": "local radius-3 voxel morphological closing in explicit neck/shoulder ROIs, local scalar smoothing, Marching Cubes, same largest-component/outward policy",
+      "npz": ".local/artifacts/material-gs-mesh-001/final-local-close-r3/after-local-close-main-outward.npz",
+      "npzSha256": "23dd0f8befa107f40ff43b9b2648c6955e5bc059dc5cd1bde89fb65328415797",
+      "plySha256": "a15b4e9ef22034dc4678481ec2928d9ba62892af9f39871d1ab5c87ba13c07fb",
+      "vertices": 22594,
+      "faces": 45212,
+      "topology": {"boundaryEdges":0,"nonManifoldEdges":0,"components":1,"watertight":true,"area":1.952576013053445,"signedVolume":0.04758150332128094},
+      "sourceFit": {"mean":0.01456682849675417,"median":0.011907522566616535,"p95":0.03109733946621418,"max":0.13590942323207855},
+      "changedVoxels": 2838,
+      "outsideRoiScalarChanged": 0,
+      "worldClosingRadius": 0.021027417853474617,
+      "discardedDisconnectedFaces": 2788
+    },
+    "decision": "partial diagnostic only; not art-adoptable",
+    "visualFinding": "MC retains the T-pose, boots and broad hair silhouette substantially better than Poisson, but face/neck are thin or blurred, shoulders and hair remain lumpy, and the underarm defect is not convincingly reconstructed. Local closing is bounded but does not establish correct hidden anatomy."
+  },
+  "failedCandidates": [
+    {"id":"poisson-d7-cape-off","reason":"PCA/MST normals generated large enclosing sheets and bowls; face and body collapsed despite low median point distance."},
+    {"id":"poisson-d7-covnorm-cape-off","reason":"Covariance/skeleton normals removed sheets but produced boiled, blobby face, hair and torso."},
+    {"id":"gaussian-mc-r160-close2-global-after","reason":"Global binary closing reduced components 26 to 10 but re-extraction made the surface visibly rougher; already-watertight baseline means this was cavity/tunnel closing, not boundary-edge filling."}
+  ],
+  "evidence": {
+    "poissonFailureContact": ".local/artifacts/material-gs-mesh-001/candidates/poisson-d7-cape-off/first-mesh-clay-contact-8bit.png",
+    "covariancePoissonContact": ".local/artifacts/material-gs-mesh-001/candidates/poisson-d7-covnorm-cape-off/mesh-clay-contact-8bit.png",
+    "mcBeforeContact": ".local/artifacts/material-gs-mesh-001/candidates/gaussian-mc-r160-close2/before-clay-contact-8bit.png",
+    "untrimmedPoissonPreserved": true,
+    "float16FieldQualification": "Local repair begins from the preserved float16 scalar-field cache rather than rerasterizing the original float32 occupancy."
+  },
+  "commands": {
+    "extract": ".local/character-master/mesh-repair/bin/python hd-2d/character-lab/tools/material-nn-shader/gs_mesh_repair/gaussian_mc.py --source <source> --cape-mask <mask> --output <output> --resolution 160 --level .10 --closing-radius 2 --target-faces 48000",
+    "localRepair": ".local/character-master/mesh-repair/bin/python hd-2d/character-lab/tools/material-nn-shader/gs_mesh_repair/local_close_mc.py --source <source> --cape-mask <mask> --field <occupancy-field.npz> --output <output> --radius 3 --target-faces 48000",
+    "test": ".local/character-master/mesh-repair/bin/python -m unittest -v hd-2d/character-lab/tools/material-nn-shader/gs_mesh_repair/test_mesh_repair.py"
+  },
+  "validation": {"tests":4,"passed":4,"checks":["frozen input SHA and row count","NPZ dtype/shape/finiteness/color/normal/boundary contracts","Open3D fill_holes topology fixture","local scalar change confined to ROI"]},
+  "limits": [
+    "The before MC mesh is already topologically watertight; watertightness does not prove that GS neck/armpit cavities were anatomically filled.",
+    "Largest-component filtering is symmetric before/after but discarded islands may include valid fine hair or accessory detail as well as debris.",
+    "Nearest local source-color transfer is inspectable vertex color, not UV texture recovery, and can blur across adjacent material layers.",
+    "No mesh primitive mannequin replacement, failed GS repair input, CUDA LGM conversion, or runtime mesh dependency was used."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "isekai.gaussian-mc-final-v1",
+  "sourceSha256": "400642e53662f8e99082d21cb04c6e9a0a189ae8ec58d62bbc082e2c8ab7de1a",
+  "before": {
+    "input": ".local/artifacts/material-gs-mesh-001/candidates/gaussian-mc-r160-close2/before-gaussian-mc.npz",
+    "inputComponents": 26,
+    "discardedFaces": 2730,
+    "flippedOutward": true,
+    "output": {
+      "vertices": 22603,
+      "faces": 45270,
+      "npzSha256": "f44b1bff106341195b89f2fdff877c36a79669ca7cf7dc2e70eeca6b5f6dec26",
+      "plySha256": "03032a47e856f1946692133b31892a2dd5b9bf5f92a5b508b6870e2105330f4b"
+    },
+    "metrics": {
+      "vertices": 22603,
+      "faces": 45270,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "components": 1,
+      "watertight": true,
+      "area": 2.0190947049714882,
+      "signedVolume": 0.046595898982008506,
+      "sourceFitDistance": {
+        "mean": 0.01417511235922575,
+        "median": 0.011724629439413548,
+        "p95": 0.02986321412026882,
+        "max": 0.1359529197216034
+      }
+    }
+  },
+  "after": {
+    "input": ".local/artifacts/material-gs-mesh-001/candidates/gaussian-mc-r160-close2/after-bounded-closing-mc.npz",
+    "inputComponents": 10,
+    "discardedFaces": 1550,
+    "flippedOutward": true,
+    "output": {
+      "vertices": 23175,
+      "faces": 46450,
+      "npzSha256": "8ec6dac2e08afcecf331e2e41b58f2a6d4375c354a8b8da3003ad90b19a72792",
+      "plySha256": "73631012385d80799e3dd30d258c41f38cea126d3980016514ab0cc72f931182"
+    },
+    "metrics": {
+      "vertices": 23175,
+      "faces": 46450,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "components": 1,
+      "watertight": true,
+      "area": 1.9651339592123134,
+      "signedVolume": 0.047944574736671484,
+      "sourceFitDistance": {
+        "mean": 0.01409559790045023,
+        "median": 0.011008499190211296,
+        "p95": 0.03304985165596008,
+        "max": 0.1336822360754013
+      }
+    }
+  },
+  "qualification": "Largest connected actual MC component only; disconnected GS occupancy debris removed; negative winding flipped with geometry unchanged."
+}

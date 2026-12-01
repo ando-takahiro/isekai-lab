@@ -1,0 +1,78 @@
+{
+  "state": "closed_at_user_request",
+  "date": "2026-11-29",
+  "report": "docs/character-gs-mesh-repair-2026-11-29.md",
+  "experiment": "gs-mesh-001",
+  "adopted": false,
+  "automaticLoop": "stopped",
+  "originalEvidenceImmutable": true,
+  "viewer": "hd-2d/character-lab/paint-viewer/index.html",
+  "viewerSha256": "da825715d88b73dc8f746838cc83fadf9de19b55e9849f2a5d1d93f621c4acfc",
+  "copies": [
+    {
+      "source": ".local/artifacts/material-gs-mesh-review-001/checks.json",
+      "snapshot": "evidence/checks.json",
+      "sha256": "1f955c096b01530157dae47d63f0b27b4d15ef6d502acc130964f9b5500570e4"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-review-001/final-parent-review.json",
+      "snapshot": "evidence/final-parent-review.json",
+      "sha256": "c9e62c5f11e25ec872147c22ab3174720867c93920559fc09667793741adcbd2"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-001/final-local-close-r3/receipt.json",
+      "snapshot": "evidence/local-repair-receipt.json",
+      "sha256": "5724b69816acf35129c92540501e3aed020e7a3ee0c4164d4f5a1b0a32669f2f"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-001/final-r160-close2/receipt.json",
+      "snapshot": "evidence/mesh-finalization-receipt.json",
+      "sha256": "6c3ac8d5dfc621348ee618a2df695b83be2c9858c44037eabf406b51f602f1c8"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-review-001/catalog.json",
+      "snapshot": "catalog.json",
+      "sha256": "6bff85fac6e826f7b38432e2c3e2bacb6d969b54745e8bac5047d80aeaa3489f"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-001/candidates/poisson-d7-cape-off/first-mesh-clay-contact-8bit.png",
+      "snapshot": "images/poisson-failure.png",
+      "sha256": "2521bcc14ade97322349ca29f2d65ef31a24549c588f140d22288702ac381a5f"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-001/candidates/poisson-d7-covnorm-cape-off/mesh-clay-contact-8bit.png",
+      "snapshot": "images/covnorm-poisson-failure.png",
+      "sha256": "2adc86e294e557b5b0ca765d3abecc3d53cc7de424a695c597385201f86d246b"
+    },
+    {
+      "source": ".local/artifacts/material-gs-mesh-001/candidates/gaussian-mc-r160-close2/before-clay-contact-8bit.png",
+      "snapshot": "images/mc-before.png",
+      "sha256": "3a1248c7a11efa268148ef1c601cb0dda2fc5f123fad2baaa68ff895cf0414f3"
+    }
+  ],
+  "priorBackupRegistrySnapshot": [
+    {
+      "completed": "2026-11-29",
+      "source": "hd-2d/character-lab/work/material-nn-shader/gs-mesh-001",
+      "state": "pending"
+    },
+    {
+      "completed": "2026-11-29",
+      "source": ".local/artifacts/material-gs-mesh-001",
+      "state": "pending"
+    },
+    {
+      "completed": "2026-11-29",
+      "source": ".local/artifacts/material-gs-mesh-review-001",
+      "state": "pending"
+    }
+  ],
+  "replay": "Committed standalone HTML plus3 current portable payloads. Original GS, cape mask, selected NPZ, scalar field and intermediate images require local originals or experiment archive restoration for a full rerun.",
+  "nextAction": "No further experiments in this closing task; resume only on a new user request.",
+  "corrections": [
+    {
+      "record": "gs-mesh-001/status.json finalComparison.after.changedVoxels",
+      "interpretation": "2838 is addedVoxels before local smoothing, not total changed scalar voxels. Frozen experiment status is preserved; report and local-repair receipt use the precise added-occupancy meaning."
+    }
+  ]
+}

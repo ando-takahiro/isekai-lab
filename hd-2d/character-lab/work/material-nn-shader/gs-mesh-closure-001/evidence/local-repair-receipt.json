@@ -1,0 +1,55 @@
+{
+  "schema": "isekai.local-close-mc-v1",
+  "inputField": ".local/artifacts/material-gs-mesh-001/candidates/gaussian-mc-r160-close2/occupancy-field.npz",
+  "parameters": {
+    "radiusVoxels": 3,
+    "worldRadius": 0.021027417853474617,
+    "smoothingSigmaVoxels": 0.65,
+    "neckROI": {
+      "absXMax": 0.09,
+      "y": [
+        0.19,
+        0.315
+      ],
+      "absZMax": 0.11
+    },
+    "shoulderROI": {
+      "absX": [
+        0.055,
+        0.19
+      ],
+      "y": [
+        0.075,
+        0.255
+      ],
+      "absZMax": 0.115
+    }
+  },
+  "addedVoxels": 2838,
+  "outsideRoiScalarChanged": 0,
+  "inputComponents": 27,
+  "discardedFaces": 2788,
+  "output": {
+    "vertices": 22594,
+    "faces": 45212,
+    "npzSha256": "23dd0f8befa107f40ff43b9b2648c6955e5bc059dc5cd1bde89fb65328415797",
+    "plySha256": "a15b4e9ef22034dc4678481ec2928d9ba62892af9f39871d1ab5c87ba13c07fb"
+  },
+  "metrics": {
+    "vertices": 22594,
+    "faces": 45212,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "components": 1,
+    "watertight": true,
+    "area": 1.952576013053445,
+    "signedVolume": 0.04758150332128094,
+    "sourceFitDistance": {
+      "mean": 0.01456682849675417,
+      "median": 0.011907522566616535,
+      "p95": 0.03109733946621418,
+      "max": 0.13590942323207855
+    }
+  },
+  "qualification": "Only scalar-field voxels in explicit neck/shoulder ROIs receive binary closing; final surface is smoothed MC, not boundary-edge triangulation. Global decimation means output vertices are not identity-preserved outside the ROI. The preserved scalar field cache is float16, so local repair starts from its quantized values rather than rerasterizing float32 GS occupancy."
+}

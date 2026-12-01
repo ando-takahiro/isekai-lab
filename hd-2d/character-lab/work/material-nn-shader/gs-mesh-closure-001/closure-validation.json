@@ -1,0 +1,23 @@
+{
+  "state": "passed",
+  "date": "2026-11-29",
+  "closureChecks": {
+    "build": "passed",
+    "rootTests": 42,
+    "typecheck": "passed",
+    "viewerTests": 6,
+    "meshTests": 4,
+    "meshExportCatalog": "passed"
+  },
+  "previousVisualReview": "evidence/final-parent-review.json",
+  "reportLinks": "all local targets exist",
+  "largeFiles": "no selected file >=10MiB",
+  "proseReview": {
+    "result": "parent reviewed claims and clarity; addedVoxels is not total changed voxels; third preset is originalGS",
+    "optionalJapaneseSkills": "japanese-tech-writing and yomiyasu unavailable; manual review used"
+  },
+  "notes": [
+    "No new geometry experiment or browser regeneration during closure. Prior reviewed standalone viewer bytes preserved.",
+    "Full mesh rerun requires archived input and isolated packages; standalone comparison needs only browser."
+  ]
+}

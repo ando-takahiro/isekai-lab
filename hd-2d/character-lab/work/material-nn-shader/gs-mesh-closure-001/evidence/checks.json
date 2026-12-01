@@ -1,0 +1,22 @@
+{
+  "root": {
+    "npm run build": "passed",
+    "npm test": "passed42/42",
+    "npm run typecheck": "passed"
+  },
+  "targeted": {
+    "paint-viewer-contract.test.mjs": "passed including malformed mesh and GS\u2192mesh\u2192GS",
+    "mesh-renderer.test.mjs": "passed3/3",
+    "repair-controls.test.mjs": "passed",
+    "point-count-selection.test.mjs": "passed",
+    "test_mesh_export.py": "passed including Float32 overflow/collapse and catalog provenance",
+    "test_paint_viewer.py": "passed",
+    "test_projection_regression.py": "passed3/3",
+    "test_mesh_repair.py": "worker passed4/4: immutability, geometry/topology, established fill fixture, ROI boundedness"
+  },
+  "notes": [
+    "Existing GS shader unchanged this turn",
+    "Native Safari runtime QA in viewer-runtime-qa.json",
+    "Tests do not establish art quality or anatomical correctness"
+  ]
+}

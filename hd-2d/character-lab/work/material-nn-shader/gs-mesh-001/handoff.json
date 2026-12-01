@@ -1,0 +1,22 @@
+{
+  "state": "complete_bounded_mesh_experiment_partial_not_adopted",
+  "viewer": "hd-2d/character-lab/paint-viewer/index.html",
+  "buildReceipt": "hd-2d/character-lab/paint-viewer/build-receipt.json",
+  "indexSha256": "da825715d88b73dc8f746838cc83fadf9de19b55e9849f2a5d1d93f621c4acfc",
+  "pipelineStatus": "hd-2d/character-lab/work/material-nn-shader/gs-mesh-001/status.json",
+  "catalog": ".local/artifacts/material-gs-mesh-review-001/catalog.json",
+  "parentReview": ".local/artifacts/material-gs-mesh-review-001/final-parent-review.json",
+  "checks": ".local/artifacts/material-gs-mesh-review-001/checks.json",
+  "before": ".local/artifacts/material-gs-mesh-001/final-r160-close2/before-main-outward.npz",
+  "after": ".local/artifacts/material-gs-mesh-001/final-local-close-r3/after-local-close-main-outward.npz",
+  "afterMeshPLY": ".local/artifacts/material-gs-mesh-001/final-local-close-r3/after-local-close-main-outward.ply",
+  "nextDecision": "Review actual geometry and remaining cavities before texture repaint or another reconstruction approach; no automatic loop or symmetric mannequin phase started",
+  "backup": {
+    "state": "registration_pending",
+    "paths": [
+      "hd-2d/character-lab/work/material-nn-shader/gs-mesh-001",
+      ".local/artifacts/material-gs-mesh-001",
+      ".local/artifacts/material-gs-mesh-review-001"
+    ]
+  }
+}
