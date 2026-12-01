@@ -1,0 +1,11 @@
+{
+ "date":"2026-11-28",
+ "queries":["マーチングスクエア 地形 生成 輪郭","セル 地形 生成 滑らか 境界 マーチングスクエア"],
+ "sources":[
+  {"url":"https://nature-architects.com/blog/2424/","creator":"Nature Architects","observation":"Demonstrates turning pixel-field boundaries into smooth shapes with marching squares and discusses meaningful scalar fields.","adaptation":"Interpret mask adjacency as a scalar design field, reconstruct coherent boundaries before generating cliff walls.","decision":"selected technical approach; actual terrain results still require evaluation"},
+  {"url":"https://catlikecoding.com/unity/tutorials/marching-squares/","observation":"Author's editable-grid triangulation tutorial.","adaptation":"Shared edge crossings and topology-aware triangulation, adapted to TypeScript and layered corner-height fields.","decision":"technical reference only; no Unity dependencies or source assets bundled"},
+  {"url":"https://blog.oimo.io/2025/01/09/drops/","observation":"Author notes low-resolution field extraction can still expose grid boundaries.","adaptation":"Do not treat switching extraction algorithms as automatic success; inspect actual normal and silhouette views.","decision":"retain as failure criterion"}
+ ],
+ "selectedHypothesis":"Continuous region boundary and physical-length normal smoothing should reduce cell-column patterns; authored regional height terraces control the large silhouette.",
+ "scope":"Geometry only; no texture or lighting changes."
+}

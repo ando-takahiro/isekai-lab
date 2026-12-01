@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "selected": "ellipsoids-ravine",
+  "decision": "Adopt for the geometry study. Overall art resemblance remains open.",
+  "baselineCommit": "cbbd373",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "baselineMaterialUnchanged": true,
+  "validatedMap": {
+    "status": "passed",
+    "inputSha256": "f75b37503d4eee3fbf910b1eef3bdd74af25ef228a365fad72ce5577dc53a91e",
+    "stats": {
+      "vertices": 528248,
+      "triangles": 856758,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "compileSeconds": 92.450486375,
+    "minBoundaryClearance": [
+      5.612346702771017,
+      5.301303902188803,
+      5.606191535923827
+    ],
+    "roofCutLimit": 14.1,
+    "minDesignRoofThickness": 6.9,
+    "scope": "In-bounds physical scene, frozen input controls, and clearance to the modeled outer boundary."
+  },
+  "capture": {
+    "status": "passed",
+    "variant": "ellipsoids-ravine",
+    "inputSha256": "f75b37503d4eee3fbf910b1eef3bdd74af25ef228a365fad72ce5577dc53a91e",
+    "htmlSha256": "59ec1981fd79ed72aa7bb6ab6424a204ba080936cc28d98fcd71108efe14e164",
+    "errors": [],
+    "blockedNetwork": [],
+    "views": [
+      {
+        "file": "landscape-material.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "484639843edc0d019ea2066f0f541ed87cd9ae6338cb67d25d7108a818335639"
+      },
+      {
+        "file": "landscape-clay.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "67e51de004851d480b56052fa479dd11a089d0ab58340a93472de9ddbc9af023"
+      },
+      {
+        "file": "portrait-material.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "139baa0d3b5fde21918354f7ebd78b9e8b83ccad6d98e42cdac21e1e698e7407"
+      },
+      {
+        "file": "portrait-clay.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "1da312c1b2ae9eed48bac2f55bd158eca71555e3bf1eeb1b7f67b0bf7f1d2c29"
+      }
+    ],
+    "readySeconds": 75.148673958,
+    "scene": {
+      "stats": {
+        "vertices": 528248,
+        "triangles": 856758,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "appearanceErrors": [],
+      "cutaway": false,
+      "section": false,
+      "resources": {
+        "meshes": 1117,
+        "materials": 21,
+        "geometries": 1117,
+        "textures": 12
+      },
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    }
+  },
+  "viewsCovered": 4,
+  "viewObstructions": 0,
+  "walkSamples": 969,
+  "walkErrors": 0,
+  "mesh": {
+    "connectedComponents": 1,
+    "openEdges": 0,
+    "nonmanifoldEdges": 0,
+    "degenerateTriangles": 0
+  },
+  "priorTrials": [
+    {
+      "variant": "wedge",
+      "decision": "reject",
+      "reason": "Large planar upper rim and separate rock island"
+    },
+    {
+      "variant": "ellipsoids",
+      "decision": "defer",
+      "reason": "More natural upper arc, continuous-looking floor and separate rock island"
+    }
+  ],
+  "checks": {
+    "rootBuild": "passed",
+    "rootTypes": "passed",
+    "rootTests": 42,
+    "hdBuild": "passed",
+    "hdTypes": "passed",
+    "hdTests": 65,
+    "terrainTypes": "passed",
+    "terrainTests": 59
+  }
+}

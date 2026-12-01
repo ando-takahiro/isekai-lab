@@ -1,0 +1,140 @@
+{
+  "measuredFrom": "buildContourSurface boundary -> planSelectiveBoundarySections",
+  "layers": [
+    {
+      "id": "01-near-eroded-bank",
+      "events": 0,
+      "maxEvents": 1,
+      "supportLength": 0,
+      "contourLength": 53.452130262338756,
+      "supportRatio": 0,
+      "coverage": 0,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 53.45213026233866,
+        "longestLength": 53.45213026233866
+      }
+    },
+    {
+      "id": "02-continuous-walking-shelf",
+      "events": 0,
+      "maxEvents": 1,
+      "supportLength": 0,
+      "contourLength": 55.35939974897335,
+      "supportRatio": 0,
+      "coverage": 0,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 55.359399748973416,
+        "longestLength": 55.359399748973416
+      }
+    },
+    {
+      "id": "04-left-enclosure",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 5.815380661809241,
+      "contourLength": 26.433548462769327,
+      "supportRatio": 0.2199999999999996,
+      "coverage": 0.22,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 26.43354846276921,
+        "longestLength": 26.43354846276921
+      }
+    },
+    {
+      "id": "04b-left-upper-ridge",
+      "events": 1,
+      "maxEvents": 1,
+      "supportLength": 2.799999999999997,
+      "contourLength": 20.6300148006785,
+      "supportRatio": 0.13572457543306796,
+      "coverage": 0.14,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 20.6300148006784,
+        "longestLength": 20.6300148006784
+      }
+    },
+    {
+      "id": "05-receding-left-shelf",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 4.388966166256844,
+      "contourLength": 19.949846210258382,
+      "supportRatio": 0.21999999999999997,
+      "coverage": 0.22,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 19.94984621025839,
+        "longestLength": 19.94984621025839
+      }
+    },
+    {
+      "id": "06-right-wall-mass",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 5.897354583356639,
+      "contourLength": 26.806157197075557,
+      "supportRatio": 0.22000000000000064,
+      "coverage": 0.22,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 26.806157197075635,
+        "longestLength": 26.806157197075635
+      }
+    },
+    {
+      "id": "06b-right-upper-ridge",
+      "events": 1,
+      "maxEvents": 1,
+      "supportLength": 2.7032486025697953,
+      "contourLength": 19.30891858978426,
+      "supportRatio": 0.13999999999999996,
+      "coverage": 0.14,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 19.308918589784255,
+        "longestLength": 19.308918589784255
+      }
+    },
+    {
+      "id": "07-right-middle-shelf",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 4.389591906775241,
+      "contourLength": 19.95269048534197,
+      "supportRatio": 0.22000000000000036,
+      "coverage": 0.22,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 19.952690485342,
+        "longestLength": 19.952690485342
+      }
+    },
+    {
+      "id": "08-distant-recess",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 4.121375084714952,
+      "contourLength": 18.733523112340684,
+      "supportRatio": 0.22000000000000008,
+      "coverage": 0.22,
+      "loops": {
+        "count": 1,
+        "closed": 1,
+        "shortestLength": 18.73352311234066,
+        "longestLength": 18.73352311234066
+      }
+    }
+  ]
+}

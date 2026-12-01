@@ -1,0 +1,15 @@
+{
+  "purpose": "Reproduce the established cave from its saved upstream source and isolate one editable, grid-derived bank in a separate fixture.",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "shapeParentSha256": "f75b37503d4eee3fbf910b1eef3bdd74af25ef228a365fad72ce5577dc53a91e",
+  "shapeSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "vegetation": "cave-understory-v4",
+  "lightingReference": "../cave-lighting-02/validation.json",
+  "conditions": "Use target-17 fault-clean, target-21 vegetation, and lighting-02 contrast at fixed native Metal camera views. Use a separate finite grid fixture for the edited bank; preserve all existing sources and artifact directories.",
+  "checks": [
+    "Regenerate target-17 input from target-16 using its existing author script. Compare its bytes with the retained target-17 source, including walkways, view cores, and ceiling inputs.",
+    "Compile the same regenerated cave in Node and the standalone Chrome viewer. Compare compiled scene digests, the HTML hash, and fixed shots against retained references.",
+    "Generate the same finite grid fixture twice and compare map and compiled scene digests. Edit one bank tile and check locality, walk support, and water invariants. Capture both shapes with the same camera and clay/material settings.",
+    "Preserve the prior input, validation, screenshots, and local viewer bytes. Save only new results in the replay output directory."
+  ]
+}

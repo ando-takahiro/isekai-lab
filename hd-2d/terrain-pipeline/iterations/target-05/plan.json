@@ -1,0 +1,11 @@
+{
+ "hypothesis":"自動で外周イベントを選ぶ調整を止め、接続した岩塊の輪郭・大きな面の傾斜・領域ごとに異なる広い断面を先に設計する。全周へ同じ薄い帯を何段も付けない。",
+ "baseline":"target-03/cave-section.agent.json (user approved direction)",
+ "previousFailure":"target-04: sparse events reduced collars but exposed simple extrusions; independent reviewer rejected all variants.",
+ "scope":"shape only; textures/lights/entry code unchanged; existing objects copied, no geology object scatter",
+ "basisChange":"New48x38 at0.5 map resamples semantic polygons; masks and natural-region heights change. Camera orbit same, auto-fit bounds change. This is a new composition, not pixel-aligned geometry A/B.",
+ "acceptance":["all-layer collar repetition reduced while retaining broad nonvertical cliff planes","ridges and ledges overlap in height and silhouette","route, stone landing, stairs and bridge remain legible","independent actual-image review"],
+ "artifactRoot":".local/artifacts/terrain-shape-target-05",
+ "skillVersion":"0.5 before experiment",
+ "notClaimed":["target art parity","full volume union/remesh","noise/material boundary blending implemented","real phone performance"]
+}

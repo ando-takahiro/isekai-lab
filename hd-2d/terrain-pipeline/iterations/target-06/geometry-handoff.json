@@ -1,0 +1,17 @@
+{
+ "selectedInput":"hd-2d/terrain-pipeline/iterations/target-06/cave-rim.agent.json",
+ "defaultExample":"hd-2d/terrain-pipeline/examples/cave.agent.json",
+ "viewer":"hd-2d/dist/terrain-pipeline.html",
+ "comparison":"hd-2d/dist/terrain-rim-compare.html",
+ "mesh":".local/artifacts/terrain-shape-target-06/generated/scene.meshes.json",
+ "manifest":".local/artifacts/terrain-shape-target-06/generated/manifest.json",
+ "coordinates":"Babylon left-handed, Y up, X/Z world units",
+ "change":"Opt-in profile.rim rounds exposed top-to-cliff joint through an inward distance band. Soil layers use width.34/drop.20/variation.65; rock uses .24/.14/.25. Continuous bounded drop variation; low first-wall-band safety clamp. No XZ or deep wall-ring movement.",
+ "heightmaps":"Authored corner inputs remain unchanged. Height PNG is not the final post-rim surface. Use compiled positions and normals when sampling the rounded lip; source JSON/profile reconstructs the rule.",
+ "materials":"0 empty,1 rock,2 stone,3 dirt,4 moss,5 wood, plus separate water. Existing top material follows its rounded lip; rock wall starts at the exact same boundary positions. Textures, shaders and lighting unchanged.",
+ "notImplemented":"Internal coplanar material blending, color mixing and generalized material-based softness field. Current softness is authored per-layer profile.",
+ "objects":"Same11 object descriptors; expanded bridge/stair geometry remains viewer-only.",
+ "ownership":"Shape/topology in this session; textures/materials/lighting in the other session. Keep shared boundary positions and support; do not cover defects with arbitrary geology object scatter.",
+ "decision":"local geometry adoption; target art incomplete",
+ "pathBasis":"repository root"
+}

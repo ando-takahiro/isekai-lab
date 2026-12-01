@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>洞窟・形状研究05</title><style>body{margin:0;background:#101720;color:#e7ebef;font:16px/1.8 system-ui,sans-serif}main{max-width:1320px;margin:auto;padding:28px}a{color:#9ad8ff}h1{font-size:1.6rem}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0}img{width:100%;background:#080d13;border-radius:8px}figcaption{color:#c6d1db}p{max-width:960px}.note{color:#adc0ce}code{overflow-wrap:anywhere} @media(max-width:760px){.pair{grid-template-columns:1fr}main{padding:16px}}</style><main>
+<h1>洞窟・形状研究05 — 岩塊の輪郭と広い断面</h1>
+<p>全周に同じ薄い帯が巡る作りを減らし、つながった岩壁の輪郭・尾根・奥へ引っ込む棚を設計し直しました。領域ごとに広い切断面・えぐれ・棚の断面を使い分けています。独立レビューは<strong>形状の方向として狭く採用</strong>。目標画像の完成度にはまだ届いていません。</p>
+<p><a href="../../../dist/terrain-pipeline.html">採用版の3D試作を開く</a> · <a href="cave-masses.agent.json">採用マップJSON</a> · <a href="../../../../.local/artifacts/terrain-shape-target-05/generated/manifest.json">メッシュ・高さ画像の出力情報</a> · <a href="../../../results/2026-11-28/cave-octopath-study/paintover-v1.png">固定目標</a></p>
+<p class="note">法線表示：色は面の向きです。テクスチャと照明は固定。今回は自然領域の輪郭・高さ・解像度も変更した別構図です。同一ピクセル条件での差分評価ではありません。カメラの向きと実装は共通で、画面への収め方は地形の範囲に合わせて変わります。</p>
+<div class="pair"><figure><img src="representative/before-normal.png" alt="研究03の全周に繰り返す棚帯"><figcaption>前：研究03。外周全体に薄い帯と同じ断面が反復。</figcaption></figure><figure><img src="representative/after-normal.png" alt="研究05の尾根と領域ごとの広い断面"><figcaption>採用：研究05。大きな稜線と棚、広い斜面の違いを作成。</figcaption></figure></div>
+<p>改善として確認できたのは、奥の高い岩塊・右奥の稜線・低い中段棚の違いと、手前から奥へ進む高さの階層です。長い押出し壁と周期的な縦の凹凸は残ります。次はこの大きな構成を保ち、長壁の途中で切れる切断面・張り出し・えぐれを作る課題です。</p>
+<div class="pair"><figure><img src="representative/after-material.png" alt="固定材質での現在の地形"><figcaption>固定材質での全景。橋・階段・構造物は既存の11個を使用。</figcaption></figure><figure><img src="representative/portrait-normal.png" alt="縦画面の地形法線"><figcaption>縦画面も確認。横1280×720・縦393×852、各4モード。ヘッドレスChrome/Metal、実機性能は未測定。</figcaption></figure></div>
+<p>研究04の「自動で棚を疎らに選ぶ」候補は、必要な立体まで失ったため全案不採用にしました。<a href="../target-04/review.json">不採用記録</a>。実際の境界イベント数やコンパイラのテスト合格だけでは、絵としての改善を証明できません。</p>
+<p>ユーザー案の、格子未満の連続ノイズ・岩と土での柔らかさの違い・材質境界の馴染ませは、<a href="../target-04/user-shape-ideas.json">将来案として保存</a>しています。今回の実装済み機能ではありません。</p>
+<p><a href="review.json">独立レビューと採否</a> · <a href="validation.json">検証</a> · <a href="identity.json">入力・ソースの識別</a> · <a href="commands.md">再生成</a> · <a href="research.json">調査と採用理由</a></p>
+<p class="note">調査：<a href="https://cgworld.jp/feature/201807-cgw240-way3.html">杉村昌哉氏の大形から進めるプロシージャル制作</a>、<a href="https://c1upp.info/how-to-drawing-rock-2">0.1氏のシルエットと面の整理</a>。ここでの高さ場への適用は本実験の仮説であり、元記事が本出力の品質を証明するものではありません。</p>
+</main></html>

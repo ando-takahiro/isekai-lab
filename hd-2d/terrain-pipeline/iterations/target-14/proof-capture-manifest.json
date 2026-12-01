@@ -1,0 +1,1644 @@
+{
+  "basis": "Same target13 physical geometry + fixed handoff light. Native Chrome ANGLE Metal; no atmosphere/post.",
+  "htmlSha256": "e2c9f06085b1e19c5508021d34218bdec467ada76d6f2f6acf2e253d593efb95",
+  "errors": [],
+  "network": [],
+  "captures": [
+    {
+      "file": "landscape-baseline.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "look": "baseline",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "baseline",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "file": "landscape-surface.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "look": "surface",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "surface",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "file": "landscape-crafted.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "look": "crafted",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "file": "portrait-baseline.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "look": "baseline",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "baseline",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "file": "portrait-surface.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "look": "surface",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "surface",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "file": "portrait-crafted.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "look": "crafted",
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    }
+  ],
+  "switches": [
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    },
+    {
+      "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+      "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+      "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+      "stats": {
+        "vertices": 126491,
+        "triangles": 205566,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "appearance": {
+        "configured": true,
+        "ready": true,
+        "errors": [],
+        "preset": "cave-materials-v1",
+        "scope": "proof",
+        "look": "crafted",
+        "coverage": {
+          "floorMeshIds": [
+            "cave-rock-floor-8-8-3"
+          ],
+          "bridgeObjectIds": [
+            "river-crossing"
+          ],
+          "craftedMeshCount": 20,
+          "excluded": [
+            "terrain wall/ceiling",
+            "RockFace/Boulder atlases",
+            "objects other than river-crossing"
+          ]
+        },
+        "invariants": {
+          "compileArraysUnchanged": true,
+          "sourceTransformsUnchanged": true,
+          "supportDescriptorUnchanged": true,
+          "lookSwitchCompiles": 0,
+          "fixedEndRingMaxDelta": 0
+        },
+        "resources": {
+          "materials": 2,
+          "textures": 2,
+          "craftedMeshes": 20,
+          "sourceMeshes": 20,
+          "live": {
+            "meshes": 872,
+            "materials": 16,
+            "geometries": 872,
+            "textures": 13
+          }
+        }
+      },
+      "cameraPose": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "cutaway": false,
+      "section": false,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    }
+  ],
+  "status": "passed",
+  "expectedGeometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+  "initial": {
+    "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+    "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+    "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+    "stats": {
+      "vertices": 126491,
+      "triangles": 205566,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearance": {
+      "configured": true,
+      "ready": true,
+      "errors": [],
+      "preset": "cave-materials-v1",
+      "scope": "proof",
+      "look": "baseline",
+      "coverage": {
+        "floorMeshIds": [
+          "cave-rock-floor-8-8-3"
+        ],
+        "bridgeObjectIds": [
+          "river-crossing"
+        ],
+        "craftedMeshCount": 20,
+        "excluded": [
+          "terrain wall/ceiling",
+          "RockFace/Boulder atlases",
+          "objects other than river-crossing"
+        ]
+      },
+      "invariants": {
+        "compileArraysUnchanged": true,
+        "sourceTransformsUnchanged": true,
+        "supportDescriptorUnchanged": true,
+        "lookSwitchCompiles": 0,
+        "fixedEndRingMaxDelta": 0
+      },
+      "resources": {
+        "materials": 2,
+        "textures": 2,
+        "craftedMeshes": 20,
+        "sourceMeshes": 20,
+        "live": {
+          "meshes": 872,
+          "materials": 16,
+          "geometries": 872,
+          "textures": 13
+        }
+      }
+    },
+    "cameraPose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "cutaway": false,
+    "section": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "warmed": {
+    "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+    "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+    "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+    "stats": {
+      "vertices": 126491,
+      "triangles": 205566,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearance": {
+      "configured": true,
+      "ready": true,
+      "errors": [],
+      "preset": "cave-materials-v1",
+      "scope": "proof",
+      "look": "crafted",
+      "coverage": {
+        "floorMeshIds": [
+          "cave-rock-floor-8-8-3"
+        ],
+        "bridgeObjectIds": [
+          "river-crossing"
+        ],
+        "craftedMeshCount": 20,
+        "excluded": [
+          "terrain wall/ceiling",
+          "RockFace/Boulder atlases",
+          "objects other than river-crossing"
+        ]
+      },
+      "invariants": {
+        "compileArraysUnchanged": true,
+        "sourceTransformsUnchanged": true,
+        "supportDescriptorUnchanged": true,
+        "lookSwitchCompiles": 0,
+        "fixedEndRingMaxDelta": 0
+      },
+      "resources": {
+        "materials": 2,
+        "textures": 2,
+        "craftedMeshes": 20,
+        "sourceMeshes": 20,
+        "live": {
+          "meshes": 872,
+          "materials": 16,
+          "geometries": 872,
+          "textures": 13
+        }
+      }
+    },
+    "cameraPose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "cutaway": false,
+    "section": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "Height mode": {
+    "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+    "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+    "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+    "stats": {
+      "vertices": 126491,
+      "triangles": 205566,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearance": {
+      "configured": true,
+      "ready": true,
+      "errors": [],
+      "preset": "cave-materials-v1",
+      "scope": "proof",
+      "look": "crafted",
+      "coverage": {
+        "floorMeshIds": [
+          "cave-rock-floor-8-8-3"
+        ],
+        "bridgeObjectIds": [
+          "river-crossing"
+        ],
+        "craftedMeshCount": 20,
+        "excluded": [
+          "terrain wall/ceiling",
+          "RockFace/Boulder atlases",
+          "objects other than river-crossing"
+        ]
+      },
+      "invariants": {
+        "compileArraysUnchanged": true,
+        "sourceTransformsUnchanged": true,
+        "supportDescriptorUnchanged": true,
+        "lookSwitchCompiles": 0,
+        "fixedEndRingMaxDelta": 0
+      },
+      "resources": {
+        "materials": 2,
+        "textures": 2,
+        "craftedMeshes": 20,
+        "sourceMeshes": 20,
+        "live": {
+          "meshes": 872,
+          "materials": 16,
+          "geometries": 872,
+          "textures": 13
+        }
+      }
+    },
+    "cameraPose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "cutaway": false,
+    "section": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "Geometry normals": {
+    "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+    "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+    "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+    "stats": {
+      "vertices": 126491,
+      "triangles": 205566,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearance": {
+      "configured": true,
+      "ready": true,
+      "errors": [],
+      "preset": "cave-materials-v1",
+      "scope": "proof",
+      "look": "crafted",
+      "coverage": {
+        "floorMeshIds": [
+          "cave-rock-floor-8-8-3"
+        ],
+        "bridgeObjectIds": [
+          "river-crossing"
+        ],
+        "craftedMeshCount": 20,
+        "excluded": [
+          "terrain wall/ceiling",
+          "RockFace/Boulder atlases",
+          "objects other than river-crossing"
+        ]
+      },
+      "invariants": {
+        "compileArraysUnchanged": true,
+        "sourceTransformsUnchanged": true,
+        "supportDescriptorUnchanged": true,
+        "lookSwitchCompiles": 0,
+        "fixedEndRingMaxDelta": 0
+      },
+      "resources": {
+        "materials": 2,
+        "textures": 2,
+        "craftedMeshes": 20,
+        "sourceMeshes": 20,
+        "live": {
+          "meshes": 872,
+          "materials": 16,
+          "geometries": 872,
+          "textures": 13
+        }
+      }
+    },
+    "cameraPose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "cutaway": false,
+    "section": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "Material mode": {
+    "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+    "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+    "physicalSpecSha256": "be98bf2ed581be24883b0154b2892ba919175d3353a143ecc4ce238723b27dc7",
+    "stats": {
+      "vertices": 126491,
+      "triangles": 205566,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearance": {
+      "configured": true,
+      "ready": true,
+      "errors": [],
+      "preset": "cave-materials-v1",
+      "scope": "proof",
+      "look": "crafted",
+      "coverage": {
+        "floorMeshIds": [
+          "cave-rock-floor-8-8-3"
+        ],
+        "bridgeObjectIds": [
+          "river-crossing"
+        ],
+        "craftedMeshCount": 20,
+        "excluded": [
+          "terrain wall/ceiling",
+          "RockFace/Boulder atlases",
+          "objects other than river-crossing"
+        ]
+      },
+      "invariants": {
+        "compileArraysUnchanged": true,
+        "sourceTransformsUnchanged": true,
+        "supportDescriptorUnchanged": true,
+        "lookSwitchCompiles": 0,
+        "fixedEndRingMaxDelta": 0
+      },
+      "resources": {
+        "materials": 2,
+        "textures": 2,
+        "craftedMeshes": 20,
+        "sourceMeshes": 20,
+        "live": {
+          "meshes": 872,
+          "materials": 16,
+          "geometries": 872,
+          "textures": 13
+        }
+      }
+    },
+    "cameraPose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "cutaway": false,
+    "section": false,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "freePose": {
+    "alpha": -2.882170838458971,
+    "beta": 0.9694035003038385,
+    "radius": 24.13070651472932,
+    "position": [
+      3.849547521953088,
+      14.352948023035287,
+      16.442503375157173
+    ],
+    "target": [
+      23.0807,
+      0.7,
+      21.5465
+    ],
+    "projection": "perspective",
+    "mode": 0,
+    "fov": 0.7,
+    "near": 0.15,
+    "far": 200,
+    "ortho": {
+      "left": null,
+      "right": null,
+      "top": null,
+      "bottom": null
+    },
+    "inertia": {
+      "alpha": 0,
+      "beta": 0,
+      "radius": 0,
+      "panX": 0,
+      "panY": 0
+    }
+  },
+  "resetPose": {
+    "alpha": -1.9999958755044673,
+    "beta": 1.2634618212886737,
+    "radius": 24.13070651472932,
+    "position": [
+      13.509400000000003,
+      8,
+      0.6326000000000036
+    ],
+    "target": [
+      23.0807,
+      0.7,
+      21.5465
+    ],
+    "projection": "perspective",
+    "mode": 0,
+    "fov": 0.7,
+    "near": 0.15,
+    "far": 200,
+    "ortho": {
+      "left": null,
+      "right": null,
+      "top": null,
+      "bottom": null
+    },
+    "inertia": {
+      "alpha": 0,
+      "beta": 0,
+      "radius": 0,
+      "panX": 0,
+      "panY": 0
+    }
+  }
+}

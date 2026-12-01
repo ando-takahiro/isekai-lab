@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "physicalCaveUnchanged": true,
+  "probes": [
+    {
+      "x": 9,
+      "z": 14.9,
+      "air": -0.8925344873993263,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "x": 35,
+      "z": 14.9,
+      "air": -1.0793241495784114,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "x": 21,
+      "z": 17,
+      "air": -0.1327554311965548,
+      "before": 0,
+      "after": 1
+    }
+  ],
+  "distantChasmNotFlooded": true,
+  "riverAndBanksKeptBySection": true,
+  "fixedView": true
+}

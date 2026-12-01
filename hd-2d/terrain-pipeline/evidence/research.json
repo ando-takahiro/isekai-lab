@@ -1,0 +1,13 @@
+{
+  "accessDate": "2026-11-28",
+  "queries": ["オクトパストラベラー アクワイア 背景 地形 岩 パーツ CEDEC", "site.cedec.cesa.or.jp オクトパストラベラー 背景 アクワイア", "site.jp.square-enix.com HD-2D 開発 背景 2023", "site.mapeditor.org JSON map format height layers", "site.blankcoin.com 岩 描き方 大きな 形"],
+  "sources": [
+    {"url":"https://doc.mapeditor.org/en/stable/reference/json-map-format/","observed":"Tile layer data, object groups and properties are explicit serialized map concepts.","adaptation":"Versioned JSON with separate material occupancy, corner heights, water and object layers.","decision":"Adopt concepts. This prototype uses a custom MapSpec, not a claim of full Tiled JSON compatibility."},
+    {"url":"https://blankcoin.com/?p=835","creator":"出雲寺ぜんすけ","observed":"Establish a rock shape and broad planes before refining details; surface marks alone do not determine a coherent rock volume.","adaptation":"Keep geometry and texture stages separate and inspect exposed cliff shape and material scale in unlit mode.","decision":"Adopt as an art review hypothesis, not proof that a grid extruder achieves the reference."},
+    {"url":"https://www.jp.square-enix.com/presents/info/20230302003533.html","observed":"Official HD-2D development-program entry page inspected; linked video not watched.","decision":"Retained as context only; no unobserved production technique inferred."}
+  ],
+  "negativeFindings": ["Search returned press recaps of CEDEC lectures; those were not used as primary technical evidence.","No research source establishes that a tiled heightfield alone reproduces the supplied cave art."],
+  "selectedHypothesis":"Agent-authored multi-surface data is a reviewable boundary; deterministic compilation should preserve it, while the actual pixels determine art acceptance.",
+  "rejectedAlternative":"Treating a single height per XZ as sufficient for all cave floors, bridges and overhangs.",
+  "characterTransfer":"Existing skill reference read-only: construction, broad value masses, selective detail. No character assets or evaluation records changed."
+}

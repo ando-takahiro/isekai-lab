@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    "site.blankcoin.com 岩 描き方 面 大きな 形",
+    "site.4gamer.net オクトパストラベラー CEDEC 岩 地形"
+  ],
+  "sources": [
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "creator": "出雲寺ぜんすけ",
+      "observation": "Establish silhouette and broad shadow shapes before surface relief; curved foreground edges describe volume.",
+      "adaptation": "Chamfer grid silhouettes and add coherent wall strata before raising texture density.",
+      "decision": "adopt as visual hypothesis"
+    },
+    {
+      "url": "https://c1upp.info/how-to-drawing-rock-2",
+      "observation": "Overlap a few large silhouettes; group similarly oriented planes by value, then refine edges.",
+      "adaptation": "Compose irregular ledges at several depths and replace camouflage texture with quieter physical rock planes.",
+      "decision": "adopt as visual hypothesis; not a guarantee of procedural quality"
+    }
+  ],
+  "negativeFindings": [
+    "HD-2D search mostly returned unrelated guides, not new primary production evidence."
+  ],
+  "referenceRole": "Fixed original project paintover; not a runtime render or texture output",
+  "selectedHypothesis": "Natural clipped footprint + seam-consistent stratified walls + composed thin ledges will improve volume more than another surface-noise pass.",
+  "materialDecision": "Superseded before execution: user assigns texture work to another session. No texture edits or imagegen. Research adapted to silhouettes and geological cross-sections only.",
+  "providerDrift": "Pinned commit matches but existing note modification remains; left unchanged."
+}

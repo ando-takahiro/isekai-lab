@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    "ダンジョン 背景 メイキング 奥行き 構図 天井 見下ろし CGWORLD",
+    "オクトパストラベラー 背景 ダンジョン カメラ 天井 制作",
+    "見下ろし ゲーム 屋根 非表示 開発 個人"
+  ],
+  "sources": [
+    {
+      "url": "https://www.unrealengine.com/developer-interviews/octopath-traveler-ii-builds-a-bigger-bolder-world-in-its-stunning-hd-2d-style?lang=ja",
+      "author": "ACQUIRE developer interview, official Epic publication",
+      "read": "full written interview",
+      "finding": "Movement uses fixed camera; compose multiple inviting destinations inside one screen. Camera rotations constrained by 2D character compatibility.",
+      "adoption": "Author view as map data and assess projected distant ledges, rather than auto-fit all bounds."
+    },
+    {
+      "url": "https://logicalbeat.co.jp/blog/533/",
+      "author": "LogicalBeat original production explanation",
+      "read": "written tools article",
+      "finding": "Camera bounds managed separately from walkable bounds; geometry subdivision performed by tools to spare artists tessellation details.",
+      "adoption": "Separate semantic heightfield, full physical extent, and intended action-frame."
+    },
+    {
+      "url": "https://qiita.com/sakura-crowd/items/3608b2fd6df8a953240a",
+      "author": "Original Japanese developer SakuraCrowd",
+      "read": "problem and implementation explanation",
+      "finding": "Temporarily hide selected objects between camera and subject, then restore; other visibility state requires care.",
+      "adoption": "Own implementation of conservative projected AABB focus overlap; flagged chunks only, manual visibility authoritative. No copied source."
+    },
+    {
+      "url": "https://business.4gamer.net/article/1810/18101801/",
+      "read": "search excerpt only; open timed out",
+      "finding": "Excerpt describes scene parts, map chips and controlled camera.",
+      "adoption": "Not used as full-text evidence."
+    }
+  ],
+  "rejected": [
+    "Changing lighting/texture to imply depth: belongs to other session.",
+    "Arbitrary placed stalactite/rock clutter: conflicts with semantic-cell topology focus.",
+    "Shader dissolve: unnecessary appearance change; chunk cutaway first."
+  ],
+  "characterTransfer": "Construction and large overlapping groups before detail; no character-art source or generated asset modified."
+}

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "ef264d0",
+  "functionalDecision": "経路保護・反り返り・湾曲壁・多層岩棚・低い前景の機能を採用",
+  "artDecision": "固定目標に対する自然な造形の完成は保留",
+  "summary": "道の支えと頭上を守り、その外で共通岩体の断面を大きく変える試作。969点の支持・段差・頭上・障害物検査と閉境界検査は通過。棚の平板さ、後壁の大面、川岸の反復は残る。",
+  "geometryCost": "保護幅を広げたため川岸が太く、水面が狭くなった。歩行レーンは幅1のまま。",
+  "independentReview": "independent-review.json",
+  "nextBoundedTask": "歩行ネットワークを維持し、メッシュ解像度と保護余白の見た目の釣り合いを検討しつつ、棚の支持・終端と奥の開口の輪郭を構成する。",
+  "validationScope": "Sampled design support/clearance only, no new character controller or swept-capsule navigation proof."
+}

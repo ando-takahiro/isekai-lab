@@ -1,0 +1,11 @@
+{
+  "seed": [
+    21,
+    14.9
+  ],
+  "level": -0.12,
+  "componentCells": 476,
+  "paddedCells": 618,
+  "padding": 1,
+  "rule": "Connected air slice at water height; padding extends under the opaque banks."
+}

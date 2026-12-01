@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-29 JST",
+  "scope": "Design research for dungeon vegetation on the accepted target-17 cave",
+  "baseline": "5634dca",
+  "evidence": {
+    "terrain": "hd-2d/terrain-pipeline/iterations/target-17/landscape-material.png",
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "existingImplementation": ["hd-2d/terrain-pipeline/src/cave-volume.ts", "hd-2d/terrain-pipeline/src/entry.ts", "hd-2d/src/maps/world.ts", "hd-2d/src/maps/materials.ts"]
+  },
+  "queries": [
+    "植生 配置 手続き型 ゲーム 開発 CEDEC 背景 植生 自動配置",
+    "地形 植生 配置 Houdini 日本 プロシージャル ゲーム CEDEC カプコン スクウェア エニックス 植生",
+    "オクトパストラベラー 開発 UE4 HD2D アクワイア Unreal Fest East スライド site:docswell.com OR site:unrealengine.com",
+    "site:sidefx.com/docs houdini scatter and align density clumping mask by feature site:sidefx.com",
+    "GPU Based Procedural Placement Horizon Zero Dawn Jaap Van Muijden GDC biomes clustering density object pdf placement",
+    "NPS cave entrance twilight zone plants cave moss photosynthesis El Malpais moss gardens",
+    "site:doc.babylonjs.com thin instances mesh alpha test foliage Babylon.js official"
+  ],
+  "references": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p54",
+      "observed": "ACQUIRE used Foliage alongside its map editor and UE4 terrain tools, and used paintovers for some important maps. The slide does not specify a cave vegetation distribution algorithm.",
+      "adaptation": "Mark where plants belong in the fixed gameplay composition, then delegate the variation within patches to placement rules."
+    },
+    {
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/scatteralign.html",
+      "observed": "Scatter and Align uses density attributes, can scatter around constraint points, and can assign varied transforms for instances.",
+      "adaptation": "Sample tagged cave mesh surfaces, place patch centers, and resample points within each patch with a reproducible seed."
+    },
+    {
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/maskbyfeature.html",
+      "observed": "Direction, visibility, and ambient occlusion can be represented as surface attributes that feed scattering.",
+      "adaptation": "Use slope, rock proximity, water height and water distance as first-pass rules, with explicitly marked damp zones. Treat later occlusion and true environmental simulation as optional experiments."
+    },
+    {
+      "url": "https://www.gdcvault.com/play/1024700/",
+      "observed": "Guerrilla's placement system generates around the moving player with GPU processing. The presentation listing describes this runtime scope.",
+      "adaptation": "Precompute the stable placement list for this small cave. The open-world runtime strategy adds no required capability to the first trial."
+    },
+    {
+      "url": "https://www.nps.gov/articles/000/volcanic-resources-summary-elma.htm",
+      "observed": "El Malpais documents moss gardens at cave mouths and below skylights.",
+      "adaptation": "Keep living green subdued in the closed cave; use dry debris as the dominant vegetation texture and give the bone-associated flower an explicit fictional exception."
+    },
+    {
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/instances",
+      "observed": "Babylon.js instances can share a mesh and material while keeping per-instance transforms.",
+      "adaptation": "Reuse a small set of short tuft and dry stalk silhouettes. Group repeated static meshes if profiling calls for it."
+    }
+  ],
+  "selectedHypothesis": "Keep the central fault dark and the route open. Use a few uneven patches around the altar footing and bridge bank to mark the foreground route; use one authored bone-and-flower group off the route. Compare baseline, patches, and patches plus bone-and-flower using the same camera and lighting.",
+  "rejectedAlternatives": ["Uniform random grass over a rectangular map", "One elevation per horizontal coordinate for layered cave geometry", "An ecosystem simulation or runtime streaming in the first study"],
+  "characterSkillTransfer": "Make each tuft silhouette readable at gameplay scale before adding blade or petal detail. Reserve the strongest small value contrast for the flower.",
+  "followup": {
+    "date": "2026-11-29 JST",
+    "queries": [
+      "アクワイア オクトパストラベラー ワールドUV 上面 頂点カラー Unreal Fest 2018 地形 苔 テクスチャ 配置",
+      "Babylon.js thin instances 16 floats matrix GPU crowd official documentation thin instances batching all or nothing",
+      "地形 苔 頂点カラー マテリアル ブレンド 背景 日本 ゲーム メイキング テクニカル アーティスト CEDEC 岩",
+      "site:dev.epicgames.com Unreal Engine vertex color material blend moss rocks mesh paint texture official"
+    ],
+    "imageObservation": "Olive and pale flecks run intermittently along shelf lips and the water bank from foreground toward distance. The illustrated altar edge has short hanging vegetation and the upper-left ledge has a longer silhouette. The image does not identify the origin of every white speck.",
+    "sources": [
+      {
+        "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p32",
+        "observed": "ACQUIRE describes using world-position projection for the ground texture. The talk does not identify the technique behind the flecks in the supplied paintover.",
+        "adaptation": "Use the existing world-space material in this cave for the continuous fine flecks."
+      },
+      {
+        "url": "https://dev.epicgames.com/documentation/unreal-engine/how-to-create-a-2-texture-material-for-vertex-color-painting-in-unreal-engine?application_version=5.4",
+        "observed": "A painted vertex attribute can control the blend between reusable textures.",
+        "adaptation": "Combine a broad moss or moisture weight with a separate fine texture pattern so that every spot does not require mesh geometry or a unique decal."
+      },
+      {
+        "url": "https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances",
+        "observed": "Thin instances avoid a scene object for each copy, but the instances of one mesh share its visibility decision.",
+        "adaptation": "Batch repeated tuft and vine meshes by type and terrain section. Treat matrix size as one part of the cost and measure draw passes and screen coverage."
+      }
+    ],
+    "selectedHypothesis": "Supersedes the isolated-patch-first proposal. Cover connected visible rock edges and banks with broken low-contrast surface detail at several depths. Add geometry to selected tufts and downward vines that contribute silhouette or parallax. Treat the bone and flower as one authored assembly.",
+    "negativeFinding": "The Japanese material search surfaced the original ground-projection talk, but no inspected Japanese first-hand production source identified the exact material or placement of each fleck in the supplied paintover."
+  }
+}

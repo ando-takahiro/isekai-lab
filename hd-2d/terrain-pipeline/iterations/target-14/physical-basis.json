@@ -1,0 +1,24 @@
+{
+  "physicalSpecEqual13": true,
+  "baselineCompiled": ".local/artifacts/terrain-shape-target-13/generated/scene.meshes.json",
+  "source": {
+    "hd-2d/terrain-pipeline/src/cave-volume.ts": {
+      "sha256": "024cb99c110b41c27af50737f12319f4e83c3db9e40f17a4d6bdf7ec724cfb85",
+      "same13": true
+    },
+    "hd-2d/terrain-pipeline/src/heightfield.ts": {
+      "sha256": "8c7af10d65db1f6fce53402a12988b993b7423c8407d55c222ab1d54f638e437",
+      "same13": true
+    },
+    "hd-2d/terrain-pipeline/src/view.ts": {
+      "sha256": "bf70c7f807b9d95e02cd6437888f37aa09e4ef5ae38db76f7e9258b22fc64199",
+      "same13": true
+    },
+    "hd-2d/terrain-pipeline/src/textures.ts": {
+      "sha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+      "same13": true
+    }
+  },
+  "priorRouteAudit": "target-13/walk-check.json",
+  "scope": "Physical inputs and mesher unchanged; prior969point proof remains design-support evidence, no swept navigation claim."
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-28 JST",
+  "assets": [
+    {
+      "path": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+      "sha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "prompt": "paintover-prompt.txt",
+      "role": "Art direction paint-over from our current actual-map screenshot; not runtime result",
+      "tool": "built-in image_gen",
+      "referenceAssetsEmbedded": false
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-limestone-albedo-v1.png",
+      "sha256": "9eee218a078d4837ecde5f2a12458c74da4d0ab14fa0abeab01aaa4184dc7ae3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "cliff-prompt.txt",
+      "role": "Original tileable cliff diffuse material, style reference is our paintover",
+      "tool": "built-in image_gen",
+      "referenceAssetsEmbedded": false
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "sha256": "182699c91aea865fd82da85e8679c3dd3e210bc78b89e8a2510c4082e8574a67",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "floor-prompt.txt",
+      "role": "Original tileable floor diffuse material, style reference is our paintover",
+      "tool": "built-in image_gen",
+      "referenceAssetsEmbedded": false
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-scale-traveler-v1.png",
+      "sha256": "1731ecc464f9f59fa508c6e8f663518574f03d34e2dc4f942aad5aba6031bbe3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alphaBoundingBox": [
+        0,
+        39,
+        1240,
+        1236
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "prompt": "scale-sprite-prompt.txt",
+      "role": "Original static neutral scale indicator extracted from our paintover; no changes to character-art/lab assets or animation systems",
+      "tool": "built-in image_gen",
+      "referenceAssetsEmbedded": false,
+      "visibleAlpha32BoundingBox": [
+        387,
+        161,
+        867,
+        1086
+      ]
+    }
+  ],
+  "referencePolicy": "No Octopath screenshot/pixels/layout used as texture. Only our current render and our original paintover sent as image inputs. Copyrighted screenshots remain local criticism references.",
+  "thirdPartyModels": [
+    {
+      "name": "Rock Face 01",
+      "author": "Dario Barresi / Poly Haven",
+      "sourcePage": "https://polyhaven.com/a/rock_face_01",
+      "license": "CC0 1.0 Universal",
+      "licensePage": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.gltf",
+          "bytes": 2793,
+          "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_face_01/rock_face_01_1k.gltf",
+          "sourceMd5Verified": true
+        },
+        {
+          "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_arm_1k.jpg",
+          "bytes": 693610,
+          "sha256": "59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_arm_1k.jpg",
+          "sourceMd5Verified": true
+        },
+        {
+          "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+          "bytes": 1023400,
+          "sha256": "9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_nor_gl_1k.jpg",
+          "sourceMd5Verified": true
+        },
+        {
+          "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/textures/rock_face_01_diff_1k.jpg",
+          "bytes": 853749,
+          "sha256": "41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_diff_1k.jpg",
+          "sourceMd5Verified": true
+        },
+        {
+          "path": "hd-2d/src/maps/assets/polyhaven-rock-face-01/rock_face_01.bin",
+          "bytes": 476436,
+          "sha256": "873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_01/rock_face_01.bin",
+          "sourceMd5Verified": true
+        }
+      ],
+      "role": "Human-authored/processed rock-face geometry and matching maps used as ordinary3D modular cliff dressing",
+      "notOctopathAsset": true
+    }
+  ]
+}

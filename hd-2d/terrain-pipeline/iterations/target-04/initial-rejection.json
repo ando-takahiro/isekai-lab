@@ -1,0 +1,11 @@
+{
+  "candidate": ".local/artifacts/terrain-shape-target-04/candidate-selective.html",
+  "capture": ".local/artifacts/terrain-shape-target-04/selective-fast/",
+  "decision": "reject",
+  "parentObservation": "全周の反復帯は消えたが、大部分が単純な押出しに戻った。狙った広い棚の存在が読み取れない。",
+  "independentObservation": "Legacy reviewer agreed reject from actual target03/04 normals and heights. Major volume language was lost.",
+  "reviewerModelLimit": "Existing reviewer reported that its role could not be changed to terra_worker. Final review will use a new explicitly typed terra_worker.",
+  "implementationReportCorrection": "Worker initially stated event caps were reached without measured evidence; retracted. Actual per-layer plan counts required for repair.",
+  "measurementLimit": "Unchanged exposedCliffs=4902 is raw boundary count, not post-planner segment/event count; it cannot prove no events.",
+  "finiteRepair": "Cluster neighboring turn/slope break candidates over physical arclength and keep strongest representative; measure actual sparse event plan."
+}

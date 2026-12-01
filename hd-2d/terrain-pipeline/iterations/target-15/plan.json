@@ -1,0 +1,34 @@
+{
+  "checkpoint": "1441512",
+  "request": "Fix altar top/side continuity; free smallscale ceiling/wall/terrain form outside3D viewcore, preservewalknetwork andauthoredcameravista.",
+  "baseline": "target14 integrated",
+  "fixedReference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "geometryHypothesis": "Large sourcechambers andgiantplates need repeatedmedium/small attachedforms plus subvoxel boundarydetail. Moreimage-noisealone cannotchange boxlike silhouette.",
+  "operations": [
+    "Explicit3D protectedair viewcores + existingroutes/support",
+    "Attached smallroof/wall rockvolumes incommonscalar boundary",
+    "Shared-edge refinement andbounded highfrequency relief outsideprotectedair/routes",
+    "Bonded3D altar materialcells continuous across top/side edges"
+  ],
+  "frozen": [
+    "Authoreddefaultcamera/free/reset",
+    "Fixed14light/noatmosphere",
+    "walknetwork,allobjectdescriptors,watermask",
+    "Existingacceptedrock/earth/wood/masonrybitmapassets, no newimagegeneration",
+    "Reference/rubric unchanged"
+  ],
+  "acceptance": [
+    "Closed sharedboundary, no open/nonmanifold/degenerate surfaces or detachedrockcomponents",
+    "969lane samples support/step/headroom stillpass",
+    "Viewcore protected3D air and actualmesh raychecks, cameraeye/nearplane clear",
+    "Visible smallerceiling/wall forms andincreasedoffroute geometricrelief atsameview",
+    "Altar top/side sharestoneidentity/physicalcourses",
+    "NativePC+portrait/material+normal+wire, nosourceleaks/network; actualentryrebuild/resourcesstable",
+    "Root/HD build/types/tests andscopedterrain tests"
+  ],
+  "repairBudget": "One artrepair after actualinitialpixels; necessary correctnessrepairs separatelypreserved",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-15",
+  "implementationOwner": "sol_worker cavern_view_support",
+  "artDataQAOwner": "parent"
+}

@@ -1,0 +1,149 @@
+{
+  "measuredFrom": "buildContourSurface boundary -> planSelectiveBoundarySections; diagnostic, not compiled mesh event metadata",
+  "layers": [
+    {
+      "id": "01-near-eroded-bank",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 8,
+      "contourLength": 53.452130262338756,
+      "supportRatio": 0.14966662620809768,
+      "coverage": 0.18,
+      "loops": [
+        {
+          "segments": 1012,
+          "length": 53.45213026233866,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "02-continuous-walking-shelf",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 8,
+      "contourLength": 55.35939974897335,
+      "supportRatio": 0.14451023739917557,
+      "coverage": 0.18,
+      "loops": [
+        {
+          "segments": 1060,
+          "length": 55.359399748973416,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "04-left-enclosure",
+      "events": 2,
+      "maxEvents": 3,
+      "supportLength": 11.102090354363096,
+      "contourLength": 26.433548462769327,
+      "supportRatio": 0.4199999999999992,
+      "coverage": 0.42,
+      "loops": [
+        {
+          "segments": 484,
+          "length": 26.43354846276921,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "04b-left-upper-ridge",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 6.911024404575363,
+      "contourLength": 20.6300148006785,
+      "supportRatio": 0.3349985189709155,
+      "coverage": 0.35,
+      "loops": [
+        {
+          "segments": 372,
+          "length": 20.6300148006784,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "05-receding-left-shelf",
+      "events": 2,
+      "maxEvents": 3,
+      "supportLength": 8.378935408308523,
+      "contourLength": 19.949846210258382,
+      "supportRatio": 0.42000000000000015,
+      "coverage": 0.42,
+      "loops": [
+        {
+          "segments": 388,
+          "length": 19.94984621025839,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "06-right-wall-mass",
+      "events": 3,
+      "maxEvents": 3,
+      "supportLength": 11.258586022771755,
+      "contourLength": 26.806157197075557,
+      "supportRatio": 0.4200000000000008,
+      "coverage": 0.42,
+      "loops": [
+        {
+          "segments": 486,
+          "length": 26.806157197075635,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "06b-right-upper-ridge",
+      "events": 2,
+      "maxEvents": 2,
+      "supportLength": 6.758121506424487,
+      "contourLength": 19.30891858978426,
+      "supportRatio": 0.3499999999999998,
+      "coverage": 0.35,
+      "loops": [
+        {
+          "segments": 348,
+          "length": 19.308918589784255,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "07-right-middle-shelf",
+      "events": 2,
+      "maxEvents": 3,
+      "supportLength": 8.380130003843634,
+      "contourLength": 19.95269048534197,
+      "supportRatio": 0.4200000000000003,
+      "coverage": 0.42,
+      "loops": [
+        {
+          "segments": 380,
+          "length": 19.952690485342,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "id": "08-distant-recess",
+      "events": 2,
+      "maxEvents": 3,
+      "supportLength": 7.868079707183092,
+      "contourLength": 18.733523112340684,
+      "supportRatio": 0.42000000000000026,
+      "coverage": 0.42,
+      "loops": [
+        {
+          "segments": 344,
+          "length": 18.73352311234066,
+          "closed": true
+        }
+      ]
+    }
+  ]
+}

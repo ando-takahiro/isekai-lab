@@ -1,0 +1,22 @@
+import {readFile,writeFile,mkdir,cp,readdir} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createHash} from 'node:crypto';
+const root=resolve(import.meta.dirname,'../..'),repo=resolve(root,'../..'),artifact=resolve(repo,'.local/artifacts/terrain-shape-target-06');
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const files=['map.schema.json','agent-brief.md','README.md','tsconfig.json','examples/cave.agent.json'];
+for(const dir of ['src','scripts','tests'])for(const file of await readdir(resolve(root,dir)))if(/\.(ts|mjs)$/.test(file))files.push(dir+'/'+file);
+const sources=[];for(const file of files){const b=await readFile(resolve(root,file)),dest=resolve(artifact,'source-snapshot',file);await mkdir(resolve(dest,'..'),{recursive:true});await writeFile(dest,b);sources.push({path:file,sha256:hash(b)});}
+const sourceMaterial=hash(await readFile(resolve(root,'src/textures.ts'))),frozenMaterial=hash(await readFile(resolve(root,'iterations/target-01/baseline/textures.ts'))),manifest=JSON.parse(await readFile(resolve(artifact,'rim-full/manifest.json'))),candidate=hash(await readFile(resolve(artifact,'candidate-rim.html'))),defaultHtml=hash(await readFile(resolve(repo,'hd-2d/dist/terrain-pipeline.html'))),input=hash(await readFile(resolve(import.meta.dirname,'cave-rim.agent.json'))),defaultInput=hash(await readFile(resolve(root,'examples/cave.agent.json')));
+const identity={comparisonArtifactSha256:hash(await readFile(resolve(artifact,'comparison.html'))),comparisonServedSha256:hash(await readFile(resolve(repo,'hd-2d/dist/terrain-rim-compare.html'))),baselineInputSha256:hash(await readFile(resolve(import.meta.dirname,'control.agent.json'))),nodeVersion:process.version,packageManifestSha256:hash(await readFile(resolve(repo,'package.json'))),packageLockSha256:hash(await readFile(resolve(repo,'package-lock.json'))),targetSha256:hash(await readFile(resolve(repo,'hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png'))),materialSourceSha256:sourceMaterial,frozenMaterialSha256:frozenMaterial,materialUnchanged:sourceMaterial===frozenMaterial,inputSha256:input,defaultInputMatches:input===defaultInput,capturedHtmlSha256:manifest.htmlSha256,candidateHtmlSha256:candidate,defaultHtmlSha256:defaultHtml,captureMatchesCandidate:manifest.htmlSha256===candidate,defaultMatchesCapture:manifest.htmlSha256===defaultHtml,htmlBytes:(await readFile(resolve(artifact,'candidate-rim.html'))).length,sources,stats:manifest.captures[0].stats,artifactRoot:'.local/artifacts/terrain-shape-target-06'};
+if(!identity.materialUnchanged||!identity.defaultInputMatches||!identity.captureMatchesCandidate||!identity.defaultMatchesCapture)throw Error('Frozen identity mismatch');
+await writeFile(resolve(import.meta.dirname,'identity.json'),JSON.stringify(identity,null,2)+'\n');
+for(const file of await readdir(import.meta.dirname))await cp(resolve(import.meta.dirname,file),resolve(artifact,file),{recursive:true});
+await mkdir(resolve(artifact,'repository-setup'),{recursive:true});
+for(const file of ['package.json','package-lock.json'])await cp(resolve(repo,file),resolve(artifact,'repository-setup',file));
+await cp(resolve(repo,'hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png'),resolve(artifact,'reference.png'));
+let report=await readFile(resolve(artifact,'index.html'),'utf8');
+report=report.replaceAll('../../../dist/terrain-rim-compare.html','comparison.html').replaceAll('../../../dist/terrain-pipeline.html','candidate-rim.html').replaceAll('../../../../.local/artifacts/terrain-shape-target-06/generated/manifest.json','generated/manifest.json').replaceAll('../../../results/2026-11-28/cave-octopath-study/paintover-v1.png','reference.png').replaceAll('../target-04/','../terrain-shape-target-04/');
+await writeFile(resolve(artifact,'index.html'),report);
+await cp(resolve(repo,'hd-2d/skills/hd2d-background-map/SKILL.md'),resolve(artifact,'skill-after.md'));
+await cp(resolve(repo,'hd-2d/skills/hd2d-background-map/references/cell-boundary-shapes.md'),resolve(artifact,'skill-cell-boundary-after.md'));
+console.log(JSON.stringify({sourceFiles:sources.length,materialUnchanged:identity.materialUnchanged,defaultMatchesCapture:identity.defaultMatchesCapture,htmlBytes:identity.htmlBytes}));

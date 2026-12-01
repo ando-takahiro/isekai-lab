@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "scope": "Actual cavity meshes combined across role/material/chunk boundaries; architecture/water excluded.",
+  "triangles": 204988,
+  "roles": {
+    "floor": 51605,
+    "wall": 96889,
+    "ceiling": 56494
+  },
+  "uniqueGeometricVertices": 102492,
+  "openEdges": 6,
+  "nonmanifoldEdges": 2,
+  "degenerateTriangles": 0,
+  "connectedSurfaceComponents": 1,
+  "error": "Expected values to be strictly equal:\n\n6 !== 0\n"
+}

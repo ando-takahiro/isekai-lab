@@ -1,0 +1,24 @@
+{
+  "request": "Model a cave as a large rock volume minus chambers, holes and fractures; do not author independent floors/cliffs/ceilings or start with tiled output.",
+  "hypothesis": "A shared solid/air scalar field gives continuous walls/floor/vault and connected rock between voids, avoiding shelf-stack repetition and accidental missing enclosure.",
+  "input": "AI-authored semantic chamber/rift graph; deterministic volume sampling and common isosurface mesh after that.",
+  "scope": "New opt-in cave-volume layer. Keep approved6 and experiment8 separate; appearance/lights/characters and hd-2d/src/maps are outside scope. No arbitrary decorative rock scatter.",
+  "basis": "Reuse target08 authored alpha-2 beta1.1 height22 focus[21,.65,17]. Hold texture source and reference hashes fixed. Compare actual landscape/portrait geometry views.",
+  "acceptance": [
+    "One common cavity boundary makes walls, floors and ceiling continuous",
+    "Closed cavity fixture has manifold seams and normals point from rock into air",
+    "Semantic chambers connected by explicitly authored voids",
+    "Far spaces descend rather than a row of independent slabs",
+    "Near roof/wall chunks cut away by camera, manually hidden volume remains hidden",
+    "Route/altar/stair/bridge remain identifiable",
+    "<=~150k surface triangles target; do not accept merely from test success",
+    "Actual PNGs and independent review before any adoption"
+  ],
+  "dataContract": "MapSpec cave-volume layer with bounded domain/voxel size, rounded chambers and swept rifts; Tiled is an optional downstream projection and cannot be claimed as full 3D roundtrip.",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-09",
+  "skillSha256": "af552ce8ec5674431262d53ac4bf0c0c97191a3b4e1f0edb22a9aa878fcf1be3",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "textureSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "adoption": "Experiment only until actual geometry review; existing defaults stay."
+}

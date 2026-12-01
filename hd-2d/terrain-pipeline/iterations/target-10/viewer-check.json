@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "errors": [],
+  "network": [],
+  "checks": [
+    {
+      "liveCameraPoseIdentical": true,
+      "pngBytesIdentical": false
+    },
+    {
+      "standaloneInputExact": true,
+      "fixedCameraPoseIgnoresDragAndWheel": true,
+      "noChunkDeletion": true,
+      "before": {
+        "section": true,
+        "plane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "locked": true,
+        "hidden": [],
+        "triangles": 138148,
+        "meshes": 257,
+        "pose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -19.555555555555554,
+            "right": 19.555555555555554,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      }
+    },
+    {
+      "sectionToggleKeepsPhysicalGeometry": true
+    },
+    {
+      "manualLayerHideAuthoritative": true
+    },
+    {
+      "portraitResize": true
+    }
+  ],
+  "measurementNote": "Encoded PNG bytes differ; raw pixel equality and cause were not measured. Exact live camera pose/inertia remained unchanged."
+}

@@ -1,0 +1,24 @@
+{
+  "rootBuild": "passed",
+  "rootTypecheck": "passed",
+  "rootTests": {
+    "passed": 42,
+    "total": 42
+  },
+  "hd2dBuild": "passed after other session material assets became available",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": {
+    "passed": 65,
+    "total": 65
+  },
+  "kernelTypecheck": "passed dedicated terrain-pipeline tsconfig",
+  "kernelTests": {
+    "passed": 12,
+    "total": 12
+  },
+  "render": "8 selected cave views and 2 different fixture views passed, native Metal, DPR1; no page errors/external requests",
+  "artifacts": "10 control heightmap PNGs roundtrip, masks exact, OBJ positions/UV/normals/faces valid",
+  "offline": "passed file-URL load, source spec deep-matches, no page errors or external network",
+  "scope": "shape only; current material owner work outside pipeline untouched",
+  "totalTests": 119
+}

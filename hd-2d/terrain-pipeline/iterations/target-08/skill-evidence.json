@@ -1,0 +1,7 @@
+{
+  "before": "0.7",
+  "after": "0.8",
+  "reason": "Observed decision error: numeric far-height descent did not guarantee visible depth; broad tops and sidewalls occluded. Repair revealed depth but parallel shelves remained artificial.",
+  "change": "Require actual camera-space gaps and supports, do not equate lower heights or thin bands with natural recession.",
+  "generalization": "Not tested on another keyword/layout; no generalization claim."
+}

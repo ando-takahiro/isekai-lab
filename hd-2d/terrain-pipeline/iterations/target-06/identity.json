@@ -1,0 +1,111 @@
+{
+  "comparisonArtifactSha256": "033b57fc4c1b9759c11140a4e1b8b75ae526d511b47c5ca92142dab149b8b98c",
+  "comparisonServedSha256": "1a7bad5c4fdaca6e3ee8eb0584d56c0a5aa6f7f7a01f50a6a871095757d7de99",
+  "baselineInputSha256": "26bf83f19b20daaa01706b1d9a45fad69b04f99b895c5c869b73baf7d0603f88",
+  "nodeVersion": "v25.6.1",
+  "packageManifestSha256": "947c4e8a16750239c463dc5acd5bcde88a2b2d1c7bb72ae48f9255280f38ea35",
+  "packageLockSha256": "e9763ba1499b22810d6ef591fdc62c1ad6a49080cb31f550e29628c23e0d3765",
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "materialSourceSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "frozenMaterialSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "materialUnchanged": true,
+  "inputSha256": "bdd80f77d8564dca6ae13bf8845f2c41d5fa074daad006a42af0de126e1a0d28",
+  "defaultInputMatches": true,
+  "capturedHtmlSha256": "4b021ad09c8975aeb88b1744e2dd9aebbef07ceaa51641b23e1a29eeb931083d",
+  "candidateHtmlSha256": "4b021ad09c8975aeb88b1744e2dd9aebbef07ceaa51641b23e1a29eeb931083d",
+  "defaultHtmlSha256": "4b021ad09c8975aeb88b1744e2dd9aebbef07ceaa51641b23e1a29eeb931083d",
+  "captureMatchesCandidate": true,
+  "defaultMatchesCapture": true,
+  "htmlBytes": 7684897,
+  "sources": [
+    {
+      "path": "map.schema.json",
+      "sha256": "e8bac9f97d00951c7e83959efa13e1c52f30c3a942b2dabe447d9defd37c6bad"
+    },
+    {
+      "path": "agent-brief.md",
+      "sha256": "cefadde213a808afdc028362a9d1e14f12b3607e4a998160aacac4dc2261ddd9"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4664c9f94db9893cf95ef6efb437381dd76856da39188bcad182fe68ef43dabe"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "8b1b746608d521dd7c384808edfe2f81d4042ac0cdc4ec85a971cbf7f5b551ba"
+    },
+    {
+      "path": "examples/cave.agent.json",
+      "sha256": "bdd80f77d8564dca6ae13bf8845f2c41d5fa074daad006a42af0de126e1a0d28"
+    },
+    {
+      "path": "src/boundary-runs.ts",
+      "sha256": "beed826378fef9e60e50df07143ed3883e51478e2b8b83a5433b573ab5404db6"
+    },
+    {
+      "path": "src/compile.ts",
+      "sha256": "627d9f75fc84d463022a8f5d48d67eb95bb9eb351be2633388f3bf69d89b6231"
+    },
+    {
+      "path": "src/contour.ts",
+      "sha256": "2177e1d0e3fee16b511d0ac98e88a6d519353e7b9b0a35a6d4167fd9bde8da8d"
+    },
+    {
+      "path": "src/contracts.ts",
+      "sha256": "cbc23c336f2a962f019a23c696e21d2cbbd4b63d095746a975e55c770ba728ad"
+    },
+    {
+      "path": "src/entry.ts",
+      "sha256": "bd58e600403606890cdd2cd326ba9fb1b70db63d7696be0bc6107f54d388efa3"
+    },
+    {
+      "path": "src/rim.ts",
+      "sha256": "aea755c0fe1729c74f4ce1ba6f3cf2292d5487d2b7766b3e72d1a1812918d324"
+    },
+    {
+      "path": "src/textures.ts",
+      "sha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "630d284f7a61b8e68d089c027077c3cdc086a432fef2c3a90a1ff3079caf8a83"
+    },
+    {
+      "path": "scripts/capture-shape.mjs",
+      "sha256": "74cb93e81d1896ca1a057a59d3ec3b1e65c2ff44236a643bcd6d23e09b35807b"
+    },
+    {
+      "path": "scripts/capture.mjs",
+      "sha256": "6c4145d5be7e0f9fc54b479690868d29d8c78c2c968a2dba7fcce3a5994470c5"
+    },
+    {
+      "path": "scripts/compile.mjs",
+      "sha256": "dedf2ec3f602ec74ed77c5c22b443ee3fb0d63afd55c8dfe324f81fb892e7650"
+    },
+    {
+      "path": "scripts/run.mjs",
+      "sha256": "7fd4cdfca968b0598b89037f5f457c7e5a1bc45093e68d59f68e29d6fec8ba97"
+    },
+    {
+      "path": "scripts/verify-artifacts.mjs",
+      "sha256": "890c452fc1c2b803e698c8a62c9217da1f36e9f1307f3090c01d687f5db9ccdc"
+    },
+    {
+      "path": "scripts/verify-offline.mjs",
+      "sha256": "d6e19f1a6b859c7c9239f4c26017967496b77888fdafa8e85d8a62ae3a41fa34"
+    },
+    {
+      "path": "tests/compile.test.ts",
+      "sha256": "a5e4896ca38268ce5ae6f982e00cb2e93606759f66cd6989d3d50242e059bcad"
+    }
+  ],
+  "stats": {
+    "vertices": 67706,
+    "triangles": 99656,
+    "terrainCells": 1079,
+    "exposedCliffs": 6054,
+    "waterCells": 283,
+    "objects": 11
+  },
+  "artifactRoot": ".local/artifacts/terrain-shape-target-06"
+}

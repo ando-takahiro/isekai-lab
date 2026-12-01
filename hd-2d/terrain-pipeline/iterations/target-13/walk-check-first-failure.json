@@ -1,0 +1,346 @@
+{
+  "status": "failed",
+  "scope": "Generated upward mesh faces plus analytic bridge/stair deck support; sampled 1-unit lane and cave-field headroom. Not a character controller or continuous swept-capsule navigation proof.",
+  "samples": 945,
+  "paths": [
+    {
+      "id": "walk-left-approach",
+      "samples": 141,
+      "minimumClearance": 0,
+      "maxStep": 0.4309999999999984,
+      "maxHeightError": 0.43000000000000005
+    },
+    {
+      "id": "walk-main-bank",
+      "samples": 339,
+      "minimumClearance": 0,
+      "maxStep": 0.6569585232066235,
+      "maxHeightError": 0.6449999999999999
+    },
+    {
+      "id": "walk-near-bank",
+      "samples": 117,
+      "minimumClearance": 1.7999999999999996,
+      "maxStep": 0.15684944415641722,
+      "maxHeightError": 0.10999999999999999
+    },
+    {
+      "id": "walk-bridge",
+      "samples": 168,
+      "minimumClearance": 1.7999999999999996,
+      "maxStep": 0.1208548050552396,
+      "maxHeightError": 0.1208548050552396
+    },
+    {
+      "id": "walk-stairs",
+      "samples": 147,
+      "minimumClearance": 1.7999999999999996,
+      "maxStep": 0.23164166666666652,
+      "maxHeightError": 0.08830833333333343
+    },
+    {
+      "id": "walk-altar",
+      "samples": 33,
+      "minimumClearance": 1.7999999999999996,
+      "maxStep": 0.00773400000000013,
+      "maxHeightError": 0.0736004789599578
+    }
+  ],
+  "connections": [
+    {
+      "a": "walk-left-approach",
+      "b": "walk-main-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-bridge",
+      "gap": 0
+    },
+    {
+      "a": "walk-bridge",
+      "b": "walk-near-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-stairs",
+      "gap": 0
+    },
+    {
+      "a": "walk-stairs",
+      "b": "walk-altar",
+      "gap": 0
+    }
+  ],
+  "errorCount": 204,
+  "errors": [
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 11,
+      "z": 16.55,
+      "foot": 0.3537076523872478,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 11.119565217391305,
+      "z": 16.55,
+      "foot": 0.3537076523872478,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 11.23913043478261,
+      "z": 16.55,
+      "foot": 0.3537076523872478,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 11.358695652173912,
+      "z": 16.55,
+      "foot": 0.3537076523872479,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 11.478260869565217,
+      "z": 16.55,
+      "foot": 0.3537076523872479,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 11.597826086956522,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 11.717391304347826,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 11.83695652173913,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 11.956521739130435,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 12.076086956521738,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 12.076086956521738,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 12.195652173913043,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 12.195652173913043,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 12.315217391304348,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 12.434782608695652,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 12.434782608695652,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 12.554347826086957,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 12.673913043478262,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 12.793478260869565,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 12.91304347826087,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 13.032608695652174,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 13.032608695652174,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 13.152173913043478,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 13.152173913043478,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 13.271739130434783,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.28899999999999937
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 13.271739130434783,
+      "z": 16.55,
+      "foot": 0.28899999999999937,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 13.391304347826086,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 13.51086956521739,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.28899999999999937
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 13.51086956521739,
+      "z": 16.55,
+      "foot": 0.28899999999999937,
+      "clear": 0
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 13.630434782608695,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 13.75,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 13.869565217391305,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "no actual mesh/prop support",
+      "x": 13.98913043478261,
+      "z": 16.55,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "surface too far from authored floor",
+      "x": 14.108695652173912,
+      "z": 16.55,
+      "expected": 0.65,
+      "foot": 0.2889999999999994
+    },
+    {
+      "path": "walk-left-approach",
+      "type": "headroom obstruction",
+      "x": 14.108695652173912,
+      "z": 16.55,
+      "foot": 0.2889999999999994,
+      "clear": 0
+    }
+  ],
+  "appearanceNotChanged": true
+}

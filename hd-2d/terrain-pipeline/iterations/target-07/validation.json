@@ -1,0 +1,22 @@
+{
+  "checkpointCommit": "de0e2f4",
+  "rootBuild": "passed",
+  "rootTypecheck": "passed",
+  "rootTests": 42,
+  "hd2dBuild": "passed",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": 65,
+  "kernelTests": 19,
+  "kernelTypecheck": "parent direct tsc completed exit0; worker result was inconclusive",
+  "totalTests": 126,
+  "render": "full cave8 views plus isolated oblique2 and underside2 passed; native Metal,DPR1",
+  "viewer": "upper-floor hide/restore, Underside button and portrait canvas resize passed",
+  "offline": "file URL,input match,no errors/external requests; Metal",
+  "exports": "13 height PNG roundtrips, masks exact, OBJ valid",
+  "limits": [
+    "no player navigation/collision implementation",
+    "no displaced-rock bottom cap",
+    "portrait viewport is not real phone performance"
+  ],
+  "newTestCommittedAtCapture": false
+}

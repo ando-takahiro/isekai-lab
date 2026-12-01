@@ -1,0 +1,18 @@
+{
+  "basis": "initial.html + initial-captures; fixed14 light, same13 physical inputs",
+  "functional": "native passed samegeometry/spec/object hash, stablelookcycles, freecamera/reset; no pageerrors/network",
+  "visualDecision": "retain naturalmaterial improvement; repair stonepart mapping beforefinaladoption",
+  "observed": [
+    "Natural enclosure and floor read as quiet rock/earth families; role boundary triangles no longer appear as highcontrast stripedteeth.",
+    "Broad rearwall, plate-like shelves and narrow straight river remain13shape limitations.",
+    "Originalpillar builtinUV0..1 with terrain-specific transform .44921875 produces oversizedcourses.",
+    "Craftedsingleblocks show macro diagonalpatches; acceptedgenericstone UV divides by1.35, requiring itsmatching1.35 sampler, not terrainfloor transform.",
+    "First landscape-surface screenshot precedes naturalshader readiness; later altar crop/landscape-crafted showsgeometry present. Textureload ready is insufficient forcapturingboundshader."
+  ],
+  "authorizedRepairs": [
+    "Separatephysicalterrain/sourceobject masonry mapping fromcraftedpatch1.35 sampler; reuseactualstairBlocks/coursedparts withnominaltops/bounds.",
+    "Expose live scene readiness; await shader readiness plus2renderframes beforeeverycapture."
+  ],
+  "artRepairBudget": 1,
+  "newGeometryScope": "Artificialvisualparts only; compiler/cave/walk/proxy transforms unchanged."
+}

@@ -1,0 +1,13 @@
+{
+ "objective":"Soften razor-sharp exposed top-to-cliff corners and improve soil-top to rock-wall lip through geometry while preserving target05 large-form direction.",
+ "userFeedback":"User sees natural surface distortion and likes target05. Next concerns: sharp corners and material boundaries.",
+ "scope":"Shape only; textures, lighting and shader/material ownership remain in other session. Outer soil-to-rock lip is current boundary target; internal coplanar material blending remains future work.",
+ "baseline":"target05 selected input and archived standalone HTML",
+ "hypothesis":"A bounded inward physical-distance band lowers the rim with an elliptical/rounded Y profile; interior and XZ footprint remain unchanged. Shared cached displacement preserves top/wall and material seams. Soil uses wider/softer lip than rock.",
+ "proposedApi":"profile.rim={width,drop,variation?}, opt-in, contour>0. Omitted output unchanged.",
+ "fixed":["cell masks","height input arrays","objects","large cliff sections","camera implementation","textures and lights"],
+ "acceptance":["actual geometry rounds top corner without ballooning broad rock planes","soil-top wraps down into a less razor-straight rock-wall boundary","top/wall/material positions remain coincident, holes and thin supports remain useful","normal/material closeups and landscape/portrait actual renders reviewed independently"],
+ "artifactRoot":".local/artifacts/terrain-shape-target-06",
+ "providerCheck":"Recorded HEAD matches; known local note modification remains. No reliance on modified note, no provider update.",
+ "notMeasured":["real phone performance","internal top-material blend aesthetics","volumetric cave union"]
+}

@@ -1,0 +1,11 @@
+{
+ "decision":"reject all three as target art improvement; retain target-03 as default",
+ "independentReviewer":"/root/shape04_review, explicitly terra_worker, read-only actual-image review",
+ "A_mass_control":"Broad slopes/ridges visible, but universal thin ledge collars still dominate. Retain only as authored height study, not an art adoption.",
+ "B_balanced":"Reject: sparse section selection exposes broad smooth vertical extrusions and loses too much volume information.",
+ "C_selective_repaired":"Reject: most clearly returns to vertical pillars.",
+ "parentDecision":"Agree. Sparse-event capability stays experimental, omitted by default. No target-art acceptance.",
+ "technical":"14 kernel tests and dedicated tsc pass. Initial event claim retracted; actual counts now recorded. Parent corrected base-ring reversal bounds after worker FROZEN; clean14-test run passes.",
+ "next":"Redesign connected macro masses, silhouette and broad per-region cliff planes as a new composition. Do not continue threshold tuning on the same extruded layout.",
+ "userIdeas":"Sub-cell noise and material-boundary integration remain future hypotheses, preserved in user-shape-ideas.json."
+}

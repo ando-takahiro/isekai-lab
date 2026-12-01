@@ -1,0 +1,71 @@
+{
+  "htmlSha256": "7c20a877ed32311c0ada70cef89c27611cf6fdbdc1213d7a3b6898664ade041a",
+  "renderer": "headless Chrome / SwiftShader",
+  "captures": [
+    {
+      "name": "landscape",
+      "viewport": [
+        1280,
+        720
+      ],
+      "stats": {
+        "vertices": 2646,
+        "triangles": 2546,
+        "terrainCells": 779,
+        "exposedCliffs": 350,
+        "waterCells": 144,
+        "objects": 22
+      },
+      "png": "landscape.png"
+    },
+    {
+      "name": "portrait",
+      "viewport": [
+        393,
+        852
+      ],
+      "stats": {
+        "vertices": 2646,
+        "triangles": 2546,
+        "terrainCells": 779,
+        "exposedCliffs": 350,
+        "waterCells": 144,
+        "objects": 22
+      },
+      "png": "portrait.png"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "checks": {
+    "textureFiles": [
+      "rock",
+      "stone",
+      "dirt",
+      "moss",
+      "wood",
+      "water"
+    ],
+    "layerVisibilityPersists": true,
+    "invalidInputPreservesScene": true,
+    "stackedLayers": [
+      "lower-3",
+      "upper-2",
+      "water-water"
+    ],
+    "buttons": [
+      "Oblique",
+      "Top",
+      "Wireframe",
+      "Material mode",
+      "Height mode",
+      "Lit mode",
+      "Reset view",
+      "Regenerate",
+      "Export JSON",
+      "Export OBJ (terrain)"
+    ],
+    "objHasRealNewlines": true,
+    "objHasFaces": true
+  }
+}

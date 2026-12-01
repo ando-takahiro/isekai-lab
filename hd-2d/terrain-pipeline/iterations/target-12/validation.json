@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "projectChecks": [
+    {
+      "name": "root-build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 1.65
+    },
+    {
+      "name": "root-test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 4.04
+    },
+    {
+      "name": "root-types",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 6.11
+    },
+    {
+      "name": "hd-build",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:build"
+      ],
+      "exitCode": 0,
+      "seconds": 14.91
+    },
+    {
+      "name": "hd-types",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 14.09
+    },
+    {
+      "name": "hd-test",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:test"
+      ],
+      "exitCode": 0,
+      "seconds": 51.91
+    }
+  ],
+  "rootTests": 42,
+  "hd2dTests": 65,
+  "pipelineTests": 40,
+  "dedicatedTypecheck": "passed",
+  "actualCameraChecks": "camera-check.json",
+  "sourceRayCheck": "interior-check.json",
+  "sampledLedgeVisibility": "ledge-check.json (not proof of visual tier separation)",
+  "topologyCheck": "topology-check.json",
+  "exportVerification": "artifacts.json",
+  "captures": {
+    "count": 8,
+    "htmlSha256": "88790caf25c8601cec28c8f2897f700cf1f5c08dea6f30624f0057ad87a935fb",
+    "networkRequests": 0,
+    "pageErrors": 0
+  },
+  "columnExport": {
+    "inputSha256": "02ea4b0c337f9e2b789ca235243eb4b0742db9466ebbe526b9160f681b3d829b",
+    "columns": 18126,
+    "nonempty": 6171,
+    "maxIntervals": 4,
+    "tiledLayers": 4,
+    "sourcePreserved": "cave-ledges.agent.json",
+    "loss": "Column-centre projection has spatial sampling loss; original cave source remains authoritative."
+  },
+  "artDecision": "defer",
+  "independentImageReview": "independent-review.json",
+  "skillPackaging": "quick_validate.py passed",
+  "diffCheck": "passed"
+}

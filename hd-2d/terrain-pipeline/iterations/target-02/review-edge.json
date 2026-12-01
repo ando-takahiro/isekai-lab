@@ -1,0 +1,8 @@
+{
+  "decision": "reject fairing candidate",
+  "evidence": "capture-edge/landscape-normal.png",
+  "reason": "Actual normals show finer and more widespread vertical fluting than the no-edge contour checkpoint. Technical tests and seam preservation do not imply art gain.",
+  "scope": "geometry only; unchanged texture source",
+  "nextHypothesis": "Authored region/height-dependent cliff cross-section knots: broad planes, undercuts and ledges, with thin-support/hole clearance constraints.",
+  "source": "parent actual-image review; no numeric score"
+}

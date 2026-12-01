@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {compileMap} from '../../src/compile.ts';
+const root=resolve(import.meta.dirname,'../..'),spec=JSON.parse(await readFile(resolve(root,'examples/cave-multilevel.agent.json'))),base=JSON.parse(await readFile(resolve(root,'iterations/target-06/cave-rim.agent.json'))),compiled=compileMap(spec),isolated=JSON.parse(await readFile(resolve(root,'examples/multilevel.fixture.json'))),{width,depth}=spec;
+assert.deepEqual(spec.layers.slice(0,base.layers.length),base.layers,'original cave layers unchanged');
+const lower=spec.layers.find(l=>l.id==='test-lower-floor'),upper=spec.layers.find(l=>l.id==='test-upper-floor'),posts=spec.layers.find(l=>l.id==='test-upper-posts'),stair=spec.layers.find(l=>l.id==='test-access-stair').objects[0];
+let minClearance=Infinity,overlapCells=0;for(let z=0;z<depth;z++)for(let x=0;x<width;x++)if(upper.tiles[z*width+x]){assert.ok(lower.tiles[z*width+x]);overlapCells++;for(const i of [z*(width+1)+x,z*(width+1)+x+1,(z+1)*(width+1)+x,(z+1)*(width+1)+x+1])minClearance=Math.min(minClearance,upper.baseHeight-lower.heights[i]);}
+assert.ok(minClearance>2.1);for(let i=0;i<posts.tiles.length;i++)if(posts.tiles[i]){assert.ok(lower.tiles[i]&&upper.tiles[i]);}assert.ok(posts.baseHeight<Math.min(...lower.heights));assert.ok(Math.min(...posts.heights)>upper.baseHeight&&Math.max(...posts.heights)<Math.min(...upper.heights));assert.ok(Math.abs(stair.y+stair.height-5.3)<1e-8);
+const slab=compiled.meshes['test-upper-floor-2'];let undersideTriangles=0;for(let i=0;i<slab.indices.length;i+=3){const ids=slab.indices.slice(i,i+3);if(ids.every(id=>Math.abs(slab.positions[id*3+1]-upper.baseHeight)<1e-8)){undersideTriangles++;assert.ok(ids.every(id=>slab.normals[id*3+1]<-.99));}}
+assert.equal(undersideTriangles,overlapCells*2);const scene=compileMap(isolated);assert.ok(Object.values(scene.meshes).every(m=>m.positions.every(Number.isFinite)&&m.normals.every(Number.isFinite)));
+const report={status:'passed',checkpointCommit:'de0e2f4',originalCaveLayersUnchanged:true,overlapCells,minClearance,slabThickness:5.3-upper.baseHeight,undersideTriangles,stairsTopY:stair.y+stair.height,postsContactBothFloors:true,stats:compiled.stats,isolatedStats:scene.stats,scope:'geometric/data validation, not player navigation/collision proof'};await writeFile(resolve(import.meta.dirname,'structure-check.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

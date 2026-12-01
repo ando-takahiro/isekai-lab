@@ -1,0 +1,251 @@
+{
+  "status": "passed",
+  "errors": [],
+  "network": [],
+  "checks": [
+    {
+      "exactInput": true,
+      "initialInterior": true,
+      "noCutawayOrSection": true,
+      "orbitPanZoom": true,
+      "resetFullPoseAndInertia": true,
+      "perspectiveResizePreservesMovedPose": true,
+      "cornerButtonCleanAndPortrait": true,
+      "routeOverlayInCleanView": true,
+      "before": {
+        "pose": {
+          "alpha": -1.9999958755044673,
+          "beta": 1.2634618212886737,
+          "radius": 24.13070651472932,
+          "position": [
+            13.509400000000003,
+            8,
+            0.6326000000000036
+          ],
+          "target": [
+            23.0807,
+            0.7,
+            21.5465
+          ],
+          "projection": "perspective",
+          "mode": 0,
+          "fov": 0.7,
+          "near": 0.15,
+          "far": 200,
+          "ortho": {
+            "left": null,
+            "right": null,
+            "top": null,
+            "bottom": null
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "locked": false,
+        "hidden": [],
+        "cutaway": false,
+        "section": false
+      },
+      "orbited": {
+        "pose": {
+          "alpha": -3.391751236099145,
+          "beta": 1.0153506420455911,
+          "radius": 24.13070651472932,
+          "position": [
+            3.2158652383814115,
+            13.424653277901001,
+            26.622180816480988
+          ],
+          "target": [
+            23.0807,
+            0.7,
+            21.5465
+          ],
+          "projection": "perspective",
+          "mode": 0,
+          "fov": 0.7,
+          "near": 0.15,
+          "far": 200,
+          "ortho": {
+            "left": null,
+            "right": null,
+            "top": null,
+            "bottom": null
+          },
+          "inertia": {
+            "alpha": -0.0013953099456914025,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "locked": false,
+        "hidden": [],
+        "cutaway": false,
+        "section": false
+      },
+      "panned": {
+        "pose": {
+          "alpha": -1.9999958755044673,
+          "beta": 1.2634618212886737,
+          "radius": 24.13070651472932,
+          "position": [
+            13.081550351022102,
+            8.189908855754089,
+            0.8946942075632407
+          ],
+          "target": [
+            22.6528503510221,
+            0.8899088557540888,
+            21.80859420756324
+          ],
+          "projection": "perspective",
+          "mode": 0,
+          "fov": 0.7,
+          "near": 0.15,
+          "far": 200,
+          "ortho": {
+            "left": null,
+            "right": null,
+            "top": null,
+            "bottom": null
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "locked": false,
+        "hidden": [],
+        "cutaway": false,
+        "section": false
+      },
+      "reset": {
+        "pose": {
+          "alpha": -1.9999958755044673,
+          "beta": 1.2634618212886737,
+          "radius": 24.13070651472932,
+          "position": [
+            13.509400000000003,
+            8,
+            0.6326000000000036
+          ],
+          "target": [
+            23.0807,
+            0.7,
+            21.5465
+          ],
+          "projection": "perspective",
+          "mode": 0,
+          "fov": 0.7,
+          "near": 0.15,
+          "far": 200,
+          "ortho": {
+            "left": null,
+            "right": null,
+            "top": null,
+            "bottom": null
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "locked": false,
+        "hidden": [],
+        "cutaway": false,
+        "section": false
+      }
+    }
+  ],
+  "lastSnapshot": {
+    "pose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "locked": false,
+    "hidden": [],
+    "cutaway": false,
+    "section": false
+  },
+  "initial": {
+    "pose": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "locked": false,
+    "hidden": [],
+    "cutaway": false,
+    "section": false
+  }
+}

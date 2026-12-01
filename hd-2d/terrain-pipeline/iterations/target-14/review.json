@@ -1,0 +1,18 @@
+{
+  "decision": "adopt material/craft integration research candidate; defer overall target art",
+  "summary": "岩と土の自然面、祭壇の床石と石組み、古材の橋、石を積んだ段と柱の接続を採用します。地形・歩行帯・内部カメラの元データは採用13のまま維持しました。",
+  "limitations": "大きい奥壁、平板状の棚、細く直線的な水路は形状側の課題として残ります。最終の光・霧・水面は今回未調整です。縦画面は中央の切り取りで、この外観プリセットの任意マップへの汎用化も未実施です。",
+  "physicalDecision": "Compiled position/normal/UV/color/index andobject descriptors exact13. Walkway design969sample proof retained; no newcollisioncontroller.",
+  "materialDecision": "Accepted floor/agedwood/masonry andsamecraft generators reused. ArbitraryRockFace/Boulder atlasreuse excluded; naturalrock/soil adaptedfromoriginaltileableprojectassets withworldprojection andslopeblend.",
+  "localEvidence": [
+    "Nativepairedimages showquietnatural surfaces insteadofhighcontrastcheckerstripes,correctfloorstone atopaltar,masonryonwalls,agedboarddirection andcoursedstoneparts.",
+    "Source UV domains separated: terrainfloor .44921875, worldsource .359375, authoredstonepatch1.35.",
+    "Actualentry4rebuildstextures11constant afterfixingcloneorphanleak; uniquepluginclass/defines fixmixedroleeffectcache.",
+    "Samefixedlightoldcontrol PNG isbyteidentical before/aftercorrectnessrepairs."
+  ],
+  "independentReview": "independent-review.json",
+  "initialReviewAudit": "Resolved with exacthash fb2412f89259407fb2ed6925921eb81d3b5e39658d50cdc82d2acf0f915c8d79: reviewer withdrew mistakenmissingterrain observation afteroneidentity-only reconciliation. Firstreview retained; overalltargetdefer unchanged.",
+  "nextBoundedTask": "歩行帯を守りながら、少数の支持岩と奥の亀裂・開口を構成し、板状の棚と広い後壁・直線の水路を変える。外観はこの14を固定して比較する。",
+  "skillDecision": "0.13 retained; no cross-keyword artgeneralization claim",
+  "commit": "No commit made or requested for this integration turn."
+}

@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "build": {
+    "htmlSha256": "58cecff67eeffb87a1d0a290deb3b46df68437a8c988d5345d58810bdc6566b5",
+    "bundleSha256": "d44401f8e6b29413ad4b24ea9e87b64d99e8bf7e26c8099eea9c3feb804a7a92",
+    "bytes": 25119043,
+    "inputSha256": "f33d1047d3f4622d614f3bf156d077e9efdfcbaa18779f8ba640158ae07dc995",
+    "validatedGeometrySha256": "1e05b5beb14c0d0b966797a120199914889abae543b804fd00c7d41d9640bb00",
+    "validationReuse": "SameinputSHA as compile-data; native independentlyhashesruntimeoutput"
+  },
+  "sourceBasis": {
+    "baseline": "target-14",
+    "initialCheckpoint": "f25e5ac",
+    "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+    "baselineLandscapeSha256": "fb2412f89259407fb2ed6925921eb81d3b5e39658d50cdc82d2acf0f915c8d79",
+    "camera": "Fixed target-14 position, target, field of view, and near/far planes",
+    "light": "Fixed target-14 cave material lighting"
+  },
+  "capture": {
+    "status": "passed",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "geometryVerification": {
+      "method": {
+        "method": "decimal-fixed",
+        "decimalPlaces": 10,
+        "quantizationStep": 1e-10,
+        "includes": [
+          "id",
+          "positions",
+          "normals",
+          "uvs",
+          "colors",
+          "indices"
+        ]
+      },
+      "rawHashMatch": false,
+      "canonicalHashMatch": true
+    },
+    "exactObjectsHash": true,
+    "assetErrors": [],
+    "networkRequests": [],
+    "views": [
+      {
+        "file": "landscape-material.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "e0d8a3270162eff0513b0e66d82e32e9371946b77bf8104f0fc8cb9b182eee32"
+      },
+      {
+        "file": "landscape-normal.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "285e6dbe4c339db0a78aa110b2167351acdbd0d64307a461187ac795ad09ec95"
+      },
+      {
+        "file": "portrait-material.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "9112fa3346d1a4943e1e797a6f3f79b235d28183d6ff933596375233e55aeb52"
+      },
+      {
+        "file": "portrait-normal.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "c506f96739d1d8ce15c79222b461b7361f2dfc2ce87fb288ea6b7b363aeac74d"
+      },
+      {
+        "file": "landscape-wire.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "1217220e0a2ef21fe811796a208ea16fbbded558fbb5e0735c3f5a96a6ad5506"
+      }
+    ],
+    "linkedImageHashes": {
+      "landscape-material.png": "e0d8a3270162eff0513b0e66d82e32e9371946b77bf8104f0fc8cb9b182eee32",
+      "portrait-material.png": "9112fa3346d1a4943e1e797a6f3f79b235d28183d6ff933596375233e55aeb52",
+      "landscape-normal.png": "285e6dbe4c339db0a78aa110b2167351acdbd0d64307a461187ac795ad09ec95",
+      "altar-material.png": "595d073be15395b2afd159af54ce7d4b3029ecc34435990c85685a0999bc1fdb",
+      "ceiling-material.png": "2cb14ad1985af66aaab66cdea202cbbb30d96030f4193bc1f3970a0ff79c603a"
+    },
+    "cameraInitial": [
+      13.509400000000003,
+      8,
+      0.6326000000000036
+    ],
+    "cameraAfterDrag": [
+      3.494423607381073,
+      12.836138545971115,
+      14.378312281689848
+    ],
+    "cameraAfterReset": [
+      13.509400000000003,
+      8,
+      0.6326000000000036
+    ],
+    "stableRebuilds": 4,
+    "stableLookResources": true
+  },
+  "mesh": {
+    "openEdges": 0,
+    "nonmanifoldEdges": 0,
+    "degenerateTriangles": 0,
+    "connectedSurfaceComponents": 1
+  },
+  "walk": {
+    "supportSamples": 969,
+    "errors": 0
+  },
+  "vista": {
+    "rays": 4,
+    "blocked": 0,
+    "eyeAir": -2.5
+  },
+  "checks": {
+    "rootBuild": "passed",
+    "rootTypecheck": "passed",
+    "rootTests": 42,
+    "hd2dBuild": "passed",
+    "hd2dTypecheck": "passed",
+    "hd2dTests": 65,
+    "terrainTypecheck": "passed",
+    "terrainTests": 56
+  },
+  "scope": "Chrome on this Mac with landscape and portrait viewports. No phone hardware measurements."
+}

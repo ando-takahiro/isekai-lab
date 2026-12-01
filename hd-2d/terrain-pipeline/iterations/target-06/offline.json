@@ -1,0 +1,18 @@
+{
+  "mode": "file URL; no server",
+  "requestedRenderer": "native Metal",
+  "status": "passed",
+  "pageErrors": [],
+  "networkRequests": [],
+  "inputMatches": true,
+  "stats": {
+    "vertices": 67706,
+    "triangles": 99656,
+    "terrainCells": 1079,
+    "exposedCliffs": 6054,
+    "waterCells": 283,
+    "objects": 11
+  },
+  "renderedMeshes": 54,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+}

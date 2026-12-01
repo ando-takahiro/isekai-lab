@@ -1,0 +1,194 @@
+{
+  "sceneView": {
+    "target": [
+      23.0807,
+      -0.3,
+      21.5465
+    ],
+    "alpha": -2,
+    "beta": 1.1,
+    "height": 22,
+    "cutaway": {
+      "focus": [
+        21,
+        0.65,
+        17
+      ],
+      "radius": 2.2
+    }
+  },
+  "layers": [
+    {
+      "layer": "01-near-connected-ridge",
+      "medianFarDepth": -4.053,
+      "topMin": 0.3607,
+      "topMedian": 0.4168,
+      "topMax": 1.5456,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "02-continuous-walking-shelf",
+      "medianFarDepth": 0.466,
+      "topMin": 0.6102,
+      "topMedian": 0.6501,
+      "topMax": 0.6896,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "03-supported-stone-landing",
+      "medianFarDepth": 1.348,
+      "topMin": 2.7608,
+      "topMedian": 2.7991,
+      "topMax": 2.8399,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "04-left-connected-face",
+      "medianFarDepth": 3.51,
+      "topMin": 1.4982,
+      "topMedian": 3.3537,
+      "topMax": 4.2472,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "07-right-reaching-shelf",
+      "medianFarDepth": 6.912,
+      "topMin": -0.4191,
+      "topMedian": 0.9507,
+      "topMax": 2.409,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "11-far-left-shoulder",
+      "medianFarDepth": 12.961,
+      "topMin": -1.0678,
+      "topMedian": -0.8944,
+      "topMax": -0.6145,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "12-far-right-shoulder",
+      "medianFarDepth": 14.908,
+      "topMin": -1.6684,
+      "topMedian": -1.4434,
+      "topMax": -1.1851,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "13-far-left-step",
+      "medianFarDepth": 21.122,
+      "topMin": -2.9692,
+      "topMedian": -2.7582,
+      "topMax": -2.4848,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "14-far-right-step",
+      "medianFarDepth": 22.895,
+      "topMin": -3.6695,
+      "topMedian": -3.4553,
+      "topMax": -3.2697,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "15-distant-turn",
+      "medianFarDepth": 29.934,
+      "topMin": -4.9692,
+      "topMedian": -4.753,
+      "topMax": -4.4459,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "16-farthest-turn",
+      "medianFarDepth": 35.186,
+      "topMin": -6.2182,
+      "topMedian": -5.9557,
+      "topMax": -5.7309,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "20-left-enclosing-wall",
+      "medianFarDepth": 1.849,
+      "topMin": 19.0642,
+      "topMedian": 19.8521,
+      "topMax": 20,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "21-right-enclosing-wall",
+      "medianFarDepth": 1.788,
+      "topMin": 18.8232,
+      "topMedian": 19.8212,
+      "topMax": 20,
+      "variableUnderside": false,
+      "bottomCap": false
+    },
+    {
+      "layer": "30-roof-left",
+      "medianFarDepth": -2.408,
+      "topMin": 21.7,
+      "topMedian": 22.0013,
+      "topMax": 22.3,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "31-roof-near-centre",
+      "medianFarDepth": -9.64,
+      "topMin": 21.7,
+      "topMedian": 21.7846,
+      "topMax": 22.1737,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "32-roof-right",
+      "medianFarDepth": -4.947,
+      "topMin": 21.7688,
+      "topMedian": 22.1776,
+      "topMax": 22.3,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "33-roof-left-back",
+      "medianFarDepth": 13.508,
+      "topMin": 21.7,
+      "topMedian": 21.8483,
+      "topMax": 22.2971,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "34-roof-right-back",
+      "medianFarDepth": 12.056,
+      "topMin": 21.7,
+      "topMedian": 21.79775,
+      "topMax": 22.1769,
+      "variableUnderside": true,
+      "bottomCap": true
+    },
+    {
+      "layer": "35-far-arch",
+      "medianFarDepth": 26.67,
+      "topMin": 21.7,
+      "topMedian": 21.9822,
+      "topMax": 22.3,
+      "variableUnderside": true,
+      "bottomCap": true
+    }
+  ],
+  "navigation": "Not implemented; authored visual route only."
+}

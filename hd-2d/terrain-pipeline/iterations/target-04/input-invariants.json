@@ -1,0 +1,7 @@
+{
+  "masksUnchanged": true,
+  "objectsUnchanged": true,
+  "walkingAndLandingHeightsUnchanged": true,
+  "profilesUnchanged": true,
+  "cameraLimit": "Same camera implementation/orbit/aspect ratio, auto-fit responds to changed height bounds; no fixed-pixel metric claimed."
+}

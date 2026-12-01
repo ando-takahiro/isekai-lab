@@ -1,0 +1,944 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Layered terrain MapSpec v1",
+  "type": "object",
+  "required": [
+    "name",
+    "width",
+    "depth",
+    "tileSize",
+    "seed",
+    "layers"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "depth": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "tileSize": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "seed": {
+      "type": "number"
+    },
+    "appearance": {
+      "type": "object",
+      "required": ["preset", "scope"],
+      "additionalProperties": false,
+      "properties": {
+        "preset": { "const": "cave-materials-v1" },
+        "scope": { "enum": ["proof", "cave"] },
+        "stoneStyle": { "const": "bonded" },
+        "depthShade": {
+          "type": "object",
+          "required": ["startY", "fullY", "intensity"],
+          "additionalProperties": false,
+          "properties": {
+            "startY": { "type": "number" },
+            "fullY": { "type": "number" },
+            "intensity": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "baseHeight",
+              "heights",
+              "tiles"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "terrain"
+              },
+              "baseHeight": {
+                "type": "number"
+              },
+              "heights": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "tiles": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              },
+              "profile": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "roughness",
+                  "strata",
+                  "bevel"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "rock"
+                  },
+                  "roughness": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Geometric cliff relief, not PBR roughness"
+                  },
+                  "strata": {
+                    "type": "integer",
+                    "minimum": 5,
+                    "maximum": 10
+                  },
+                  "bevel": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.45,
+                    "description": "Legacy contour=0 corner cleanup as cell fraction"
+                  },
+                  "contour": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0,
+                    "description": "0 retains legacy cut outline; >0 interpolates connected cell-centre occupancy, strength controls linear-to-cubic blend"
+                  },
+                  "wallMaterial": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "edgeScale": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 100,
+                    "description": "Experimental fairing rejected in target-02 actual normals; omit from current authored maps. World-unit window."
+                  },
+                  "edgeStrength": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Paired rejected fairing experiment; retained for reproduction only."
+                  },
+                  "section": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 12,
+                    "description": "Ascending descent fraction/world-offset knots; endpoints exactly(0,0),(1,0); semantic clearance clamps protect narrow features",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "at",
+                        "offset"
+                      ],
+                      "properties": {
+                        "at": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "offset": {
+                          "type": "number",
+                          "minimum": -2,
+                          "maximum": 2
+                        }
+                      }
+                    }
+                  },
+                  "selectiveSection": {
+                    "type": "object",
+                    "required": [
+                      "span",
+                      "coverage"
+                    ],
+                    "description": "Opt-in broad semantic-run section events. coverage=0 keeps plain nonvertical descent; offsets blend to authored section locally.",
+                    "properties": {
+                      "span": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 100,
+                        "description": "World-unit event width"
+                      },
+                      "coverage": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1,
+                        "description": "Upper bound on event-support arclength / total perimeter"
+                      },
+                      "maxEvents": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 16,
+                        "default": 1
+                      },
+                      "baseInset": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 2,
+                        "default": 0
+                      },
+                      "minRunLength": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 100
+                      }
+                    }
+                  },
+                  "rim": {
+                    "type": "object",
+                    "required": [
+                      "width",
+                      "drop"
+                    ],
+                    "description": "Opt-in physical inward rim rounding for contour>0. Shared top/cliff displacement preserves footprint. Outer soil-to-rock lip geometry; no texture blending.",
+                    "properties": {
+                      "width": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 2,
+                        "description": "World-unit inward rounding band"
+                      },
+                      "drop": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 2,
+                        "description": "World-unit rim lowering, locally limited by cliff height"
+                      },
+                      "variation": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1,
+                        "default": 0,
+                        "description": "Bounded continuous rim drop variation"
+                      }
+                    }
+                  }
+                },
+                "dependentRequired": {
+                  "edgeScale": [
+                    "edgeStrength"
+                  ],
+                  "edgeStrength": [
+                    "edgeScale"
+                  ],
+                  "selectiveSection": [
+                    "section"
+                  ],
+                  "rim": [
+                    "contour"
+                  ]
+                },
+                "allOf": [
+                  {
+                    "if": {
+                      "required": [
+                        "rim"
+                      ]
+                    },
+                    "then": {
+                      "properties": {
+                        "contour": {
+                          "exclusiveMinimum": 0
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "bottomCap": {
+                "type": "boolean",
+                "default": false,
+                "description": "Close lower footprint with downward faces. Plain terrain or contour with stable authored-section endpoints and no baseInset. Positive local thickness required."
+              },
+              "baseHeights": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "description": "Optional lower corner field; used corners finite, below top, at or above scalar baseHeight. Bilinear interpolation follows upper field policy."
+              },
+              "cameraOccluder": {
+                "type": "boolean",
+                "default": false,
+                "description": "Renderer-only opt-in camera cutaway. Full geometry remains in exports."
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "level",
+              "tiles"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "water"
+              },
+              "level": {
+                "type": "number"
+              },
+              "tiles": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "objects"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "type": {
+                "const": "objects"
+              },
+              "objects": {
+                "type": "array",
+                "maxItems": 1024,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "kind",
+                    "x",
+                    "z",
+                    "y",
+                    "width",
+                    "depth",
+                    "height"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kind": {
+                      "enum": [
+                        "bridge",
+                        "stairs",
+                        "lantern",
+                        "crystal",
+                        "pillar",
+                        "crate",
+                        "stalactite"
+                      ]
+                    },
+                    "x": {
+                      "type": "number"
+                    },
+                    "z": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "width": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "depth": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "height": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 100
+                    },
+                    "rotation": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "domain",
+              "voxelSize",
+              "chunkSize",
+              "chambers",
+              "rifts"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "const": "cave-volume"
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "domain": {
+                "type": "object",
+                "required": [
+                  "min",
+                  "max"
+                ],
+                "properties": {
+                  "min": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "max": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "voxelSize": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 5
+              },
+              "chunkSize": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 100
+              },
+              "chambers": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 32,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "center",
+                    "halfSize",
+                    "roundness"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "center": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "halfSize": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    },
+                    "roundness": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "yaw": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "rifts": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "path",
+                    "radii"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "path": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 128,
+                      "items": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "radii": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "number",
+                        "exclusiveMinimum": 0
+                      }
+                    }
+                  }
+                }
+              },
+              "viewCores": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "path", "radii"],
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "path": {
+                      "type": "array", "minItems": 2, "maxItems": 128,
+                      "items": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } }
+                    },
+                    "radii": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0 } }
+                  }
+                }
+              },
+              "scenicCuts": {
+                "type": "object",
+                "required": ["ceilingY", "primitives"],
+                "properties": {
+                  "ceilingY": { "type": "number" },
+                  "primitives": {
+                    "type": "array",
+                    "maxItems": 32,
+                    "items": {
+                      "oneOf": [
+                        {
+                          "type": "object",
+                          "required": ["id", "kind", "bottom", "top", "bottomHalfSize", "topHalfSize"],
+                          "properties": {
+                            "id": { "type": "string", "minLength": 1 }, "kind": { "const": "wedge" },
+                            "bottom": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "top": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "bottomHalfSize": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "topHalfSize": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "yaw": { "type": "number" }, "roundness": { "type": "number", "minimum": 0 }
+                          }
+                        },
+                        {
+                          "type": "object",
+                          "required": ["id", "kind", "center", "radii"],
+                          "properties": {
+                            "id": { "type": "string", "minLength": 1 }, "kind": { "const": "ellipsoid" },
+                            "center": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                            "radii": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 } },
+                            "yaw": { "type": "number" }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "rockVolumes": {
+                "type": "array",
+                "maxItems": 96,
+                "items": {
+                  "type": "object",
+                  "required": ["id", "center", "halfSize", "roundness"],
+                  "properties": {
+                    "id": { "type": "string", "minLength": 1 },
+                    "center": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+                    "halfSize": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0 } },
+                    "roundness": { "type": "number", "minimum": 0 },
+                    "yaw": { "type": "number" }
+                  }
+                }
+              },
+              "rockMasses": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "footprint",
+                    "bottom",
+                    "top"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "footprint": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 32,
+                      "items": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "bottom": {
+                      "type": "number"
+                    },
+                    "top": {
+                      "type": "number"
+                    },
+                    "bevel": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 5
+                    },
+                    "baseExpand": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 6
+                    },
+                    "section": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 12,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "at",
+                          "offset"
+                        ],
+                        "properties": {
+                          "at": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "offset": {
+                            "type": "number",
+                            "minimum": -12,
+                            "maximum": 12
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "walkways": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "points",
+                    "width",
+                    "headroom",
+                    "surface"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "points": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 32,
+                      "items": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "width": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 20
+                    },
+                    "laneWidth": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 20,
+                      "description": "Declared/debug pedestrian lane; cave field protection continues to use width. Compiler additionally requires laneWidth <= width."
+                    },
+                    "headroom": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 10
+                    },
+                    "surface": {
+                      "enum": [
+                        "terrain",
+                        "clearance"
+                      ]
+                    }
+                  }
+                }
+              },
+              "surfaceRelief": {
+                "type": "object",
+                "required": ["scale", "floorAmplitude", "wallAmplitude", "ceilingAmplitude"],
+                "additionalProperties": false,
+                "properties": {
+                  "scale": { "type": "number", "exclusiveMinimum": 0, "maximum": 10 },
+                  "floorAmplitude": { "type": "number", "minimum": 0 },
+                  "wallAmplitude": { "type": "number", "minimum": 0 },
+                  "ceilingAmplitude": { "type": "number", "minimum": 0 },
+                  "ridged": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "protection": { "type": "number", "minimum": 0, "maximum": 2 }
+                }
+              },
+              "blend": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "warp": {
+                "type": "object",
+                "required": [
+                  "amplitude",
+                  "scale"
+                ],
+                "properties": {
+                  "amplitude": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "scale": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 100
+                  }
+                }
+              },
+              "materials": {
+                "type": "object",
+                "properties": {
+                  "floor": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "wall": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  },
+                  "ceiling": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  }
+                }
+              }
+            },
+            "description": "Upstream cave voids inside one rock domain; extract a common floor/wall/ceiling surface. Array bounds and sample budget additionally checked by compiler.",
+            "anyOf": [
+              {
+                "properties": {
+                  "chambers": {
+                    "minItems": 1
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "rifts": {
+                    "minItems": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sceneView": {
+      "type": "object",
+      "required": [
+        "target",
+        "alpha",
+        "beta",
+        "height"
+      ],
+      "properties": {
+        "target": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "alpha": {
+          "type": "number"
+        },
+        "beta": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 3.141592653589793
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "cutaway": {
+          "type": "object",
+          "required": [
+            "focus",
+            "radius"
+          ],
+          "properties": {
+            "focus": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "radius": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "locked": {
+          "type": "boolean",
+          "default": false,
+          "description": "Fixed authored view: no orbit, pan, wheel, or alternate view controls."
+        },
+        "section": {
+          "type": "object",
+          "required": [
+            "normal",
+            "offset"
+          ],
+          "properties": {
+            "normal": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            },
+            "offset": {
+              "type": "number"
+            },
+            "cap": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "description": "Cave-only render section. Keep dot(normal,worldPosition)+offset <=0. Physical export is unchanged. Optional approximate rock cap."
+        },
+        "perspective": {
+          "type": "object",
+          "required": [
+            "position",
+            "fov"
+          ],
+          "properties": {
+            "position": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "fov": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "exclusiveMaximum": 3.141592653589793
+            },
+            "near": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "far": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "description": "Authored normal view: camera eye and vertical FOV in radians. Far must exceed near; Top/Under remain orthographic."
+        }
+      }
+    }
+  }
+}

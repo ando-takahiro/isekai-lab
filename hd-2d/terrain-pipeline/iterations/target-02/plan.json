@@ -1,0 +1,16 @@
+{
+  "scope": "shape only; frozen texture source; no lighting or prop-scatter changes",
+  "baseline": "../target-01/candidate-02.html",
+  "hypothesis": "Coherent contour smoothing above cell scale plus support-related regional terraces should hide the cell-column rhythm while preserving route/holes.",
+  "mapChange": "Split the left and right high wall masses into lower support terraces and upper ridges; no extra placed objects.",
+  "gate": "Actual normal/height/material geometry views: fewer cell-scale vertical stripes and stepped silhouette, no cracks or erased holes. Same global bounds and camera computation; no target-parity claim.",
+  "decision": "pending",
+  "profileOption": "contour:0.9, dimensionless0..1; omission/0 keeps prior cut-perimeter path. >0 uses cell-center occupancy interpolation and clipped continuous contours; bevel remains legacy-only.",
+  "waterBoundaryRule": "Water occupancy extends one cell under adjacent bank solids at lower Y, so curved bank contours cannot expose artificial triangular shoreline holes.",
+  "checkpointPublished": "dist/terrain-shape.html currently holds gap-free target01 shape checkpoint until target02 passes",
+  "secondaryCandidate": "Typed boundary strength: earth/bank-dominant layer contour=.9, rock-dominant layer=.55, masonry retains legacy straight edges. Same cells/heights/placements; visual decision pending.",
+  "actualReview": "Independent shape reviewer deferred: contour continuity improved but repeated vertical scallops/planar extrusions remain. No target art acceptance.",
+  "nextBoundedRule": "Region-scale shared boundary shaping, constrained against top-face inversion and thin-feature loss.",
+  "heightDesign": "New cave-volume candidate authors broad piecewise planar ridge heights only for distant rock masses. Walking and masonry supports remain unchanged. Camera framing algorithm retained; changed geometry bounds are recorded, not claimed exact camera equivalence.",
+  "highResolutionGate": "72x56 candidate timed out60s under SwiftShader; small fixture passed. 36x28 coarse candidate passed nativeMetal (66677 verts,118408 tris). Hardware/resolution changes preclude a same-pixel performance/art comparison."
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28 JST",
+  "queries": [
+    "背景美術 洞窟 構図 奥行き 岩棚 メイキング 背景",
+    "site.tips.clip-studio.com/ja-jp 背景 洞窟 奥行き 岩",
+    "背景美術 岩 重なり 奥行き 岩山 描き方 いちあっぷ",
+    "洞窟 背景 メイキング 出雲寺ぜんすけ"
+  ],
+  "sources": [
+    {
+      "url": "https://ichi-up.net/2018/049",
+      "read": true,
+      "technique": "大きな塊と削った面を先に作り、等しい大きさ・形で細分しない。",
+      "adoption": "側壁と一体の岩棚を不均等な輪郭と段差で設計し、同サイズの部屋の並びをやめる。"
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "read": true,
+      "technique": "シルエット→大面→細部。情報の密度に差を作る。",
+      "adoption": "中央の空隙を広く保ち、岩棚の大中小のまとまりを先に比較。ノイズ追加はしない。"
+    },
+    {
+      "url": "https://cgworld.jp/feature/201907-cgw251-mocha-2.html",
+      "read": true,
+      "technique": "mocha氏の遠景と近景の情報量を分ける解説。",
+      "adoption": "遠景は単純な岩量と開口の重なりで読む。色・大気遠近は別担当のため今回変更しない。"
+    },
+    {
+      "url": "https://tips.clip-studio.com/ja-jp/articles/1067",
+      "read": true,
+      "selected": false,
+      "reason": "彩色・色彩遠近中心で今回の形状範囲外。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Tuaa2Qlu9l8",
+      "read": false,
+      "reason": "公式ニッカー／美術監督の制作動画だが取得できず。内容を見たとは扱わない。"
+    }
+  ],
+  "negativeFinding": "日本語ローカライズの投稿は検索に多いが、日本の作者と確認できないものは主要根拠にしない。",
+  "characterTransfer": "Read-only loop-04/summary.json: small-scale silhouette and separable large masses remain useful; candidate and baseline tied, so do not treat the imagegen route as evidence of procedural geometry quality. Use that caution and silhouette-first transfer only."
+}

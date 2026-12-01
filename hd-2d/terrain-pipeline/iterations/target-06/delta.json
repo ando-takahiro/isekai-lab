@@ -1,0 +1,128 @@
+{
+  "legacyMatchesArchived": true,
+  "inputMasksAndHeightsUnchanged": true,
+  "objectsUnchanged": true,
+  "beforeStats": {
+    "vertices": 67706,
+    "triangles": 99656,
+    "terrainCells": 1079,
+    "exposedCliffs": 6054,
+    "waterCells": 283,
+    "objects": 11
+  },
+  "afterStats": {
+    "vertices": 67706,
+    "triangles": 99656,
+    "terrainCells": 1079,
+    "exposedCliffs": 6054,
+    "waterCells": 283,
+    "objects": 11
+  },
+  "layers": [
+    {
+      "id": "01-near-connected-ridge-3",
+      "matchingVertexCount": true,
+      "changedVertices": 3515,
+      "maxDrop": 0.21369985063481176,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "01-near-connected-ridge-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1322,
+      "maxDrop": 0.21369985063481176,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "02-continuous-walking-shelf-3",
+      "matchingVertexCount": true,
+      "changedVertices": 3646,
+      "maxDrop": 0.22729216500984656,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "02-continuous-walking-shelf-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1370,
+      "maxDrop": 0.22729216500984656,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "03-supported-stone-landing-2",
+      "matchingVertexCount": true,
+      "changedVertices": 0,
+      "maxDrop": 0,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "04-left-connected-face-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1733,
+      "maxDrop": 0.14792588491479552,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "04b-left-rising-spine-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1251,
+      "maxDrop": 0.14772721648331366,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "05-left-receding-shelf-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1512,
+      "maxDrop": 0.14645701116059096,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "06-right-recessed-wall-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1698,
+      "maxDrop": 0.14638355122521407,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "06b-right-upper-spine-1",
+      "matchingVertexCount": true,
+      "changedVertices": 929,
+      "maxDrop": 0.14234971619427572,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "07-right-reaching-shelf-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1482,
+      "maxDrop": 0.14615793844001645,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "08-distant-neck-1",
+      "matchingVertexCount": true,
+      "changedVertices": 1710,
+      "maxDrop": 0.14688121941351273,
+      "maxXZShift": 0,
+      "maxRise": 0
+    },
+    {
+      "id": "09-river-channel-water",
+      "matchingVertexCount": true,
+      "changedVertices": 0,
+      "maxDrop": 0,
+      "maxXZShift": 0,
+      "maxRise": 0
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,52 @@
+{
+  "inputSha256": "5cd5c35b326309cd5f275c7741db031a0fad7f2211c41d4c72006696362e5fc1",
+  "viewerSha256": "55217088cea8ca723ae3c2a1d40e1c5b54be2af01b27668dbf4b697ea96df94b",
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "textureSnapshotSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "sourceSha256": {
+    "hd-2d/terrain-pipeline/src/textures.ts": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+    "hd-2d/terrain-pipeline/src/contour.ts": "2e6434914b2d348d8049feb7bb512d95f2233f4451de2593fbf24cd24b03aad4",
+    "hd-2d/terrain-pipeline/src/heightfield.ts": "8c7af10d65db1f6fce53402a12988b993b7423c8407d55c222ab1d54f638e437",
+    "hd-2d/terrain-pipeline/src/cave-columns.ts": "84fd94f62ba1400aa5c776a209a2e227d1d78bf02cc28c5ad99fdf668676ae4d",
+    "hd-2d/terrain-pipeline/src/cave-volume.ts": "e84aee8d8cb345ea3b85d81a27f84eba7ed2ef21c148dc78b5be6824c0a7e041",
+    "hd-2d/terrain-pipeline/src/contracts.ts": "e076376aabaeaf9c449619e8938a4b300de2d9414445ba11b196f86feafdeb13",
+    "hd-2d/terrain-pipeline/src/entry.ts": "328f807d83db4a00cbd06251ab029e5cc40f6f84b4aa2a6e837423b819958649",
+    "hd-2d/terrain-pipeline/src/compile.ts": "264864b4eafb02b23947323df2d7bc07abcf81854e675bb73ca4bd0b6aba66dc",
+    "hd-2d/terrain-pipeline/src/boundary-runs.ts": "beed826378fef9e60e50df07143ed3883e51478e2b8b83a5433b573ab5404db6",
+    "hd-2d/terrain-pipeline/src/view.ts": "bf70c7f807b9d95e02cd6437888f37aa09e4ef5ae38db76f7e9258b22fc64199",
+    "hd-2d/terrain-pipeline/src/section.ts": "6bc866fd6fb5acec1764b96fbdaa6c3e1681b460979210bf985c3bd413cff627",
+    "hd-2d/terrain-pipeline/src/rim.ts": "026b656d084a774547fab75aaa3d6c3a580cb26b3d89c5952b43f7fd32e6d4fc",
+    "hd-2d/terrain-pipeline/scripts/run.mjs": "7fd4cdfca968b0598b89037f5f457c7e5a1bc45093e68d59f68e29d6fec8ba97",
+    "hd-2d/terrain-pipeline/scripts/export-cave-columns.mjs": "c14505d702425ae821a27f5f33a4d9cf84c561b92c2313301b99d28ef42c5e5a",
+    "hd-2d/terrain-pipeline/scripts/capture.mjs": "6c4145d5be7e0f9fc54b479690868d29d8c78c2c968a2dba7fcce3a5994470c5",
+    "hd-2d/terrain-pipeline/scripts/build.mjs": "630d284f7a61b8e68d089c027077c3cdc086a432fef2c3a90a1ff3079caf8a83",
+    "hd-2d/terrain-pipeline/scripts/verify-artifacts.mjs": "8f1ff9e164fdd66ee990a650d46d198748dd4af8329273339ed3f5bc8d9b1a72",
+    "hd-2d/terrain-pipeline/scripts/capture-shape.mjs": "9ca58f0f2e062db1c15e394dc5ce95f3d729069003b9fa88e194e250374d48ad",
+    "hd-2d/terrain-pipeline/scripts/verify-offline.mjs": "d6e19f1a6b859c7c9239f4c26017967496b77888fdafa8e85d8a62ae3a41fa34",
+    "hd-2d/terrain-pipeline/scripts/compile.mjs": "b0ef6d6e5b6f775d7dd73934f35dc95af4bbb98521910a357421a3fc7775d315"
+  },
+  "captures": {
+    "landscape-material.png": "600de4c4ec291fdd8bdc63653ec02d61774e604c3266f1e6f14e75ba6e72a701",
+    "portrait-wire.png": "59425847e6a4a7b383872a72d746142ad5337d5f7509be2acc322361159d2cbc",
+    "portrait-material.png": "b233276a05b6545979a940718386829e3fb3d61f458a3a67417a2d549d78915d",
+    "landscape-wire.png": "7846cb62f881d49731921170e8299331bf2ee13b98fda6f35973055a9f7e43cb",
+    "portrait-normal.png": "5f7ef5e36a06fc0404f23ecf33119d19e4ad92a8c23dcc8530b92baf28ce3970",
+    "portrait-height.png": "505d38790036830f13a9709fc81c77b2bc6e61dbe98db7a2827c429bc8ef6430",
+    "landscape-height.png": "7d153451b0a783208a8f9219ecc43c422ac9855bd9ce81f522c43ea32478d9e2",
+    "landscape-normal.png": "f3a56e62b3e7944d478b7f6f09fbbcf20e395720a1eea97fb98a1e072bedb707"
+  },
+  "basis": "New perspective inside enlarged enclosing cavity; same target, procedural texture source and lighting. Separate basis from old orthographic study.",
+  "bounds": {
+    "min": [
+      -12.351426510922652,
+      -15.001845979443562,
+      -19.35320836303914
+    ],
+    "max": [
+      50.70375936195443,
+      10.501566175092936,
+      60.89059624290433
+    ]
+  },
+  "captureManifestSha256": "a6546aa331737be8b316471bc1f5dd2aca1d76c44bf50c06850b2128be318ac3"
+}

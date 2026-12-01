@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29 JST",
+  "baseline": "hd-2d/terrain-pipeline/iterations/cave-lighting-01/landscape-fog.png",
+  "userEvidence": "The user supplied a side-by-side lamp and stairs crop and a luminance diagnosis. Their crop shows a brighter stone highlight range and darker foreground in the art reference, and relatively even gray in the current rift. Their regions are different from the fixed regions in plan.json.",
+  "queries": [
+    "ゲーム 背景 ライティング 局所 光 画作り ランタン 法線 岩 段差 開発 CEDEC カプコン スクウェア エニックス フロムソフトウェア フォグ",
+    "site:cedec.cesa.or.jp/2025 背景レイアウトから読み解く ELDEN RING 世界 佐藤",
+    "Morten S Mikkelsen surface gradient bump mapping framework JCGT world space normal height derivatives official"
+  ],
+  "sources": [
+    {
+      "url": "https://cedec.cesa.or.jp/2022/session/detail/124.html",
+      "observed": "FromSoftware describes fog as an authored component of a painterly environment.",
+      "adaptation": "Keep a darker, thinner rift haze as a controllable comparison mode. Full volumetric fog is deferred; this trial changes the depth response of the existing real-time scene."
+    },
+    {
+      "url": "https://cedec.cesa.or.jp/2025/timetable/detail/s67af327dba680/",
+      "observed": "The speakers emphasize choosing and assessing the layout for the impression it creates. The official summary does not give specific fog or light constants.",
+      "adaptation": "Treat the steps, lantern pool, and dark foreground as separate large value groups within the existing layout."
+    },
+    {
+      "url": "https://jcgt.org/published/0009/03/04/paper.pdf",
+      "observed": "Mikkelsen explains how a height signal can change the lighting normal on an unchanged surface, and shows procedural details with frequency filtering.",
+      "adaptation": "Evaluate local, world-space pebble relief around the lantern. Use the art reference for scale and dark/light placement. Reserve actual raised silhouettes and cast shadows of individual stones for a geometry pass."
+    }
+  ],
+  "decision": "Build the weaker fog and ambient light first. Compare local relief and the lamp halo as separately selectable passes. This keeps the effect of small-scale shading distinct from overall exposure and glow."
+}

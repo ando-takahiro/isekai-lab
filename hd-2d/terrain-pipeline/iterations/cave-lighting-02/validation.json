@@ -1,0 +1,869 @@
+{
+  "status": "passed",
+  "revision": "contrast",
+  "previous": {
+    "landscape": "b119e878a2934b1c34ef4e47193be50ca91f2a6af302ed3d555b1408cd57f8b0",
+    "portrait": "5ca3e8b396c972873ea757339800f148cff66be18591570aa1078d27269e9d22"
+  },
+  "htmlBytes": 25170583,
+  "htmlSha256": "b06a12ef5d702e3a5e1ef2435daeb661eb865e655d1f6964a67fe4d1833e3fd5",
+  "errors": [],
+  "blockedNetwork": [],
+  "views": [
+    {
+      "view": "landscape",
+      "viewport": [
+        1280,
+        720
+      ],
+      "shots": [
+        {
+          "file": "landscape-current.png",
+          "sha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37",
+          "lightingMode": "current",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1109,
+            "materials": 22,
+            "geometries": 1109,
+            "textures": 15
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "landscape-local.png",
+          "sha256": "ca9a16aa33a7cee237940d8e892920ac9d24d130ad6f2f792a327658212df431",
+          "lightingMode": "local",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1113,
+            "materials": 26,
+            "geometries": 1113,
+            "textures": 19
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "landscape-ramp.png",
+          "sha256": "8111e0025bc37fb457b0ed01ffe76e31f4be281c73842e56e2419e3d55dbbf7c",
+          "lightingMode": "ramp",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1113,
+            "materials": 26,
+            "geometries": 1113,
+            "textures": 19
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "landscape-fog.png",
+          "sha256": "db711d8112521a82300c2b41c8b852ba7b7ae59463dbde8c2eb59316c8cfadb0",
+          "lightingMode": "fog",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1113,
+            "materials": 26,
+            "geometries": 1113,
+            "textures": 19
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "landscape-finish.png",
+          "sha256": "294975345ef129bb2d877ba420358d92fa1e85238fefe7220bf68dca91264dd0",
+          "lightingMode": "finish",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        }
+      ],
+      "checks": {
+        "distinctImages": true,
+        "matchesTarget21": true,
+        "restoresCurrent": true,
+        "sameCamera": true,
+        "sameVegetation": true,
+        "sameCompile": true
+      }
+    },
+    {
+      "view": "portrait",
+      "viewport": [
+        393,
+        852
+      ],
+      "shots": [
+        {
+          "file": "portrait-current.png",
+          "sha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d",
+          "lightingMode": "current",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "portrait-local.png",
+          "sha256": "843712ae69082199d9b52c1196f076ec05a43ba9ecd4ce686af26526b01de35a",
+          "lightingMode": "local",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "portrait-ramp.png",
+          "sha256": "42e7dc889e3ae41e0418c1c00399c9b3f12871a6b843426d00b2cb3497db0adc",
+          "lightingMode": "ramp",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "portrait-fog.png",
+          "sha256": "c514f0874e4b9f1e0c56dc3699fcb5a6c7f8d67829a5892e7170409c9939e105",
+          "lightingMode": "fog",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        },
+        {
+          "file": "portrait-finish.png",
+          "sha256": "3fba5a331684c49c23485c9e7e481809293b5b37feff0b71213eeaf9aa1fd1c8",
+          "lightingMode": "finish",
+          "cameraPose": {
+            "alpha": -1.9999958755044673,
+            "beta": 1.2634618212886737,
+            "radius": 24.13070651472932,
+            "position": [
+              13.509400000000003,
+              8,
+              0.6326000000000036
+            ],
+            "target": [
+              23.0807,
+              0.7,
+              21.5465
+            ],
+            "projection": "perspective",
+            "mode": 0,
+            "fov": 0.7,
+            "near": 0.15,
+            "far": 200,
+            "ortho": {
+              "left": null,
+              "right": null,
+              "top": null,
+              "bottom": null
+            },
+            "inertia": {
+              "alpha": 0,
+              "beta": 0,
+              "radius": 0,
+              "panX": 0,
+              "panY": 0
+            }
+          },
+          "vegetation": {
+            "mode": "full",
+            "surfaceTextureBytes": 519814,
+            "batches": 5,
+            "visibleBatches": 5,
+            "triangles": 1298,
+            "count": {
+              "tuft": 5,
+              "vine": 9,
+              "bone": 1,
+              "trailScatter": 64
+            },
+            "trailMask": {
+              "atlasWidth": 362,
+              "atlasHeight": 312,
+              "slices": 7,
+              "bytes": 112944
+            }
+          },
+          "resources": {
+            "meshes": 1115,
+            "materials": 27,
+            "geometries": 1115,
+            "textures": 20
+          },
+          "sameCompile": true
+        }
+      ],
+      "checks": {
+        "distinctImages": true,
+        "matchesTarget21": true,
+        "restoresCurrent": true,
+        "sameCamera": true,
+        "sameVegetation": true,
+        "sameCompile": true
+      }
+    }
+  ],
+  "readySeconds": 77.405223917,
+  "scene": {
+    "stats": {
+      "vertices": 498515,
+      "triangles": 804470,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "invariants": {
+      "compileArraysUnchanged": true,
+      "sourceTransformsUnchanged": true,
+      "supportDescriptorUnchanged": true,
+      "lookSwitchCompiles": 0,
+      "fixedEndRingMaxDelta": 0,
+      "stairTopHeightMaxDelta": 8.392333983309186e-8,
+      "pillarBoundsMaxDelta": 7.629394538355427e-7
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  "withoutPlantGeometry": {
+    "file": "landscape-finish-no-plant-meshes.png",
+    "sha256": "10036f041c65a42876f5faf459fc577cdaeabce9d3efc2ecee471cbd31cb47be",
+    "diagnostics": {
+      "mode": "surface",
+      "surfaceTextureBytes": 519814,
+      "batches": 5,
+      "visibleBatches": 0,
+      "triangles": 1298,
+      "count": {
+        "tuft": 5,
+        "vine": 9,
+        "bone": 1,
+        "trailScatter": 64
+      },
+      "trailMask": {
+        "atlasWidth": 362,
+        "atlasHeight": 312,
+        "slices": 7,
+        "bytes": 112944
+      }
+    }
+  },
+  "cameraMove": {
+    "moved": true,
+    "reset": true
+  },
+  "comparisonControls": true,
+  "landscapeLuma": {
+    "previous": {
+      "lampFloor": {
+        "p10": 49,
+        "p50": 85,
+        "p90": 103,
+        "p95": 108
+      },
+      "stairs": {
+        "p10": 20,
+        "p50": 36,
+        "p90": 89,
+        "p95": 95
+      },
+      "rift": {
+        "p10": 61,
+        "p50": 68,
+        "p90": 71,
+        "p95": 71
+      },
+      "foreground": {
+        "p10": 35,
+        "p50": 39,
+        "p90": 45,
+        "p95": 47
+      }
+    },
+    "local": {
+      "lampFloor": {
+        "p10": 39,
+        "p50": 96,
+        "p90": 112,
+        "p95": 117
+      },
+      "stairs": {
+        "p10": 37,
+        "p50": 78,
+        "p90": 116,
+        "p95": 122
+      },
+      "rift": {
+        "p10": 1,
+        "p50": 3,
+        "p90": 16,
+        "p95": 21
+      },
+      "foreground": {
+        "p10": 19,
+        "p50": 21,
+        "p90": 24,
+        "p95": 25
+      }
+    },
+    "ramp": {
+      "lampFloor": {
+        "p10": 31,
+        "p50": 81,
+        "p90": 103,
+        "p95": 112
+      },
+      "stairs": {
+        "p10": 34,
+        "p50": 76,
+        "p90": 113,
+        "p95": 119
+      },
+      "rift": {
+        "p10": 1,
+        "p50": 2,
+        "p90": 11,
+        "p95": 16
+      },
+      "foreground": {
+        "p10": 14,
+        "p50": 16,
+        "p90": 19,
+        "p95": 20
+      }
+    },
+    "fog": {
+      "lampFloor": {
+        "p10": 31,
+        "p50": 81,
+        "p90": 102,
+        "p95": 111
+      },
+      "stairs": {
+        "p10": 35,
+        "p50": 76,
+        "p90": 113,
+        "p95": 118
+      },
+      "rift": {
+        "p10": 27,
+        "p50": 34,
+        "p90": 37,
+        "p95": 37
+      },
+      "foreground": {
+        "p10": 15,
+        "p50": 17,
+        "p90": 19,
+        "p95": 20
+      }
+    },
+    "finish": {
+      "lampFloor": {
+        "p10": 31,
+        "p50": 81,
+        "p90": 102,
+        "p95": 111
+      },
+      "stairs": {
+        "p10": 35,
+        "p50": 76,
+        "p90": 113,
+        "p95": 118
+      },
+      "rift": {
+        "p10": 27,
+        "p50": 34,
+        "p90": 37,
+        "p95": 37
+      },
+      "foreground": {
+        "p10": 15,
+        "p50": 17,
+        "p90": 19,
+        "p95": 20
+      }
+    }
+  }
+}

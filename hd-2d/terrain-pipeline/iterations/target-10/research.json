@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    "\u30b2\u30fc\u30e0 \u958b\u767a \u898b\u4e0b\u308d\u3057 \u5efa\u7269 \u5c4b\u6839 \u58c1 \u30ab\u30c3\u30c8 \u65ad\u9762 \u8868\u793a",
+    "\u65ad\u9762\u8868\u793a \u30af\u30ea\u30c3\u30d4\u30f3\u30b0 \u5e73\u9762 \u30b2\u30fc\u30e0 \u6d1e\u7a9f \u958b\u767a \u65e5\u672c"
+  ],
+  "sources": [
+    {
+      "url": "https://zenn.dev/ythk/articles/ythk-arphys-three2",
+      "author": "ythk original Japanese developer article",
+      "read": "Full written explanation including local clip/cap distinction; embedded demo not executed",
+      "finding": "A plane can hide a consistent halfspace; drawing a cut face is a separate step, with stencil used in the authors example.",
+      "adaptation": "Use own cave-specific plane and sampled scalar-field rock cap, not copied Three.js/stencil code. Fixed camera makes the display contract explicit."
+    },
+    {
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/materials/clipPlanes/",
+      "read": "Open failed; not used as read evidence",
+      "finding": "none",
+      "adaptation": "Installed Babylon shader include is primary local evidence: clipPlaneFragment discards positive signed distance."
+    }
+  ],
+  "localEvidence": [
+    "src/view.ts uses projected AABB plus centre depth; src/entry.ts classifies wall/ceiling candidates then hides whole chunks. This is not exact visible-face occlusion.",
+    "At water level-.12, world(9,14.9),(35,14.9),(21,17) are authored air but original water tile0. Finite rectangle caused exposed void at channel ends."
+  ],
+  "rejected": [
+    "Promote cave-volume art from manifoldness: user09feedback disproves readability",
+    "More voxel noise or another cave layout: would confound visibility diagnosis",
+    "Unrestricted camera combined with dynamic chunk deletion: unstable interpretation",
+    "Patents/unrelated CAD search results: not implementation or art-quality evidence"
+  ],
+  "selected": "Same cave, fixed viewpoint, continuous section; independent river footprint repair."
+}

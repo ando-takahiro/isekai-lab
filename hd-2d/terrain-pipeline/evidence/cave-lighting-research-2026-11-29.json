@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-29 JST",
+  "status": "design-only",
+  "baseline": "hd-2d/terrain-pipeline/iterations/target-21/landscape-full.png",
+  "reference": "User-supplied cave illustration, Image #1",
+  "question": "Can localized light, an artist-controlled tone response, and atmospheric depth bring the existing cave closer to the illustration?",
+  "observation": "The target-21 image has broad warm lighting across the floor, dark far walls, and blue water. Its terrain preset uses a warm directional source and a weak hemispheric fill. Lantern objects have an emissive material but their positions do not drive local lighting in the terrain viewer. The supplied illustration gathers warm light around the traversable middle band and uses muted, lighter haze between distant dark rock shelves.",
+  "queries": [
+    "オクトパストラベラー HD-2D 開発 ライティング マテリアル エフェクト UE4 CEDEC スクウェア エニックス アクワイア 被写界深度",
+    "オクトパストラベラー HD-2D ライティング 背景 松明 開発者 Unreal Engine オクトパストラベラー 2 CEDEC",
+    "CEDEC 背景 ライティング 絵作り カラー スクリプト フォグ ゲーム スクウェア・エニックス 講演",
+    "NPR terrain stylized lighting diffuse ramp ambient occlusion shader Gooch original paper tone shading",
+    "site:docswell.com オクトパストラベラー HD-2D 開発 マテリアル ライティング ACQUIRE 2018 UE4",
+    "オクトパストラベラー 開発事例 ライティング ポストプロセス 濱村 Unreal Engine CEDEC 資料",
+    "site:cedec.cesa.or.jp ELDEN RING 大気表現 スカイボックス ボリューメトリックフォグ アート 作り方",
+    "A Non-Photorealistic Lighting Model For Automatic Technical Illustration Gooch Utah 1998 paper"
+  ],
+  "sources": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p52",
+      "observed": "Acquire's slides 31–58 show artist-authored material instances, object gradients, masked emissive, separate lighting and post-effect comparisons, and paintovers used to guide selected maps.",
+      "adaptation": "Adopt the comparison structure and local art controls. Use the supplied image to identify where light, shade and haze belong."
+    },
+    {
+      "url": "https://www.unrealengine.com/developer-interviews/octopath-traveler-ii-builds-a-bigger-bolder-world-in-its-stunning-hd-2d-style?lang=ja",
+      "observed": "Acquire describes adjusting lighting deliberately to make the 2D character and 3D background fit and emphasizes artist-led iteration.",
+      "adaptation": "Keep direct light position, color and reach editable in the terrain scene. A future character integration can read the same light parameters."
+    },
+    {
+      "url": "https://cedec.cesa.or.jp/2022/session/detail/124.html",
+      "observed": "FromSoftware's session overview presents fog as a tool for painterly atmosphere and describes examples using volumetric fog.",
+      "adaptation": "Test a restrained distance and height fog in the cave first. Full volumetric rendering remains deferred until the depth treatment can be judged."
+    },
+    {
+      "url": "https://users.cs.northwestern.edu/~ago820/SIG98/paper/node6.html",
+      "observed": "Gooch et al. use the normal/light dot product to vary both hue and luminance in matte-object illustration.",
+      "adaptation": "Test a smooth response from muted cool fill through the stone midtone to warm local light. Restrict its influence by distance and light visibility."
+    }
+  ],
+  "comparison": [
+    "Target 21 as rendered today.",
+    "Weak fill and two existing lantern positions, using Babylon's standard light response. Check the focal path and a blocking shadow in the stairs or bank.",
+    "The same light placement with a smooth tone response, followed by a separate toggle for fog and color grading. Hold geometry, base textures and camera fixed."
+  ],
+  "acceptance": "At both existing view sizes, the stairs, worn path and bridge are readable, light is interrupted by rock, and distant ledges separate without losing the foreground silhouettes. Check a small camera move for world-space stability.",
+  "deferred": {
+    "fullFrameNetwork": "The single illustration differs in geometry and composition and does not provide paired supervision for arbitrary lighting or camera views. Reconsider training a bounded material component after the lighting baseline identifies residual surface detail.",
+    "hardCelBands": "The observed illustration has broad soft changes in tone with strategically placed hard shadows and small highlights.",
+    "waterAndBloom": "Tune lamp glints in water, depth of field, and emissive bloom after the land lighting and haze are legible."
+  },
+  "negativeFinding": "The inspected Octopath slides establish tools and workflow, without establishing the exact shader or lighting parameters used for an individual cave shot. No render candidate was generated for this design review."
+}

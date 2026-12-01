@@ -1,0 +1,11 @@
+{
+ "date":"2026-11-28",
+ "queries":["Houdini 崖 断面 プロシージャル メッシュ 岩 形状 制作","ジオメトリノード 崖 岩 形状 大きな面 プロシージャル"],
+ "sources":[
+ {"url":"https://cgworld.jp/feature/201807-cgw240-way3-02.html","creator":"杉村昌哉, authored procedural-rock tutorial","observation":"Introduces procedural modeling of angular rock forms and controlled geometric cuts beyond deformers.","adaptation":"Move from smoothing perimeters to explicit medium-scale planes and cuts in a region-controlled cliff cross-section.","decision":"selected art/geometry hypothesis; not copying asset geometry"},
+ {"url":"https://www.sidefx.com/ja/docs/houdini/nodes/sop/extrude.html","observation":"Official extrusion documentation exposes cross-section/profile offsets and face treatment controls.","adaptation":"Represent an authored cliff section as ordered descent/offset knots, tied to the cell region and shared rim rather than scattered meshes.","decision":"technical concept reference; no Houdini dependency"},
+ {"url":"https://www.sidefx.com/ja/tutorials/project-pegasus-cliff-generation/","observation":"Official written overview describes heightfield-to-geometry cliff workflow and memory constraints. Linked long video was not watched.","adaptation":"Keep authored height data upstream and evaluate actual generated geometry/cost.","decision":"context only; no unseen implementation claims"}
+ ],
+ "negativeFindings":["Sphere-plus-noise rock recipes and scatter workflows do not address this user's ordered cell-boundary mission; not selected."],
+ "selectedHypothesis":"Local, authored cliff cross-sections can create visible broad rock planes and supported ledges that another smooth perimeter cannot."
+}

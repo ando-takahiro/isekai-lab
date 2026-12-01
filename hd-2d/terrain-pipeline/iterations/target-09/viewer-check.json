@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "errors": [],
+  "network": [],
+  "checks": [
+    {
+      "standaloneInputExact": true
+    },
+    {
+      "cutawayOnOffRestore": true,
+      "fullPhysicalGeometryExported": true,
+      "hiddenMeshCount": 56,
+      "triangles": 137648
+    },
+    {
+      "rotationReevaluates": true,
+      "rotatedHiddenCount": 31
+    },
+    {
+      "manualHideAuthoritative": true
+    },
+    {
+      "underViewButton": true,
+      "portraitResize": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "scope": "TOPOLOGY AND SHAPE ONLY, per user clarification. Another session owns materials/textures/lighting. Existing texture code frozen for comparisons. No image generation executed.",
+  "basis": "terrain-target-v2; landscape1280x720,portrait393x852,DPR1,static. New composition basis, not old-map scores.",
+  "stages": [
+    "natural clipped ledge footprint and stratified cliff cross-section",
+    "thin layered map composition and supported route",
+    "bridge/stair/ruin structural geometry"
+  ],
+  "gate": "Visible continuous irregular region silhouettes, supported narrow ledges, locally correct concave and hole cliff faces, and readable stair/bridge structural contact. Fixed texture source; no material quality assessment.",
+  "decision": "pending",
+  "mission": "Develop reusable shape grammar from cell adjacency, height differences and semantic cell boundaries; conceal regular grid patterns through coherent region geometry, not arbitrary object scattering."
+}

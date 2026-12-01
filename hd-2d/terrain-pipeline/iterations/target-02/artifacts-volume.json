@@ -1,0 +1,21 @@
+{
+  "heightPngRoundtripLayers": [
+    "01-near-eroded-bank",
+    "02-continuous-walking-shelf",
+    "03-supported-stone-landing",
+    "04-left-enclosure",
+    "04b-left-upper-ridge",
+    "05-receding-left-shelf",
+    "06-right-wall-mass",
+    "06b-right-upper-ridge",
+    "07-right-middle-shelf",
+    "08-distant-recess"
+  ],
+  "obj": {
+    "v": 66677,
+    "vt": 66677,
+    "vn": 66677,
+    "f": 118408
+  },
+  "status": "passed"
+}

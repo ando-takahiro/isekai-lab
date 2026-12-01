@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "scope": "Generated upward mesh faces plus analytic bridge/stair deck support; sampled 1-unit lane, actual mesh ceiling and source headroom above authored floor. Not a character controller or continuous swept-capsule navigation proof.",
+  "samples": 969,
+  "paths": [
+    {
+      "id": "walk-left-approach",
+      "samples": 141,
+      "minimumClearance": 9.625008044415805,
+      "maxStep": 2.220446049250313e-16,
+      "maxHeightError": 0.001000000000000223
+    },
+    {
+      "id": "walk-main-bank",
+      "samples": 351,
+      "minimumClearance": 9.498580545947041,
+      "maxStep": 0.1110000000000001,
+      "maxHeightError": 0.10999999999999999
+    },
+    {
+      "id": "walk-near-bank",
+      "samples": 117,
+      "minimumClearance": 9.592715496667546,
+      "maxStep": 0.11100000000000021,
+      "maxHeightError": 0.10999999999999999
+    },
+    {
+      "id": "walk-bridge",
+      "samples": 168,
+      "minimumClearance": 9.498373042331757,
+      "maxStep": 0.1110000000000001,
+      "maxHeightError": 0.1110000000000001
+    },
+    {
+      "id": "walk-stairs",
+      "samples": 159,
+      "minimumClearance": 7.506596360603358,
+      "maxStep": 0.23164166666666652,
+      "maxHeightError": 0.1545714285714287
+    },
+    {
+      "id": "walk-altar",
+      "samples": 33,
+      "minimumClearance": 7.5076769516668715,
+      "maxStep": 0.00773400000000013,
+      "maxHeightError": 0.0736004789599578
+    }
+  ],
+  "connections": [
+    {
+      "a": "walk-left-approach",
+      "b": "walk-main-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-bridge",
+      "gap": 0
+    },
+    {
+      "a": "walk-bridge",
+      "b": "walk-near-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-stairs",
+      "gap": 0
+    },
+    {
+      "a": "walk-stairs",
+      "b": "walk-altar",
+      "gap": 0
+    }
+  ],
+  "errorCount": 0,
+  "errorTypes": {},
+  "errors": [],
+  "appearanceBasis": "Fixed14 light/assets withlocalbondedaltarstyle"
+}

@@ -1,0 +1,28 @@
+{
+  "asset": "floor-stone-colors-v1.png",
+  "role": "Generated photo-derived diffuse/albedo texture consumed by floorStudy=palette",
+  "method": "Built-in ImageGen output installed unchanged; no programmatic raster editing or resizing.",
+  "generationId": "01a21b17-5da5-7c22-b4b3-a31439348a05",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "bytes": 3243062,
+  "sha256": "752fc913446b23ef936c649d0efe1ab1b64f0899d35964e1b72ec94013a49a61",
+  "inputReference": {
+    "asset": "cobblestone_floor_001_diff_1k.jpg",
+    "provider": "Poly Haven",
+    "license": "CC0-1.0",
+    "md5": "ce056f65334ad835deef495c35e0b3c4",
+    "sha256": "893d3e7b4506c5935cbc6aca5b914d637bd4464484bcaa5d69e2ee205bb9ae9c",
+    "creator": "Rob Tuytel",
+    "sourcePage": "https://polyhaven.com/a/cobblestone_floor_001",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  "promptEvidence": "hd-2d/results/2026-11-28/cave-stone-colors-01/image-prompts.json",
+  "limits": "This derivative may shift photographic microdetail. It is not the original CC0 albedo, does not claim pixel-exact preservation, and has no seamlessness claim.",
+  "supportingPaletteReference": {
+    "path": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+    "role": "Original project-generated palette guidance, not a downloaded game texture"
+  }
+}

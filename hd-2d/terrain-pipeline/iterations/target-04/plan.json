@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-28",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "baseline": "target-03/cave-section.agent.json",
+  "userFeedback": "四角さが減り一段階改善。形状のみ目標へ進める。",
+  "hypothesis": "外周全周の断面反復をやめ、意味ある境界runに一つの広い断面イベントを配置する。大半は静かな非垂直面。",
+  "fixed": [
+    "cell occupancy",
+    "height fields",
+    "objects",
+    "camera implementation",
+    "texture source",
+    "lighting"
+  ],
+  "changes": [
+    "section knot families: single shelf/recess",
+    "selectiveSection world-space run plan"
+  ],
+  "acceptance": [
+    "normal viewで全周の襟状帯が減る",
+    "連続した支持と穴を維持",
+    "大面と限られた折れの関係が読み取れる",
+    "独立した実画像レビュー"
+  ],
+  "artifactRoot": ".local/artifacts/terrain-shape-target-04",
+  "notMeasured": [
+    "real phone performance",
+    "full volumetric cave support"
+  ],
+  "secondHypothesis": "同じoccupancyと構造物を保ち、自然領域だけに広いpiecewise-planarな尾根/傾斜を作る。微小ノイズなしで大面の高低差と前後関係を比較する。",
+  "secondVariant": "cave-mass.agent.json",
+  "secondVariantFixed": [
+    "cell masks",
+    "walking shelf and landing heights",
+    "all objects",
+    "texture/lighting",
+    "camera implementation"
+  ]
+}

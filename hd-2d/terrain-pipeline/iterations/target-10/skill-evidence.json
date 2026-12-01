@@ -1,0 +1,7 @@
+{
+  "before": "0.9",
+  "after": "0.10",
+  "evidence": "User09inspection, code/fieldprobes, unchanged cave digest, independent10review",
+  "change": "Separate intended view/cut policy from source representation and generate water coverage from carved channel.",
+  "limit": "Diagnostic improvement only; cave art and new-keyword generalization remain unproven."
+}

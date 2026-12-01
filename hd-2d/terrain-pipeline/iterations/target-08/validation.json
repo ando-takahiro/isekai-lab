@@ -1,0 +1,17 @@
+{
+  "rootBuild": "passed",
+  "rootTests": "42/42 passed; sandbox port EPERM resolved by authorized local execution",
+  "rootTypecheck": "passed",
+  "hd2dBuild": "passed",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": "Original suite reported one build-fixture failure from concurrent appearance asset update; targeted build test then hit other-session lock, retried after release and passed. Remaining original tests passed. No shared assets or locks edited.",
+  "pipelineTypecheck": "passed, dedicated pipeline tsconfig",
+  "pipelineTests": "24/24 passed, final freeze3 worker evidence",
+  "legacyContourSha256": "2e866af772b1007ac36a9e17c615345e4ce9833eb24e25f1d203cb5789073ab1",
+  "skillValidation": "passed",
+  "render": "Final8 views passed, native Chrome/Metal, no page errors or external requests",
+  "ui": "Full scene cutaway on/off/rotate/reset/manual hide/under/portrait passed",
+  "performance": "759316 compiled triangles, 455034 vertices. Compilation/layer rebuilds are slow under shared load; initial30s UI test timed out,120+/180s test completed. No interactive/phone performance acceptance.",
+  "offline": "passed; final input exact match, file URL, no page errors or external requests",
+  "artifactVerification": "19 upper and13 lower height PNG fields roundtrip; OBJ455034vertices759316triangles passed"
+}

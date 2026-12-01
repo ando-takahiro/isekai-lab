@@ -1,0 +1,51 @@
+{
+  "accessDate": "2026-11-29 JST",
+  "queries": [
+    "site:cgworld.jp オクトパストラベラー 背景 マテリアル 岩",
+    "site:jp.square-enix.com HD-2D 背景 ライティング",
+    "Babylon.js mesh UV world scale documentation"
+  ],
+  "sources": [
+    {
+      "url": "https://cgworld.jp/article/202311-cgw303-fee.html",
+      "type": "Japanese developer interview, Intelligent Systems background art lead",
+      "technique": "Large-area texture repetition is suppressed through distance-dependent projected basecolor. Mockup and color script precede asset production.",
+      "adaptation": "Keep accepted13 geometry; remove high-contrast procedural pattern through compatible natural tileable albedo and stable physical density. Check distant rock masses at native view before more props.",
+      "decision": "adopt family/scale and distance-detail principle; do not copy their rendering code or claim same technique implemented."
+    },
+    {
+      "url": "https://www.jp.square-enix.com/bdbl_SP/blog/2022/01/10951.html",
+      "type": "Japanese developer art-director/chief-designer first-party interview",
+      "technique": "Control background contrast for small displays; prioritize limited visual features to fit device budget.",
+      "adaptation": "Inspect same cave at landscape and portrait; keep material comparison fixed-light and defer bloom/DOF to avoid hiding defects.",
+      "decision": "adopt contrast/small-view check; defer tiltshift."
+    },
+    {
+      "url": "https://doc.babylonjs.com/preparingArtForBabylon/planningMeshUVs/",
+      "type": "official engine documentation",
+      "technique": "Choose atlas versus tiling and compatible texel density.",
+      "adaptation": "Preserve compiler UV arrays; floor texture transform derives target repeat/gameunit. RockFace/Boulder atlases excluded from arbitrary terrain.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://doc.babylonjs.com/toolsAndResources/assetLibraries/materialsLibrary/triPlanarMat",
+      "type": "official engine documentation",
+      "technique": "Tri-planar mapping avoids abrupt terrain UV changes by projecting across three axes.",
+      "adaptation": "Use equivalent world-space albedo projection on StandardMaterial plugin so fixed-light comparison and immutable compiler UVs remain.",
+      "decision": "test full scope after proof; do not install materials library merely for this one pass."
+    }
+  ],
+  "negativeFindings": [
+    "Direct Octopath cave-material search did not yield a new usable developer recipe. Use neighboring Japanese developer techniques explicitly as hypotheses, not Octopath implementation claims."
+  ],
+  "hypothesis": "Compatible stone/wood part reuse and quiet natural rock families will let approved enclosing geometry read as cave masses instead of tiled debug stripes.",
+  "referencePixelsUsedAsRuntimeAssets": false,
+  "characterTransfer": {
+    "readOnly": [
+      "hd-2d/art-rsi/skills/character-art/SKILL.md",
+      "hd-2d/art-rsi/iterations/SCORECARD.md"
+    ],
+    "hypothesis": "Broad quiet masses and selective detail: reduce uniformly high-contrast rock/floor noise, preserve crisp bridge/stair role separation. Native landscape and portrait must demonstrate readability. Character imagegen route does not establish procedural-map art success.",
+    "evidenceLimit": "loop04 contour pair tied and evaluator sensitivity uncertain; no blanket success claim."
+  }
+}

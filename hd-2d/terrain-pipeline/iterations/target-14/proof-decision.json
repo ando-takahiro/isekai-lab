@@ -1,0 +1,25 @@
+{
+  "decision": "adopt integration proof; authorize cave-scope expansion",
+  "nativeStatus": "passed",
+  "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+  "sameFrozen13": true,
+  "captures": 6,
+  "lookCycles": 6,
+  "switches": 18,
+  "textureErrors": [],
+  "invariants": {
+    "compileArraysUnchanged": true,
+    "sourceTransformsUnchanged": true,
+    "supportDescriptorUnchanged": true,
+    "lookSwitchCompiles": 0,
+    "fixedEndRingMaxDelta": 0
+  },
+  "liveCountsStable": true,
+  "parentVisualEvidence": [
+    "Native bridge closeup replaces orange repetitive fine markings with quiet grey-brown aged boards; endpoints/placement remain aligned.",
+    "Accepted floor palette at far landing has compatible stone scale and preserved terrain curvature.",
+    "One chunk boundary remains intentionally visible in proof; do not extend chunk-specific paving blindly to all natural floor."
+  ],
+  "captureLimit": "Proof fullviews include inspector because setLook rebuilds it; bridge crops are clean and all target surfaces visible. Capture script now uses persistent CSS for final clean fullviews.",
+  "next": "World-projected natural rock/earth families + stone landing/stairs; preserve physicalshape/fixedlight."
+}

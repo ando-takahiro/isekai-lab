@@ -1,0 +1,633 @@
+{
+  "htmlSha256": "910f822d3c2e9c69e006b7163649a4c739eab73b32351a9fdfdd3cec29444852",
+  "inputSha256": "6cdc4ae7bee6a6799cbc795525acf2c881337bf064d56c91decb4c9cb10504c8",
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "textureSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "capture": {
+    "basis": "geometry-only; frozen texture source; existing unlit/height/wire modes",
+    "htmlSha256": "910f822d3c2e9c69e006b7163649a4c739eab73b32351a9fdfdd3cec29444852",
+    "requestedCutaway": "on",
+    "requestedView": "oblique",
+    "requestedRenderer": "native Metal",
+    "status": "passed",
+    "captures": [
+      {
+        "name": "landscape",
+        "mode": "material",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-material.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -19.555555555555554,
+            "right": 19.555555555555554,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "height",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-height.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -19.555555555555554,
+            "right": 19.555555555555554,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "normal",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-normal.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -19.555555555555554,
+            "right": 19.555555555555554,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "wire",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-wire.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -19.555555555555554,
+            "right": 19.555555555555554,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "material",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-material.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -5.073943661971831,
+            "right": 5.073943661971831,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "height",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-height.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -5.073943661971831,
+            "right": 5.073943661971831,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "normal",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-normal.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -5.073943661971831,
+            "right": 5.073943661971831,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "wire",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-wire.png",
+        "stats": {
+          "vertices": 81081,
+          "triangles": 138148,
+          "terrainCells": 72,
+          "exposedCliffs": 36,
+          "waterCells": 618,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [],
+        "cutawayHiddenMeshes": [],
+        "cutawayActive": false,
+        "sectionActive": true,
+        "sectionPlane": {
+          "normal": [
+            -0.11957891356694492,
+            0.9578262852211513,
+            -0.2612846929492783
+          ],
+          "offset": 3.504822338247429
+        },
+        "sectionCapTriangles": 0,
+        "cameraLocked": true,
+        "cameraPose": {
+          "alpha": -2,
+          "beta": 1.1,
+          "radius": 44,
+          "target": [
+            23.0807,
+            -0.3,
+            21.5465
+          ],
+          "ortho": {
+            "left": -5.073943661971831,
+            "right": 5.073943661971831,
+            "top": 11,
+            "bottom": -11
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        },
+        "renderedMeshes": 298,
+        "bounds": {
+          "min": [
+            2.5393919778450114,
+            -15.002091663517808,
+            1.1527168125522183
+          ],
+          "max": [
+            50.695445834951705,
+            9.800650000000003,
+            60.89762118597642
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      }
+    ],
+    "errors": [],
+    "networkRequests": []
+  },
+  "stats": {
+    "vertices": 81081,
+    "triangles": 138148,
+    "terrainCells": 72,
+    "exposedCliffs": 36,
+    "waterCells": 618,
+    "objects": 11
+  },
+  "physicalCave": {
+    "caveGeometryUnchanged": true,
+    "beforeSha256": "adbfe22f75b00ab64ff4390075f08b623439e7f6bbe084d563ddbb142a4a032a",
+    "afterSha256": "adbfe22f75b00ab64ff4390075f08b623439e7f6bbe084d563ddbb142a4a032a",
+    "beforeWaterCells": 368,
+    "afterWaterCells": 618
+  },
+  "sourceFreeze": "section final + bounded inertia/diagnostic lock repair",
+  "sources": {
+    "src/textures.ts": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+    "src/contour.ts": "2e6434914b2d348d8049feb7bb512d95f2233f4451de2593fbf24cd24b03aad4",
+    "src/heightfield.ts": "8c7af10d65db1f6fce53402a12988b993b7423c8407d55c222ab1d54f638e437",
+    "src/cave-columns.ts": "84fd94f62ba1400aa5c776a209a2e227d1d78bf02cc28c5ad99fdf668676ae4d",
+    "src/cave-volume.ts": "e84aee8d8cb345ea3b85d81a27f84eba7ed2ef21c148dc78b5be6824c0a7e041",
+    "src/contracts.ts": "97f45a8e22fddba842cc1f361f3575243a45341f92c700bb9d181ff88ba396fe",
+    "src/entry.ts": "e154e63eb97b212a67906aa9ed5d8ac1b24a509f8ed4c5b8c8282dd97f4c8bc1",
+    "src/compile.ts": "2d8e025e9f3d3ccb3e7dcff32f697e9349d8eadaf1038b75842b85059372d46b",
+    "src/boundary-runs.ts": "beed826378fef9e60e50df07143ed3883e51478e2b8b83a5433b573ab5404db6",
+    "src/view.ts": "b2f338cd9b90a8afc0d19ae5df173d8a4856a6b037838e1c736b25d4237b9299",
+    "src/section.ts": "6bc866fd6fb5acec1764b96fbdaa6c3e1681b460979210bf985c3bd413cff627",
+    "src/rim.ts": "026b656d084a774547fab75aaa3d6c3a580cb26b3d89c5952b43f7fd32e6d4fc",
+    "scripts/run.mjs": "7fd4cdfca968b0598b89037f5f457c7e5a1bc45093e68d59f68e29d6fec8ba97",
+    "scripts/export-cave-columns.mjs": "c14505d702425ae821a27f5f33a4d9cf84c561b92c2313301b99d28ef42c5e5a",
+    "scripts/capture.mjs": "6c4145d5be7e0f9fc54b479690868d29d8c78c2c968a2dba7fcce3a5994470c5",
+    "scripts/build.mjs": "630d284f7a61b8e68d089c027077c3cdc086a432fef2c3a90a1ff3079caf8a83",
+    "scripts/verify-artifacts.mjs": "8f1ff9e164fdd66ee990a650d46d198748dd4af8329273339ed3f5bc8d9b1a72",
+    "scripts/capture-shape.mjs": "9ca58f0f2e062db1c15e394dc5ce95f3d729069003b9fa88e194e250374d48ad",
+    "scripts/verify-offline.mjs": "d6e19f1a6b859c7c9239f4c26017967496b77888fdafa8e85d8a62ae3a41fa34",
+    "scripts/compile.mjs": "b0ef6d6e5b6f775d7dd73934f35dc95af4bbb98521910a357421a3fc7775d315"
+  },
+  "archive": ".local/artifacts/terrain-shape-target-10"
+}

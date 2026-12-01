@@ -1,0 +1,15 @@
+{
+  "baseline": "../target-16/cave-fracture.agent.json",
+  "baselineMapSha256": "f75b37503d4eee3fbf910b1eef3bdd74af25ef228a365fad72ce5577dc53a91e",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "question": "Can differently inclined rock masses replace the rear doorway and bright path with a deep, exposed fault?",
+  "scope": "Rear ground, inner wall and opening geometry. Walkways, water, structures, camera and scene lights are fixed. Apply depth shading only to the deep natural rock in the final material view; compare geometry in clay mode under the fixed scene lights.",
+  "acceptance": [
+    "The rear opening reads as staggered rock around a diagonal gap instead of a doorway with a straight lintel and jambs.",
+    "The near walkway and farther, unwalkable surfaces are visible as different depths.",
+    "The altar and bridge remain readable. Four authored sightlines, the 969 walk samples and closed mesh topology pass.",
+    "Fixed-camera landscape and portrait native screenshots show the effect, including a clay-mode control."
+  ],
+  "artifactRoot": ".local/artifacts/terrain-shape-target-17"
+}

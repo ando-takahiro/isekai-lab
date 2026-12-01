@@ -1,0 +1,10 @@
+{
+  "mode": "built-in image_gen edit",
+  "inputs": [
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+      "role": "original project-generated edit target"
+    }
+  ],
+  "prompt": "Use case: precise-object-edit\nAsset type: one original tileable diffuse wood texture for the existing 3D bridge members of a small HD-2D game map.\nInput image 1 is the edit target: the project's own original generated wood-v2 texture. Preserve horizontal grain orientation (U / left-to-right), full square coverage, seamless material purpose, and quiet broad surface structure. Edit the surface only, not a scene or prop.\nPrimary request: age this visibly new, saturated orange-brown wood into worked timber that has weathered to muted gray-brown and smoky taupe, with a little residual warm brown in deeper grain. Reduce red/orange saturation substantially while preserving readable dark/light material variation. Make it feel dry, old and solid rather than freshly varnished, plastic, uniformly gray, or rotten.\nMaterials/detail: mostly broad quiet gray-brown wood fibers running horizontally, modest grouped lighter worn fibers, restrained darker longitudinal grain and a few fine shallow checks along the grain. Keep marks at medium readable scale for small game props; no uniformly noisy scratch field or giant decorative knots. Tool-worked longitudinal direction remains evident. The geometry supplies separate boards and rounded corners: do NOT paint board boundaries, brick-like rectangles, bevel outlines, shadows, painted highlights around the border, nails, or objects into this texture.\nLighting: neutral intrinsic diffuse colors, flat even illumination, no directional lighting, no cast shadows, no AO gradients, no specular/varnish/wet shine, no bloom or vignette.\nComposition: one square material fills every pixel, orthographic material swatch, tileable all four edges; no perspective, text, border, grid, before-after layout, transparent areas or additional objects. Original texture authored from input 1 only; no commercial-game or third-party painting pixels."
+}

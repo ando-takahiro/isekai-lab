@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "selected": "fault-clean",
+  "baseline": {
+    "inputSha256": "f75b37503d4eee3fbf910b1eef3bdd74af25ef228a365fad72ce5577dc53a91e",
+    "fixedCamera": true,
+    "views": [
+      {
+        "file": "landscape-material.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "484639843edc0d019ea2066f0f541ed87cd9ae6338cb67d25d7108a818335639"
+      },
+      {
+        "file": "landscape-clay.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "67e51de004851d480b56052fa479dd11a089d0ab58340a93472de9ddbc9af023"
+      },
+      {
+        "file": "portrait-material.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "139baa0d3b5fde21918354f7ebd78b9e8b83ccad6d98e42cdac21e1e698e7407"
+      },
+      {
+        "file": "portrait-clay.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "1da312c1b2ae9eed48bac2f55bd158eca71555e3bf1eeb1b7f67b0bf7f1d2c29"
+      }
+    ]
+  },
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "validatedMap": {
+    "status": "passed",
+    "inputSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+    "stats": {
+      "vertices": 498515,
+      "triangles": 804470,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "compileSeconds": 152.119872375,
+    "minBoundaryClearance": [
+      5.612346702771017,
+      3.429159647854128,
+      5.606191535923838
+    ],
+    "roofCutLimit": 14.1,
+    "minDesignRoofThickness": 6.9,
+    "scope": "In-bounds physical scene, frozen input controls, and clearance to the modeled outer boundary."
+  },
+  "capture": {
+    "status": "passed",
+    "variant": "fault-clean",
+    "inputSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+    "htmlSha256": "a8d1f0a1c95362ab24f58130c8594c102f3e8afb189392240d7cc88b59b98e40",
+    "errors": [],
+    "blockedNetwork": [],
+    "views": [
+      {
+        "file": "landscape-material.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "54e5d5d4adf97aab27516b639172873637f8dcb59f7fbc8af68a7c8be588e602"
+      },
+      {
+        "file": "landscape-clay.png",
+        "viewport": [
+          1280,
+          720
+        ],
+        "sha256": "6b67fcf3a7f37d0b77e1263a626489e89b3815bcf5ec494b90881e63621fad1f"
+      },
+      {
+        "file": "portrait-material.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "338ed36ba3e4f060af3f021fd251765707a6f19d5bbc29c521bcef2a7e473498"
+      },
+      {
+        "file": "portrait-clay.png",
+        "viewport": [
+          393,
+          852
+        ],
+        "sha256": "a361c8a1d2e47e7ef9a310345d5c4bab0b43bcc9099300402e82667f6ad21bc5"
+      }
+    ],
+    "readySeconds": 101.42764225,
+    "scene": {
+      "stats": {
+        "vertices": 498515,
+        "triangles": 804470,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "appearanceErrors": [],
+      "cutaway": false,
+      "section": false,
+      "resources": {
+        "meshes": 1104,
+        "materials": 21,
+        "geometries": 1104,
+        "textures": 11
+      },
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+    }
+  },
+  "walkSamples": 969,
+  "walkErrors": 0,
+  "vistaRays": 4,
+  "vistaObstructions": 0,
+  "mesh": {
+    "connectedSurfaceComponents": 1,
+    "openEdges": 0,
+    "nonmanifoldEdges": 0,
+    "degenerateTriangles": 0
+  },
+  "firstTrial": "Angled cuts but the unshaded deep floor read as a large pale disk.",
+  "secondTrial": "Recessed and shortened the opposing shelves and shaded the deep natural rock. Topology found old hanging rock with severed roots.",
+  "decision": "Local art improvement adopted after removing detached pieces. Independent review found the doorway replaced by a fault and drop, with some rounded darkness and a vertical edge remaining.",
+  "checks": {
+    "rootBuild": "passed",
+    "rootTypes": "passed",
+    "rootTests": 42,
+    "hdBuild": "passed",
+    "hdTypes": "passed",
+    "hdTests": 65,
+    "terrainTypes": "passed",
+    "terrainTests": 60
+  }
+}

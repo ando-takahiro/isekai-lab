@@ -1,0 +1,12 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {riverFootprint} from './water-footprint.mjs';
+const here=import.meta.dirname,source=JSON.parse(await readFile(resolve(here,'../target-09/cave-volume.agent.json'))),cave=source.layers.find(l=>l.type==='cave-volume');
+const water=source.layers.find(l=>l.type==='water'),footprint=riverFootprint(source,cave,water.level,[21,14.9]);
+const repaired=structuredClone(source);repaired.layers.find(l=>l.type==='water').tiles=footprint.tiles;repaired.name='洞窟09 · 川の接続水面だけ修正';
+const fixed=structuredClone(repaired),alpha=fixed.sceneView.alpha,F=[-Math.cos(alpha),-Math.sin(alpha)],normal=[-.3*F[0],1,-.3*F[1]],offset=-3.6+.3*(F[0]*21+F[1]*17);
+delete fixed.sceneView.cutaway;fixed.sceneView.locked=true;fixed.sceneView.section={normal,offset,cap:false};fixed.name='洞窟10 · 固定視点と連続した断面';
+const capped=structuredClone(fixed);capped.sceneView.section.cap=true;capped.name='洞窟10 · 岩の切断面を表示';
+for(const[name,spec]of[['cave-water-fixed.agent.json',repaired],['cave-section.agent.json',fixed],['cave-section-cap.agent.json',capped]])await writeFile(resolve(here,name),JSON.stringify(spec)+'\n');
+await writeFile(resolve(here,'water-footprint.json'),JSON.stringify(footprint.report,null,2)+'\n');
+console.log(JSON.stringify({section:fixed.sceneView.section,water:footprint.report}));

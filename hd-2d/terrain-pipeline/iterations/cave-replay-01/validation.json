@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "nodeVersion": "v25.6.1",
+  "checks": {
+    "authoredInput": true,
+    "browserMeshMatchesNode": true,
+    "viewerMatches": true,
+    "savedCaveShotsMatch": true,
+    "bankClayChangesAtSameCamera": true,
+    "offline": true,
+    "retainedFiles": true
+  },
+  "author": {
+    "sha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+    "retainedSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef"
+  },
+  "bank": {
+    "inputSha256": "0b0a2b496c822be359ca2e70530d1888af020cc25e97e272f8e96b24f9336dfb",
+    "repeatedInputSha256": "0b0a2b496c822be359ca2e70530d1888af020cc25e97e272f8e96b24f9336dfb",
+    "compiledSha256": "afbfa1ea81b54a0aa571079b6a5ad093645e5f33494d0be7d89b8db963257639",
+    "repeatedCompiledSha256": "afbfa1ea81b54a0aa571079b6a5ad093645e5f33494d0be7d89b8db963257639",
+    "editedCompiledSha256": "d2eed6871ce66a70bfb9d83e03b41def63a390d98303a4ddfd270f8472851543",
+    "locality": {
+      "fixedLane": {
+        "minX": 3,
+        "maxX": 16,
+        "minZ": 8,
+        "maxZ": 10,
+        "height": 0.32
+      },
+      "changedCell": {
+        "x": 14,
+        "z": 5
+      },
+      "waterLevel": -0.62,
+      "changedCells": [
+        {
+          "x": 14,
+          "z": 5
+        }
+      ],
+      "unchanged": [
+        "west-boundary",
+        "east-boundary",
+        "fixed-walk-lane"
+      ],
+      "desiredTriangleCounts": {
+        "before": 63,
+        "after": 59
+      }
+    }
+  },
+  "node": {
+    "inputSha256": "c083c67230b219bd0047f7bed4239ffef549fd7e04c6d1d1efb4473f7585eed9",
+    "compiledSha256": "ef71116411eabd6a6b972c7b1472ea150b3830028b69bd2277d9836c0cc92e2c",
+    "stats": {
+      "vertices": 498515,
+      "triangles": 804470,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "bounds": {
+      "min": [
+        -12.387653297228983,
+        -27.570840352145872,
+        -19.393808464076162
+      ],
+      "max": [
+        86.6349843038882,
+        13.725255627511206,
+        136.80761074521604
+      ]
+    },
+    "compileSeconds": 982.850712417
+  },
+  "browser": {
+    "chromeVersion": "158.0.8127.88",
+    "errors": [],
+    "blockedNetwork": [],
+    "cave": {
+      "compiledSha256": "ef71116411eabd6a6b972c7b1472ea150b3830028b69bd2277d9836c0cc92e2c",
+      "stats": {
+        "vertices": 498515,
+        "triangles": 804470,
+        "terrainCells": 72,
+        "exposedCliffs": 36,
+        "waterCells": 295,
+        "objects": 11
+      },
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "shots": [
+        {
+          "file": "cave/landscape-current.png",
+          "sha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37"
+        },
+        {
+          "file": "cave/landscape-local.png",
+          "sha256": "ca9a16aa33a7cee237940d8e892920ac9d24d130ad6f2f792a327658212df431"
+        },
+        {
+          "file": "cave/landscape-ramp.png",
+          "sha256": "8111e0025bc37fb457b0ed01ffe76e31f4be281c73842e56e2419e3d55dbbf7c"
+        },
+        {
+          "file": "cave/landscape-fog.png",
+          "sha256": "db711d8112521a82300c2b41c8b852ba7b7ae59463dbde8c2eb59316c8cfadb0"
+        },
+        {
+          "file": "cave/landscape-finish.png",
+          "sha256": "294975345ef129bb2d877ba420358d92fa1e85238fefe7220bf68dca91264dd0"
+        },
+        {
+          "file": "cave/portrait-current.png",
+          "sha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d"
+        },
+        {
+          "file": "cave/portrait-local.png",
+          "sha256": "843712ae69082199d9b52c1196f076ec05a43ba9ecd4ce686af26526b01de35a"
+        },
+        {
+          "file": "cave/portrait-ramp.png",
+          "sha256": "42e7dc889e3ae41e0418c1c00399c9b3f12871a6b843426d00b2cb3497db0adc"
+        },
+        {
+          "file": "cave/portrait-fog.png",
+          "sha256": "c514f0874e4b9f1e0c56dc3699fcb5a6c7f8d67829a5892e7170409c9939e105"
+        },
+        {
+          "file": "cave/portrait-finish.png",
+          "sha256": "3fba5a331684c49c23485c9e7e481809293b5b37feff0b71213eeaf9aa1fd1c8"
+        }
+      ]
+    },
+    "bank": [
+      {
+        "file": "bank/landscape-original.png",
+        "sha256": "5f11e095333bfa8f87b14017a8c9999dbbb60e28733a0a839458a6b0b4856b47",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -7.466666666666667,
+            "right": 7.466666666666667,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/landscape-original-clay.png",
+        "sha256": "44b7495168bf766c6958cb10d8bede5938ae1f99025ca08db62878e0aedbdb43",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -7.466666666666667,
+            "right": 7.466666666666667,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/landscape-edited.png",
+        "sha256": "2a6777fd2225c5ffbf1587bc66736eea6d1bf8b605d532a1d9f2a9a8ae97eca8",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -7.466666666666667,
+            "right": 7.466666666666667,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/landscape-edited-clay.png",
+        "sha256": "b75aeb9c3ddf8883c9385c3fa5253fa7ea69ad6780ffeb7b396823db9ca89e4a",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -7.466666666666667,
+            "right": 7.466666666666667,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/portrait-original.png",
+        "sha256": "d11d73ab546220897a8bcef81e5093074049b22d16aefc2c8d29726edc2622a0",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -1.9373239436619718,
+            "right": 1.9373239436619718,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/portrait-original-clay.png",
+        "sha256": "f9a388334bba230c4dc650a1cc79a342063f2781a921adb37a7c0608ebc28162",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -1.9373239436619718,
+            "right": 1.9373239436619718,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/portrait-edited.png",
+        "sha256": "db26dc235e2136e25edbcfd9e03372e2a6585b760ccb9323dd6622c40441a994",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -1.9373239436619718,
+            "right": 1.9373239436619718,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      },
+      {
+        "file": "bank/portrait-edited-clay.png",
+        "sha256": "5f4a2e08c41c99610c8918d96ec86d9ece96e4171de13a40d4b60dad2bed6701",
+        "camera": {
+          "alpha": -0.72,
+          "beta": 1.06,
+          "radius": 24,
+          "position": [
+            20.740204387386306,
+            11.532929964652661,
+            -9.70522800564556
+          ],
+          "target": [
+            5,
+            -0.2,
+            4.1
+          ],
+          "projection": "orthographic",
+          "mode": 1,
+          "fov": 0.8,
+          "near": 1,
+          "far": 10000,
+          "ortho": {
+            "left": -1.9373239436619718,
+            "right": 1.9373239436619718,
+            "top": 4.2,
+            "bottom": -4.2
+          },
+          "inertia": {
+            "alpha": 0,
+            "beta": 0,
+            "radius": 0,
+            "panX": 0,
+            "panY": 0
+          }
+        }
+      }
+    ]
+  },
+  "caveShots": [
+    {
+      "file": "cave/landscape-current.png",
+      "sha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37",
+      "matches": true
+    },
+    {
+      "file": "cave/landscape-local.png",
+      "sha256": "ca9a16aa33a7cee237940d8e892920ac9d24d130ad6f2f792a327658212df431",
+      "matches": true
+    },
+    {
+      "file": "cave/landscape-ramp.png",
+      "sha256": "8111e0025bc37fb457b0ed01ffe76e31f4be281c73842e56e2419e3d55dbbf7c",
+      "matches": true
+    },
+    {
+      "file": "cave/landscape-fog.png",
+      "sha256": "db711d8112521a82300c2b41c8b852ba7b7ae59463dbde8c2eb59316c8cfadb0",
+      "matches": true
+    },
+    {
+      "file": "cave/landscape-finish.png",
+      "sha256": "294975345ef129bb2d877ba420358d92fa1e85238fefe7220bf68dca91264dd0",
+      "matches": true
+    },
+    {
+      "file": "cave/portrait-current.png",
+      "sha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d",
+      "matches": true
+    },
+    {
+      "file": "cave/portrait-local.png",
+      "sha256": "843712ae69082199d9b52c1196f076ec05a43ba9ecd4ce686af26526b01de35a",
+      "matches": true
+    },
+    {
+      "file": "cave/portrait-ramp.png",
+      "sha256": "42e7dc889e3ae41e0418c1c00399c9b3f12871a6b843426d00b2cb3497db0adc",
+      "matches": true
+    },
+    {
+      "file": "cave/portrait-fog.png",
+      "sha256": "c514f0874e4b9f1e0c56dc3699fcb5a6c7f8d67829a5892e7170409c9939e105",
+      "matches": true
+    },
+    {
+      "file": "cave/portrait-finish.png",
+      "sha256": "3fba5a331684c49c23485c9e7e481809293b5b37feff0b71213eeaf9aa1fd1c8",
+      "matches": true
+    }
+  ],
+  "viewer": {
+    "sha256": "b06a12ef5d702e3a5e1ef2435daeb661eb865e655d1f6964a67fe4d1833e3fd5",
+    "retainedSha256": "b06a12ef5d702e3a5e1ef2435daeb661eb865e655d1f6964a67fe4d1833e3fd5"
+  },
+  "retained": {
+    "files": 52,
+    "sha256": "a98b449d324db773dc8ab732865889ef11b35e67019a76c28d7b60eb5a38ee7f",
+    "unchanged": true
+  }
+}

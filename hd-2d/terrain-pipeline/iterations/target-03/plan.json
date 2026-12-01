@@ -1,0 +1,9 @@
+{
+  "scope": "shape only; no material/light/prop-scatter edits",
+  "hypothesis": "Changing cliff cross-sections into deliberate broad planes and undercuts will add natural volume that boundary smoothing alone did not provide.",
+  "baseline": "../target-02/candidate-contour-coarse.html",
+  "input": "coarse36x28 layered geometry data, unchanged contour strengths, rejected edge options OMITTED",
+  "gate": "Actual normal/height/material views: visible medium planes and supported overhang/ledge structure, no new grid cadence or collapsed narrow supports. Do not infer success from test pass.",
+  "decision": "pending",
+  "stagnationReview": "Boundary-only approaches improved continuity but did not achieve rock volume; fairing worsened striping. Change construction family rather than another smoothing parameter tweak."
+}

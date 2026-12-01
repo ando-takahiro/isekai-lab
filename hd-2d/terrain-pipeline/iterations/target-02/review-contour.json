@@ -1,0 +1,10 @@
+{
+ "decision":"defer as shape method; retain optional kernel as experimental checkpoint",
+ "targetArtDecision":"defer",
+ "reviewer":"independent terra_worker, read-only; geometry only",
+ "evidence":["capture-coarse-fast/landscape-normal.png","capture-coarse-fast/landscape-height.png","fixture-capture/landscape-normal.png","../target-01/capture-02/landscape-normal.png"],
+ "observedGain":"Connected rounded outer and inner contours, hole closure and broad portions less cell-column-like.",
+ "remainingDefects":["Periodic vertical flutes/scallops remain on exposed walls","Broad planar top pads with uniform rounded trim","Extruded cutouts rather than nested natural shelves","Large right/back masses retain box-like faces"],
+ "nextRule":"Region-scale coherent edge displacement/fairing shared by rim and wall, constrained for holes and thin supports; no props/material/light changes.",
+ "limits":"No numeric score, no target parity, no skill generalization claim. High resolution timed out under SwiftShader; coarse input and Metal backend allowed actual inspection."
+}

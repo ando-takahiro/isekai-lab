@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29 JST",
+  "queries": [
+    "アクワイア オクトパストラベラー 背景 マップエディター 地形 ブロック 岩 構図 奥行き UNREAL FEST 2018 制作講演",
+    "洞窟 地形 垂直 斜洞 断層 霧穴 福井県立恐竜博物館 地質 調査 日本 洞窟 断面"
+  ],
+  "references": [
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p61",
+      "observation": "ACQUIRE identifies the blockiness of editor terrain and separates authored paths from modular surrounding landforms.",
+      "decision": "Preserve the existing authored walkway and sculpt the non-walking rock and the spaces between shelves separately."
+    },
+    {
+      "url": "https://www.dinosaur.pref.fukui.jp/archive/memoir/memoir006-035.pdf",
+      "observation": "The field survey describes an inclined cave in relation to its fault and rock contact.",
+      "decision": "Use the broad tilted opening as the first design hypothesis. The art model does not simulate a geological process."
+    }
+  ],
+  "negativeFinding": "The ACQUIRE material supports path and surrounding-rock composition. It does not prescribe our volumetric representation.",
+  "characterSkillTransfer": "Judge the large silhouette and overlap first, then let smooth shadow and short local edges describe the rock. Character source and evidence are read-only."
+}

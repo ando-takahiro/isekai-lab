@@ -1,0 +1,20 @@
+{
+  "geometryDirectionDecision": "adopt narrowly as default working geometry",
+  "targetArtDecision": "defer; far from target art parity",
+  "independentReviewer": "/root/shape04_review, explicitly terra_worker, read-only actual-image review",
+  "observedGain": [
+    "Universal thin collars reduced while retaining broad nonvertical cliff sections",
+    "Distinct high central-back mass, continuous right ridge and low central-right ledge are readable",
+    "Height view shows foreground lowland -> middle/back rock mass hierarchy"
+  ],
+  "remainingDefects": [
+    "Long extruded walls persist at front-left and right perimeter",
+    "Periodic vertical scallops/bands still reveal the grid/renderer",
+    "Insufficient interrupted shelves, deep recesses and overhangs",
+    "Connected cavern ceiling/enclosure still missing"
+  ],
+  "comparisonLimit": "This is a new authored48x38 composition at0.5, not fixed-mask/pixel A/B. Camera orbit and implementation unchanged, auto-fit responds to height/bounds. Material source frozen.",
+  "nextBoundedTask": "Keep this broad region/mass hierarchy; introduce physically broad, interrupted cut/buttress surfaces on long walls without returning to universal collars. User sub-cell noise/softness and material-boundary integration remain hypotheses.",
+  "skillClaim": "Evidence-backed local technique only; no generalization or skill-quality score claim.",
+  "finalViewReview": "Explicit terra reviewer inspected portrait-normal, landscape-material and landscape-wire; no new obvious break, floating bridge/stairs or route-obscuration blocker. Not a gameplay/navmesh or phone-performance proof."
+}

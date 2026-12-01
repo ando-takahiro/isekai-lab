@@ -1,0 +1,19 @@
+{
+  "viewerDecision": "固定観察版と水面修正は採用",
+  "artDecision": "洞窟の造形方式は引き続き保留",
+  "summary": "水路と両岸、橋の着地点が安定して読め、区画ごとの飛び飛びの消失は大きく減りました。一方、丸箱状の大きな空洞、経路下の板に見える岩量、奥右の櫛状反復は残ります。",
+  "reviewer": "shape04_review, explicit terra_worker, actual final landscape-normal/material and portrait-normal plus cap-fast",
+  "capDecision": "既定不採用：大きな平坦岩面が前景と水路を覆い、可読性が悪化する",
+  "adopted": [
+    "fixed camera for diagnosis",
+    "continuous section instead of whole chunk deletion",
+    "river surface generated from connected carved void"
+  ],
+  "notProven": [
+    "natural cave art",
+    "far descent depth",
+    "full-route portrait readability",
+    "free camera playability"
+  ],
+  "nextBoundedTask": "Keep10view fixed and08as visual reference. Diagnose farwall comb-pattern and underside plate in source geometry/normal reconstruction before authoring more rooms or adding noise."
+}

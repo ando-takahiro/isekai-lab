@@ -1,0 +1,15 @@
+{
+  "decision": "遠景を開く方向は保持。既定版への採用は保留",
+  "summary": "奥に少なくとも三段の下降棚と空隙が見え、通路・祭壇・階段・橋を隠しません。一方で水平帯の反復と高い側壁が強く、自然な岩塊への改善は未完です。",
+  "reviewer": "shape04_review, explicit terra_worker; actual final landscape-normal/material and portrait-normal",
+  "findings": [
+    "3+ separated receding shelf groups are visible",
+    "Route, altar/stair and bridge remain readable in landscape",
+    "No obvious isolated floating fragment or torn mesh",
+    "Long horizontal bands read as stacked plates",
+    "High vertical sidewalls remain too strong",
+    "Portrait crops complete altar/bridge route"
+  ],
+  "parentDecision": "Agree: preserve experimental data/cap/view capability and explicit limitations; retain approved06 as default.",
+  "nextBoundedTask": "Break only one rear shelf into a thicker connected buttress and a shorter offset ledge; preserve visible gaps rather than add another parallel band. Keep fixed camera and frozen appearance."
+}

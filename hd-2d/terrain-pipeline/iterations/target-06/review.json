@@ -1,0 +1,12 @@
+{
+ "geometryDecision":"adopt locally: exposed top-to-cliff rounding and soil-to-rock lip geometry",
+ "targetArtDecision":"defer; not a completed material blend or target-art match",
+ "independentReviewer":"/root/shape04_review, explicitly terra_worker, read-only actual-image review",
+ "observedGain":["Rounded upper lip is visible compared with the previous hard right-angle transition","Broad top planes, primary cliff faces and height hierarchy remain legible","Material-mode soil top visibly wraps over the exposed lip toward the rock wall"],
+ "finalViewCheck":"Reviewer inspected landscape-material and portrait-normal. Bridge, stairs, route and support relationships retained; no new obvious break, floating structure or closed hole.",
+ "remainingDefects":["Rounded lip can read as a uniform belt rather than varied weathered rock","Existing vertical scallops remain","No internal coplanar material color blending","Broader cave enclosure and target art remain incomplete"],
+ "technicalRepair":"Parent review found shared-object repeated displacement and inserted-cut original-height issues in valid option combinations. Sol worker repaired both and added a combination regression. Current rim-only output SHA stayed identical before/after repair.",
+ "comparisonBasis":"Same masks, authored heights, objects, deeper wall rings, XZ footprint, bounds, indices, triangle count, camera implementation, textures and lighting. Only derived near-rim Y and resulting normals differ. Before/after bounds match exactly.",
+ "next":"Preserve the local gain; later vary edge treatment intentionally without melting broad rock cuts. Coordinate geometry and appearance for internal material boundaries rather than claiming geometric lip rounding implements color blending.",
+ "skillClaim":"Local technique observed on cave and hole fixture. No general art-quality or new-keyword generalization claim."
+}

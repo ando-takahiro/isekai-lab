@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    "背景 メイキング 洞窟 パース カメラ 内部 構図",
+    "ゲーム 背景 制作 カメラ 画角 室内 レンズ CGWORLD"
+  ],
+  "sources": [
+    {
+      "url": "https://cgworld.jp/interview/201604-camera.html",
+      "author": "長尾健作氏の画角講座・CGWORLD取材",
+      "read": true,
+      "technique": "画角と撮影位置は見え方・心理的な印象を変える。",
+      "adaptation": "内部に置いた透視カメラと控えめな40度の縦画角を試す。これは目標ゲームの実測値ではない。"
+    },
+    {
+      "url": "https://akiraogawa.com/game-environment-method-tpvg",
+      "author": "背景アーティスト自身の制作解説",
+      "read": true,
+      "technique": "前中遠景と地面の読解、細部より先に構図を決定する。",
+      "adaptation": "前景の地面で模型の外側を隠し、道と橋を残して奥の空間を広げる。"
+    },
+    {
+      "url": "https://www.yasudagabou.jp/study/アイレベル-構図-画角/",
+      "read": false,
+      "reason": "403。検索断片を採用根拠にはしない。"
+    }
+  ],
+  "rejected": "広角だけで洞窟を大きく見せる、面の削除でカメラの外部配置を隠す。"
+}

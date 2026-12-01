@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "scope": "Topology-sensitive contour rim kernel only; no textures, shaders, lights, objects, XZ footprint, or sampling density changed.",
+  "typecheck": "npx tsc -p hd-2d/terrain-pipeline/tsconfig.json: passed",
+  "tests": "node --disable-warning=ExperimentalWarning --test hd-2d/terrain-pipeline/tests/*.test.ts: 17/17 passed (14 existing + 3 rim regressions, including rim + edge fairing + selective section)",
+  "legacySha256": "2e866af772b1007ac36a9e17c615345e4ce9833eb24e25f1d203cb5789073ab1",
+  "candidate": {
+    "vertices": 67706,
+    "triangles": 99656,
+    "changedVertices": 20168,
+    "changedPercent": 29.78761114229167,
+    "maxDrop": 0.22729216500984656,
+    "maxChangedDistance": 0.3370121560805328,
+    "requestedMaxWidth": 0.34,
+    "xzChanges": 0,
+    "indexChanges": 0,
+    "objectChanges": 0,
+    "boundsChanged": false,
+    "statsChanged": false
+  },
+  "fixture": {
+    "finite": true,
+    "badTrianglesAt1e-10": 0,
+    "minimumDoubleArea": 0.0000028519593853364588
+  },
+  "candidateMesh": {
+    "finite": true,
+    "badTrianglesAt1e-10": 0,
+    "minimumDoubleArea": 0.000003830533894115564
+  },
+  "limits": "The rounded lip uses the existing 4-way subcell contour tessellation. Internal coplanar material blending remains future work; this kernel only carries each existing top material down its exposed geometric lip."
+}

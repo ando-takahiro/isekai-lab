@@ -1,0 +1,32 @@
+{
+  "request": "奥へ下がる遠景と、視界を閉じる天井・壁の形状実験",
+  "scope": "Shape only. Frozen texture/light source; no arbitrary object scatter. Separate candidate, preserve approved cave6/functional test7.",
+  "basis": "New authored action framing (alpha -2,beta1.1,height22), baseline shifted X+10,Z+10 into expanded100x108 grid. Control/descending/enclosed share framing. Not a pixel matched comparison with cave6.",
+  "hypothesis": "Low receding ledges open a distant vista; coherent side walls and a hanging variable-bottom ceiling frame the route; camera-only cutaway removes designated obstructing ceiling chunks.",
+  "variants": [
+    "control: previous rising geology at common camera",
+    "descending: lowered existing rear masses plus5 new receding shelves",
+    "enclosed: descending plus2 continuous walls and6 closed variable-bottom ceiling regions",
+    "enclosed cutaway=off: same full geometry without hide"
+  ],
+  "acceptance": [
+    "Recognizable main path/altar/stair/bridge",
+    "At least3 descending depth groups visible",
+    "Ceiling/walls frame rather than bury action stage",
+    "Complete closed ceiling surfaces, no open mesh seams",
+    "Cutaway recomputes with camera and respects manual layer hiding",
+    "Frozen source hashes unchanged",
+    "Actual landscape/portrait PNGs and independent review"
+  ],
+  "skillVersion": "0.7",
+  "skillSha256": "260a4c8a12dc7532896db9db13ea9e5fb37f18c2abeef2e2376ca45bfae00cb2",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-08",
+  "planningReceipt": "Recorded after data authoring started, before first build/render; baseline target06 remains immutable.",
+  "repairs": [
+    "Raise enclosure tops outside action frame; move sidewalls outward",
+    "Vary rear lower fields to avoid common deep extrusion",
+    "After independent defer: remove3 broad rear masses, replace6 thin staggered ledges, end side walls near d10"
+  ],
+  "outcome": "Visible depth improved; default adoption deferred due horizontal plate repetition"
+}

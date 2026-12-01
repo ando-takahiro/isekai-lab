@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29 JST",
+  "baseline": ".local/artifacts/terrain-shape-target-19/comparison.html",
+  "question": "Use a tileable ground material, a tileable growth material and a continuous trampling weightmap to reveal a worn path.",
+  "queries": [
+    "テクスチャ スプラッティング 地形 ウェイトマップ ブレンド ゲーム 日本 Unreal Unity レイヤー 公式",
+    "雪 足跡 レンダーターゲット 地形 デカール 弾痕 ゲーム 日本 Unreal CEDEC 制作者",
+    "terrain texture splatting 2000 original Charles Bloom terrain texture splatting NVIDIA GPU Gems weightmap",
+    "Rise of the Tomb Raider snow deformation heightmap GDC Crystal Dynamics snow trampling rendering GPU Pro snow rendering author"
+  ],
+  "sources": [
+    {
+      "url": "https://gamedev.net/tutorials/programming/general-and-gameplay-programming/texture-splatting-in-direct3d-r2238",
+      "observed": "Nate Glasser's 2005 implementation tutorial demonstrates repeating dirt/grass textures and linearly filtered per-chunk alphamaps, with shared control channels when applicable.",
+      "adaptation": "Keep surface detail in reusable material textures. Sample a lower-resolution weightmap to control their mix."
+    },
+    {
+      "url": "https://docs.unity3d.com/ja/6000.0/ScriptReference/TerrainData.SetAlphamaps.html",
+      "observed": "Unity's primary API example blends two materials with a continuous fractional value and its complement.",
+      "adaptation": "Use one independent weight between 0 and 1 for two layers."
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/landscape-materials?application_version=4.27",
+      "observed": "Epic's Landscape layer documentation distinguishes weight, alpha and height blend. Height blend retains material in small surface depressions during the transition.",
+      "adaptation": "Use trampling at the path scale. Bias the transition by fine rocky relief so plant cover can survive in adjacent recesses."
+    },
+    {
+      "url": "https://api.pageplace.de/preview/DT0400.9781498742542_A37765478/preview-9781498742542_A37765478.pdf",
+      "observed": "Michels and Sikachev describe a dynamic deformation heightmap in Rise of the Tomb Raider. Section 1.6.2 checks foot height to prevent transfers between vertically overlapping snow surfaces at a bridge.",
+      "adaptation": "Precompute this cave's persistent wear. Restrict the mask to the floor surface supporting each route or use the route's authored height as an additional gate."
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/ja-jp/unreal-engine/decal-materials-in-unreal-engine",
+      "observed": "Epic documents decals projected onto surfaces to alter local appearance properties.",
+      "adaptation": "Reserve projected or stamped decals for discrete surface marks. Use the weightmap for a continuous route that also determines plant placement."
+    }
+  ],
+  "negativeFinding": "Charles Bloom's linked original note was inaccessible. The date supported directly by the accessible implementation article is 2005, with no priority claim.",
+  "projectFit": "The existing Babylon cave shader uses repeated world-space projections and samples an RGBA shore map's R channel. A separate linear R8 texture for wear can retain its own resolution and floor association. At 0.25 world units per sample, the 56 by 64 world-unit map footprint gives 224 by 256 samples, or 56 KiB before mipmaps. This is an uncompressed runtime estimate, not the standalone HTML delta. Generate its texels from the existing terrain walk segments and reuse the field to suppress grass placement."
+}

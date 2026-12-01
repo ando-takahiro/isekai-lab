@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29 JST",
+  "queries": [
+    "洞窟 背景 制作 オーバーハング 岩 Houdini メイキング",
+    "背景 イラスト 前景 岩 フレーミング メイキング いちあっぷ"
+  ],
+  "sources": [
+    {
+      "url": "https://nekkino.artstation.com/projects/lRQOmG",
+      "read": true,
+      "author": "Nekkino, creator original Japanese technical description",
+      "finding": "Terrainに洞窟用の道と天井を埋め込む構成。高さ場単独では穴を扱えない。",
+      "adaptation": "歩行路と周囲の岩／天井の形を区別して設計。ただし今回のSDF制約式は独自の実装。"
+    },
+    {
+      "url": "https://www.palmie.jp/lessons/102",
+      "read": true,
+      "author": "Ari氏の制作と公式解説",
+      "finding": "先に道へ向かう全体ラフを決め、遠近感を担う手前の形を重視し、途中でラフに戻って確認。",
+      "adaptation": "歩行帯を先に固定。低い前景を下端へ置き、主経路を隠さないか元構図と比較。動画全編を視聴したとは扱わない。"
+    },
+    {
+      "url": "https://ichi-up.net/2019/02",
+      "read": true,
+      "author": "ゼロモモ, authored original lesson",
+      "finding": "前後関係を先に整理し、重要な輪郭を残す。",
+      "adaptation": "多層化しても道と背景岩を分離して読み、形状の密度を一律に増やさない。"
+    },
+    {
+      "url": "https://cgworld.jp/special/cgwcc2025/session/project-magni/",
+      "read": true,
+      "finding": "エイティングの崖・洞窟のプロシージャル生成の公式講演概要。",
+      "selected": false,
+      "reason": "概要は閲覧したが講演本体未視聴。具体的な制約式やカーブ方法の根拠には使わない。"
+    }
+  ],
+  "rejected": [
+    "AI一般記事のプロンプト提案を主な根拠にしない",
+    "材質・フォグ・照明の変更で造形の成否を隠さない"
+  ],
+  "characterTransfer": "Read-only previous loop-04 summary: native/small silhouettes matter; tied A/B results are not evidence that adding detail improves art. Keep major route silhouette separable."
+}

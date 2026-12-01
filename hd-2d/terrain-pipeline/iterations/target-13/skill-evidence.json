@@ -1,0 +1,18 @@
+{
+  "before": "skill-before.md",
+  "afterVersion": "0.13",
+  "afterSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "lessons": [
+    "Protect supports and headroom before freeing off-route shape; clearance-only bridge/stair routes avoid filling river.",
+    "Scalar support does not prove coarse mesh support; lane and meshing margin differ, and widening has visible cost.",
+    "Intentional rock joins require volume overlap; exact audit exposed true tangent-contact defect."
+  ],
+  "evidence": [
+    "walk-check.json",
+    "topology-check.json",
+    "independent-review.json",
+    "walk-lanes.png"
+  ],
+  "generalization": "Not established; same cave/layout family only.",
+  "packagingValidation": "passed"
+}

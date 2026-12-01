@@ -1,0 +1,21 @@
+{
+  "decision": "adopt as functional multilayer test, not an art-quality improvement claim",
+  "reviewer": "/root/shape04_review, explicit terra_worker, read-only actual images",
+  "imagesReviewed": [
+    "cave-fast/landscape-normal.png",
+    "isolated-fast/landscape-normal.png",
+    "under-fast/landscape-normal.png"
+  ],
+  "findings": [
+    "Structure is clearly next to the existing stone altar",
+    "Floors are separated vertically with an open interval",
+    "Columns and side stairs appear connected",
+    "Upper slab underside is visible from below instead of missing",
+    "No obvious floating support, intersecting floors or broken stair"
+  ],
+  "limit": "Extremely simple rectangular slabs/posts are appropriate for this requested functional test. No navigation/collision or new target-art acceptance.",
+  "parentDecision": "Agree. Keep the approved rim6 scene as default; publish separate full-cave and isolated test viewers.",
+  "checkpointCommit": "de0e2f4",
+  "newTestWorkAtReview": "uncommitted, separate from the approved checkpoint",
+  "userAcceptance": "User confirmed expected behavior and requested committing the test."
+}

@@ -1,0 +1,27 @@
+{
+  "request": "User cannot understand09 free-rotation per-chunk hiding; missing riverbanks and black gaps obscure depth. Consider restricted view and improved hiding rather than promote cave-volume direction.",
+  "question": "Can a fixed authored view plus continuous section preserve banks and make the same physical cave comprehensible, without topology redesign?",
+  "scope": "Keep09 physical cave/seed/material/light/camera alpha beta target height fixed. Separate view policy from source representation. New section is opt-in; existing06/08/09 URLs stay. Fix river fill footprint from same void field as separate diagnosed geometry issue.",
+  "variants": [
+    "09 original dynamic per-chunk hiding, existing artifact unchanged",
+    "10 continuous world-anchored section, fixed camera, corrected connected water footprint",
+    "10 same section plus optional sampled rock cross-section cap",
+    "10 section off to inspect complete physical cavity"
+  ],
+  "hypothesis": "Normals determine materials/roles only; visibility from one fixed plane avoids arbitrary per-chunk missing lower walls. Camera locked avoids changing what disappears while interpreting depth. Filling entire river void at water level removes truncated-rectangle black gaps.",
+  "sectionPlane": "Keep y <= 3.6 + .30*farDepth from hero[21,17], far basis for alpha-2; no normal/role-based hiding. Cave-only render clip, optional view cap; physical exported geometry unchanged.",
+  "acceptance": [
+    "No per-chunk automatic hide in section mode",
+    "River banks below walk floor remain present",
+    "Plane clipping boundary continuous rather than chunk sawteeth",
+    "Clipped rock cap optional and clearly a section representation",
+    "Camera mouse/touch/wheel cannot silently reframe fixed demo",
+    "Full physical cave mesh digest matches09",
+    "Water generated from connected river cavity and padded under opaque banks, not finite rectangle",
+    "Actual material+normals PC/portrait and independent readability review; do not claim representation solved from manifoldness"
+  ],
+  "artifactRoot": ".local/artifacts/terrain-shape-target-10",
+  "skillSha256": "fb2abb6a5cdf623804e2156eea3b99eb0916ce18b222bc3845646661e45036b0",
+  "adoption": "Only after actual readability comparison; keep09 architecture experimental.",
+  "repairLimit": "One evidence-directed finite view/data repair then explicitadopt/defer."
+}

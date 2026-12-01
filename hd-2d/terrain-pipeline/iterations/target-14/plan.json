@@ -1,0 +1,21 @@
+{
+  "request": "Integrate accepted materials/craft from two supplied reports and evolve procedural cave.",
+  "materialCheckpoint": "ad5c5de",
+  "handoffDocsCommit": "d6bc419",
+  "geometryBaseline": "target-13 working source/evidence; preserve exact geometry and969-point route proof",
+  "scope": "First proof onefloor bridge-landing chunk plus one aged bridge; expand only after geometry/support/UV/lifecycle/native proof passes. Final appearance may cover additional surfaces with explicit semantic mapping. No reused old world/viewer or arbitrary rock atlas mapping.",
+  "proofCamera": "Same13authored perspective/free camera/reset; landscape1280x720 andportrait393x852.",
+  "lightComparison": "All material proof variants under supplied fixed directional+hemi light; separate from old unlit13. No final atmospheric lighting in this comparison.",
+  "acceptance": [
+    "Exact physical compiled geometry/normals/UV/color/object descriptors/walkways preserved acrosslooks",
+    "Floor world density.359375repeat/gameunit using immutable UV contract",
+    "Bridge aged craft derived from actual source members; no guessed piers/endpoints; deck support and end rings stable",
+    "Material/texture ownership safe; repeated look changes/teardown stable textures/buffers",
+    "Native before/floor/craft proof first; then explicit expansion with full cave PC/portrait views",
+    "No automatic cuts/no backstage, route camera and diagnostic modes preserved",
+    "Required project tests and offline standalone artifact/provenance/independentreview"
+  ],
+  "artifactRoot": ".local/artifacts/terrain-material-integration-14",
+  "repairLimit": "One visual repair per proven integration stage; concrete correctness repairs as needed.",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png"
+}

@@ -1,0 +1,28 @@
+{
+  "rootBuild": "passed",
+  "rootTypecheck": "passed",
+  "rootTests": {
+    "passed": 42,
+    "total": 42,
+    "note": "First sandbox run failed localhost bind EPERM. Same tests passed on approved local rerun."
+  },
+  "hd2dBuild": "passed",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": {
+    "passed": 56,
+    "total": 56,
+    "note": "Early test run overlapped hd2d build and hit build lock. After serializing build and tests, full suite passed."
+  },
+  "pipeline": {
+    "typecheck": "passed; dedicated terrain-pipeline tsconfig",
+    "compilerTests": {
+      "passed": 7,
+      "total": 7
+    },
+    "build": "passed; default and alternative input JSON",
+    "artifacts": "height PNG roundtrips within quantization tolerance; occupancy exact; OBJ vertex/UV/normal references and face counts match",
+    "browser": "landscape/portrait, six material PNGs, layer hide/re-enable, invalid input preserves scene, same-seed textures equal and changed-seed textures differ, OBJ export; no page errors or external requests",
+    "offline": "passed; default and alternative input, file URL with no server and no network requests",
+    "totalTests": 105
+  }
+}

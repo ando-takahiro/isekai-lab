@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "scope": "New isolated agent-authored layered terrain pipeline prototype, explicitly requested by the user; existing cave material study and controller state remain untouched.",
+  "authoringAgent": "Codex parent agent in this conversation; authored explicit layered grid/height data, encoded via temporary helper; no runtime LLM API integration",
+  "implementationOwner": "terra_worker, new src and tests only",
+  "reference": "User-supplied cave image in chat; reference pixels not bundled as output assets",
+  "hypothesis": "Independent surface stacks, explicit shared height samples and material masks can drive deterministic terrain, cliff, texture and structure rules without hand-writing each scene mesh.",
+  "acceptance": ["Rebuild from saved JSON without an AI call", "Overlapping surfaces survive compilation", "Heightmaps and mesh output can be inspected independently", "Layer visibility, real wireframe and height view, JSON import/export work", "Landscape and portrait render without external requests or page errors"],
+  "artBasis": "Separate prototype basis; no comparison score or adoption into existing cave renderer",
+  "skillVersion": "hd2d-background-map 0.4",
+  "skillDecision": "Retain unchanged; a new pipeline prototype is not proof of skill generalization",
+  "providerDrift": "Pinned HEAD matches; existing modification in docs/notes/2026-11-27-iterative-development-loop.md. Provider left unchanged.",
+  "optionalWritingSkills": "japanese-tech-writing and yomiyasu unavailable as previously recorded; no installation attempted"
+}

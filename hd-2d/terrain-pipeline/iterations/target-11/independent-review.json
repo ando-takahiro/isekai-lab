@@ -1,0 +1,16 @@
+{
+  "reviewer": "independent-shape-review",
+  "basis": {
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "baseline": "hd-2d/terrain-pipeline/iterations/target-10/landscape-material.png",
+    "candidate": ".local/artifacts/terrain-shape-target-11/final-captures/"
+  },
+  "decision": "defer",
+  "evidence": [
+    "landscape-material では前景川の下や外側の舞台裏が露出せず、床・側壁・天井に囲まれた内部視点として読める。baseline の断面表示より改善。",
+    "低い透視視点で祭壇と階段、川、橋は landscape に識別できる。",
+    "ただし奥は一枚の広い壁／天井面に塞がれ、遠方の棚や空間が後退して見えない。柱状の壁と平滑な大面が箱形の部屋を強く読ませる。",
+    "portrait では祭壇と橋の全体を同時に収められず、主経路の全景可読性は未達。"
+  ],
+  "remainingPriority": "洞窟室を保ったまま、奥に段階的な空隙・棚・開口を設けて深さを出すこと。大きな平面壁と規則的な柱状支持を自然な不均質な岩量へ置き換える。"
+}

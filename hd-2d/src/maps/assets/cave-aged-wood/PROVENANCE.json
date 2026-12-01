@@ -1,0 +1,17 @@
+{
+  "tool": "built-in image_gen",
+  "intent": "edit",
+  "input": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+  "inputSha256": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00",
+  "sourceProvenance": "hd-2d/src/maps/assets/cave-surface/PROVENANCE.json",
+  "output": "wood-aged-v1.png",
+  "outputSha256": "bdc6866081a92ec8616de719324d58f006f63722497d28c8db02074af6141771",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "bytes": 1893942,
+  "postprocessing": "none; generated PNG copied unchanged",
+  "promptSet": "hd-2d/results/2026-11-29/cave-aged-wood-01/image-prompts.json",
+  "limits": "Intrinsic diffuse requested; no physical albedo/tileability guarantee. No commercial-game or tutorial image input."
+}

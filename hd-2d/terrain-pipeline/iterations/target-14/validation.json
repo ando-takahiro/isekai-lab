@@ -1,0 +1,194 @@
+{
+  "status": "passed",
+  "requiredProjectChecks": [
+    {
+      "name": "root-build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 2.65
+    },
+    {
+      "name": "root-test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 5.05
+    },
+    {
+      "name": "root-types",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 11.7
+    },
+    {
+      "name": "hd-build",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:build"
+      ],
+      "exitCode": 0,
+      "seconds": 30.85
+    },
+    {
+      "name": "hd-types",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 29.76
+    },
+    {
+      "name": "hd-test",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:test"
+      ],
+      "exitCode": 0,
+      "seconds": 117.94
+    }
+  ],
+  "terrainTests": {
+    "command": "node --disable-warning=ExperimentalWarning --test hd-2d/terrain-pipeline/tests/*.test.ts",
+    "passed": 51,
+    "exitCode": 0,
+    "log": "pipeline-tests.log"
+  },
+  "dedicatedTypes": {
+    "command": "tsc -p hd-2d/terrain-pipeline/tsconfig.json",
+    "status": "passed",
+    "evidence": "implementation owner sol_worker finalfreeze report; focused5/5 also passed"
+  },
+  "native": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "fullViews": 6,
+    "nativeCrops": 6,
+    "landscape": [
+      1280,
+      720
+    ],
+    "portrait": [
+      393,
+      852
+    ],
+    "physicalGeometrySame13": true,
+    "objectsSame13": true,
+    "invariants": {
+      "compileArraysUnchanged": true,
+      "sourceTransformsUnchanged": true,
+      "supportDescriptorUnchanged": true,
+      "lookSwitchCompiles": 0,
+      "fixedEndRingMaxDelta": 0,
+      "stairTopHeightMaxDelta": 8.392333983309186e-08,
+      "pillarBoundsMaxDelta": 7.629394538355427e-07
+    },
+    "lookSwitches": 18,
+    "stableLookResources": true,
+    "entryRebuilds": 4,
+    "entryRebuildLiveCounts": [
+      {
+        "meshes": 115,
+        "materials": 20,
+        "geometries": 115,
+        "textures": 11
+      },
+      {
+        "meshes": 115,
+        "materials": 20,
+        "geometries": 115,
+        "textures": 11
+      },
+      {
+        "meshes": 115,
+        "materials": 20,
+        "geometries": 115,
+        "textures": 11
+      },
+      {
+        "meshes": 115,
+        "materials": 20,
+        "geometries": 115,
+        "textures": 11
+      }
+    ],
+    "mainLiveCounts": {
+      "meshes": 1056,
+      "materials": 21,
+      "geometries": 1056,
+      "textures": 11
+    },
+    "freeCameraMoved": true,
+    "authoredReset": "passed",
+    "cutaway": false,
+    "section": false,
+    "pageErrors": [],
+    "unexpectedNetworkRequests": [],
+    "shaderReadyAndRenderFramesAwaited": true,
+    "fixedLightBaselinePixelIdenticalAfterRepairs": true,
+    "fixedLightBaselineSha256": "eb844f32148203185fd98e7a74884a5dc53d55597402c27c219078e71cdcbf94"
+  },
+  "sourceData": "Same13 terrain/domain/chambers/rockMasses/walkways/support/objectdescriptors; appearance andname only changed in14 input. Prior969sample route-support proof retained.",
+  "limits": [
+    "No realphone/Safari/WebGPU performance proof",
+    "Scoped authoredID materialpreset, not arbitrarymap generalization",
+    "No finalatmosphere/PBR/collisioncontroller implementation",
+    "Artifact51tests include RawTexture sharedclone regression; finalentry/shader fixes do not alterHD viewer files tested65/65"
+  ],
+  "report": {
+    "status": "passed",
+    "errors": [],
+    "externalRequests": [],
+    "views": [
+      {
+        "width": 1280,
+        "height": 900,
+        "title": "洞窟14 · 形状と素材を統合",
+        "images": 9,
+        "overflow": false,
+        "viewerLinks": [
+          "terrain-integrated.html?clean=1",
+          "terrain-integrated.html",
+          "terrain-integrated.html?clean=1&look=baseline"
+        ]
+      },
+      {
+        "width": 393,
+        "height": 852,
+        "title": "洞窟14 · 形状と素材を統合",
+        "images": 9,
+        "overflow": false,
+        "viewerLinks": [
+          "terrain-integrated.html?clean=1",
+          "terrain-integrated.html",
+          "terrain-integrated.html?clean=1&look=baseline"
+        ]
+      }
+    ],
+    "sliderChanged": true
+  },
+  "localPublication": {
+    "viewer": "http://127.0.0.1:4310/terrain-integrated.html?clean=1",
+    "report": "http://127.0.0.1:4310/terrain-integrated-study.html",
+    "viewerHTTPStatus": 200,
+    "servedViewerSha256": "fa307f9ee2422e03a70181b9d8e26279fb6708c0a6d31875e29c47a5b0632c6f",
+    "servedViewerExactFile": true
+  },
+  "independentReview": {
+    "path": "independent-review.json",
+    "decision": "defer overalltargetart; materialvisibilityconfirmed",
+    "identityAudit": "Priorwrongmissingterrain observationwithdrawn on exactSHA verification; initialreviewretained."
+  }
+}

@@ -1,0 +1,17 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+const root=resolve(import.meta.dirname,'../..'),spec=JSON.parse(await readFile(resolve(root,'iterations/target-06/cave-rim.agent.json'))),{width,depth,tileSize}=spec;
+const landing=spec.layers.find(l=>l.id==='03-supported-stone-landing');
+const mask=predicate=>Array.from({length:width*depth},(_,i)=>predicate((i%width+.5)*tileSize,(Math.floor(i/width)+.5)*tileSize)?2:0);
+const rect=(x,z,x0,z0,x1,z1)=>x>=x0&&x<x1&&z>=z0&&z<z1;
+const heights=h=>Array((width+1)*(depth+1)).fill(h);
+const lower={id:'test-lower-floor',type:'terrain',baseHeight:-1.5,bottomCap:true,heights:structuredClone(landing.heights),tiles:mask((x,z)=>rect(x,z,8.5,10,13,12.5))};
+const posts={id:'test-upper-posts',type:'terrain',baseHeight:2.70,heights:heights(5.10),tiles:mask((x,z)=>(rect(x,z,9.5,10,10,10.5)||rect(x,z,12.5,10,13,10.5)||rect(x,z,9.5,12,10,12.5)||rect(x,z,12.5,12,13,12.5)))};
+const upper={id:'test-upper-floor',type:'terrain',baseHeight:5.05,bottomCap:true,heights:heights(5.30),tiles:mask((x,z)=>rect(x,z,9.5,10,13,12.5))};
+const stairHeights=[];for(let z=20;z<=22;z++)for(let x=13;x<=19;x++)stairHeights.push(landing.heights[z*(width+1)+x]);
+const stairBase=Math.min(...stairHeights),stairRise=+(5.30-stairBase).toFixed(4);
+const stair={id:'test-access-stair',type:'objects',objects:[{id:'test-stair',kind:'stairs',x:8,z:10.5,y:stairBase,width:1,depth:3,height:stairRise,rotation:-Math.PI/2}]};
+const additions=[lower,posts,upper,stair];spec.name='洞窟の渡り場 · 祭壇横の二層構造テスト';spec.layers.push(...additions);
+await writeFile(resolve(root,'examples/cave-multilevel.agent.json'),JSON.stringify(spec,null,2)+'\n');
+const isolated={...spec,name:'二層構造 · 床・柱・階段・下面の検査',layers:structuredClone(additions)};await writeFile(resolve(root,'examples/multilevel.fixture.json'),JSON.stringify(isolated,null,2)+'\n');
+await writeFile(resolve(import.meta.dirname,'dimensions.json'),JSON.stringify({checkpoint:'de0e2f4',lowerFloor:'matches altar corner heightfield (~2.8)',upperTop:5.30,upperBottom:5.05,slabThickness:.25,clearHeightAtConstantDatum:2.25,postBase:2.70,postTop:5.10,stairs:{base:[6.5,stairBase,10.5],top:[9.5,5.30,10.5],run:3,rise:stairRise},scope:'geometry test; no navigation/collision claim; original cave/layers/11 structures unchanged'},null,2)+'\n');console.log('Authored altar-side two-level structure and isolated fixture.');

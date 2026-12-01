@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "checkpoint": "ef264d0",
+  "projectChecks": [
+    {
+      "name": "root-build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 20.13
+    },
+    {
+      "name": "root-test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 27.96
+    },
+    {
+      "name": "root-types",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 15.03
+    },
+    {
+      "name": "hd-build",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:build"
+      ],
+      "exitCode": 0,
+      "seconds": 90.17
+    },
+    {
+      "name": "hd-types",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 29.59
+    },
+    {
+      "name": "hd-test",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:test"
+      ],
+      "exitCode": 0,
+      "seconds": 403.24
+    }
+  ],
+  "rootTests": 42,
+  "hd2dTests": 65,
+  "pipelineTests": 46,
+  "dedicatedPipelineTypecheck": "passed",
+  "walkAudit": {
+    "file": "walk-check.json",
+    "samples": 969,
+    "scope": "actual mesh/prop supports, sampled steps/headroom/obstacles; no character controller or continuous swept proof"
+  },
+  "topologyAudit": "topology-check.json; exact/6/8/12 coordinates agree zero defects/one connected component",
+  "cameraAudit": "camera-check.json",
+  "sourceViewportRayAudit": "interior-check.json",
+  "exportVerification": "artifacts.json",
+  "captures": {
+    "count": 8,
+    "htmlSha256": "8cf6557f55334e062981f7dd659e97aa2d4bf84f4352f71202b1d0d75c466ee2",
+    "reusePage": true,
+    "timeoutMs": 300000,
+    "networkRequests": 0,
+    "pageErrors": 0
+  },
+  "columnProjection": {
+    "inputSha256": "c7b134c2bb9d3389969f4743395109b56580960d627187de067b92677444bcc9",
+    "cellSize": 2,
+    "columns": 5016,
+    "nonempty": 1557,
+    "maxIntervals": 3,
+    "tiledLayers": 3,
+    "sourcePreserved": "cave-free-shapes.agent.json",
+    "loss": "Column-centre projection has spatial sampling loss; original cave source remains authoritative."
+  },
+  "independentVisualReview": "independent-review.json",
+  "artDecision": "defer",
+  "capabilityDecision": "protected routes/overhang/cove/low framing verified",
+  "skillPackaging": "quick_validate.py passed",
+  "diffCheck": "passed"
+}

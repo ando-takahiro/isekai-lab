@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checkpointCommit": "de0e2f4",
+  "originalCaveLayersUnchanged": true,
+  "overlapCells": 35,
+  "minClearance": 2.2123,
+  "slabThickness": 0.25,
+  "undersideTriangles": 70,
+  "stairsTopY": 5.300000000000001,
+  "postsContactBothFloors": true,
+  "stats": {
+    "vertices": 68210,
+    "triangles": 100120,
+    "terrainCells": 1163,
+    "exposedCliffs": 6122,
+    "waterCells": 283,
+    "objects": 12
+  },
+  "isolatedStats": {
+    "vertices": 504,
+    "triangles": 464,
+    "terrainCells": 84,
+    "exposedCliffs": 68,
+    "waterCells": 0,
+    "objects": 1
+  },
+  "scope": "geometric/data validation, not player navigation/collision proof"
+}

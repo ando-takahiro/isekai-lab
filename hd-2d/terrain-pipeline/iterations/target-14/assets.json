@@ -1,0 +1,45 @@
+{
+  "policy": "Project originals only. Frozen target/reference image never runtime material. No RockFace/Boulder UV atlas reuse on arbitraryterrain. No new generated bitmap this cycle.",
+  "assets": [
+    {
+      "path": "hd-2d/src/maps/assets/cave-palette/floor-stone-colors-v1.png",
+      "role": "accepted floor palette",
+      "provenance": "hd-2d/src/maps/assets/cave-palette/PROVENANCE.json",
+      "bytes": 3243062,
+      "sha256": "752fc913446b23ef936c649d0efe1ab1b64f0899d35964e1b72ec94013a49a61",
+      "reused": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-aged-wood/wood-aged-v1.png",
+      "role": "accepted aged wood",
+      "provenance": "hd-2d/src/maps/assets/cave-aged-wood/PROVENANCE.json",
+      "bytes": 1893942,
+      "sha256": "bdc6866081a92ec8616de719324d58f006f63722497d28c8db02074af6141771",
+      "reused": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/masonry-v1.png",
+      "role": "accepted original masonry",
+      "provenance": "hd-2d/src/maps/assets/cave-surface/PROVENANCE.json",
+      "bytes": 2415242,
+      "sha256": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2",
+      "reused": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-limestone-albedo-v1.png",
+      "role": "compatible original tileable rock alternative; not authored-atlas palette",
+      "provenance": "hd-2d/results/2026-11-28/cave-octopath-study/asset-provenance.json",
+      "bytes": 3114581,
+      "sha256": "9eee218a078d4837ecde5f2a12458c74da4d0ab14fa0abeab01aaa4184dc7ae3",
+      "reused": true
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-ground-albedo-v1.png",
+      "role": "compatible original tileable earth",
+      "provenance": "hd-2d/results/2026-11-28/cave-octopath-study/asset-provenance.json",
+      "bytes": 2362033,
+      "sha256": "182699c91aea865fd82da85e8679c3dd3e210bc78b89e8a2510c4082e8574a67",
+      "reused": true
+    }
+  ]
+}

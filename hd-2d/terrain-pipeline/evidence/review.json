@@ -1,0 +1,37 @@
+{
+  "basis": "New standalone prototype; qualitative review, no ordinal score, no adoption into existing cave renderer",
+  "functionalDecision": "adopt as prototype",
+  "targetArtDecision": "defer",
+  "parentFindings": [
+    "Layered heightfields, bridge and stairs regenerate from saved JSON.",
+    "Stone and dirt identities are clearer after the bounded material pass.",
+    "Rock material remains high-contrast and repetitive. Large rectilinear extrusions do not achieve the reference geology.",
+    "Portrait preserves aspect and all bounds but leaves broad empty bands because it fits the complete map."
+  ],
+  "independentReviewer": {
+    "role": "terra_worker, separate read-only reviewer",
+    "reviewed": [
+      "landscape.png",
+      "portrait.png",
+      "height-view.png",
+      "stacked.png",
+      "material-baseline/landscape.png"
+    ],
+    "functionalDecision": "adopt as functional pipeline prototype",
+    "targetArtDecision": "defer",
+    "findings": [
+      "Rectilinear rear cliff curtain and foreground banks",
+      "Rock blotches read as camouflage rather than stratification",
+      "Flat orthogonal river and abrupt tile bank transitions",
+      "Thin bright bridge lattice and uniform modular stairs",
+      "Weak focal hierarchy and small portrait scene"
+    ],
+    "capabilityReview": "README limitations are candid. Still images do not prove interaction checks; those are browser automation assertions in capture.json."
+  },
+  "nextTask": {
+    "scope": "One rock/ledge unit using authored layered terrain plus a reusable cliff-profile rule; reduce repetitive material contrast, inspect before extending the enclosure",
+    "acceptance": "Natural broken silhouette, supported walking ledge and readable material planes in actual unlit landscape and portrait captures"
+  },
+  "skillDecision": "Retain v0.4; no skill update or artistic convergence claim",
+  "provenance": "Original procedural assets; reference pixels not reused; existing scene/character/runner source not integrated"
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-28",
+  "queries": [
+    "洞窟 Houdini VDB SDF 地形 制作 メイキング 日本",
+    "洞窟 プロシージャル モデリング 空洞 ボリューム 制作 VDB",
+    "site.sidefx.com ja VDB 洞窟"
+  ],
+  "sources": [
+    {
+      "url": "https://ikatnek.blogspot.com/p/procedural-terrain.html",
+      "author": "Original Japanese Houdini author, サルにもわかるHoudini",
+      "read": "written original explanation",
+      "finding": "Defines base terrain and removal canyon separately, converts rough shapes to volumes, then uses volume operations so small topology differences do not drive authoring.",
+      "adaptation": "Author chambers/rifts as removal volumes and derive one cavity boundary; do not scatter rock meshes."
+    },
+    {
+      "url": "https://www.sidefx.com/ja/docs/houdini/nodes/sop/vdbcombine.html",
+      "author": "Official SideFX documentation, Japanese translation",
+      "read": "SDF union/intersection/difference and resampling sections",
+      "finding": "Signed fields support union/intersection/difference; common sampling transforms matter.",
+      "adaptation": "Own TypeScript scalar field and consistent marching-tetrahedra extraction, not a Houdini/OpenVDB dependency."
+    },
+    {
+      "url": "https://academy.cgworld.jp/contents/728",
+      "author": "Akimoto, CGWORLD Academy course listing",
+      "read": "public course outline only, paid video not viewed",
+      "finding": "Outline covers hollowing VDB, smoothing SDF and polygon conversion.",
+      "adaptation": "Context only, not evidence of unseen technique or output quality."
+    }
+  ],
+  "rejected": [
+    "Automatic random point/rock scatter: not connected topology",
+    "Heightfield-first authoring: cannot express arbitrary upper/lower cavity walls",
+    "Immediate tiled roundtrip: multi-level volumes need preserved source or richer columns",
+    "Relying on a paid video without viewing it"
+  ],
+  "characterTransfer": "Retain construction before detail and silhouette/support checks; no edits to character work."
+}

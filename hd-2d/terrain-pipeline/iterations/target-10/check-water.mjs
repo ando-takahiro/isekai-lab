@@ -1,0 +1,13 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {sampleCaveAir} from '../../src/cave-volume.ts';
+const here=import.meta.dirname,old=JSON.parse(await readFile(resolve(here,'../target-09/cave-volume.agent.json'))),next=JSON.parse(await readFile(resolve(here,'cave-section.agent.json'))),cave=next.layers.find(l=>l.type==='cave-volume'),water=next.layers.find(l=>l.type==='water'),oldWater=old.layers.find(l=>l.type==='water');
+const digest=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex');assert.equal(digest(cave),digest(old.layers.find(l=>l.type==='cave-volume')));
+const probes=[[9,14.9],[35,14.9],[21,17]].map(([x,z])=>{const i=Math.floor(z/next.tileSize)*next.width+Math.floor(x/next.tileSize);return{x,z,air:sampleCaveAir(cave,x,water.level,z,next.seed),before:oldWater.tiles[i],after:water.tiles[i]};});
+assert.ok(probes.every(p=>p.air<0&&p.before===0&&p.after===1));
+const seed=cave.chambers.find(c=>c.id==='lower-left-chamber').center,x=Math.floor(seed[0]/next.tileSize),z=Math.floor(seed[2]/next.tileSize);assert.equal(water.tiles[z*next.width+x],0,'Distant chasm is not automatically flooded by river component');
+assert.equal(next.sceneView.locked,true);assert.equal(next.sceneView.cutaway,undefined);
+const n=next.sceneView.section.normal,d=next.sceneView.section.offset,kept=[...[9,21,35].map(x=>[x,water.level,14.9]),...[9,21,35].map(x=>[x,.65,14.9])];assert.ok(kept.every(p=>n.reduce((s,v,i)=>s+v*p[i],d)<0),'river level and banks stay below section');
+const report={status:'passed',physicalCaveUnchanged:true,probes,distantChasmNotFlooded:true,riverAndBanksKeptBySection:true,fixedView:true};await writeFile(resolve(here,'water-check.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

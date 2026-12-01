@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "projectChecks": [
+    {
+      "name": "root-build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 33.13
+    },
+    {
+      "name": "root-test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 30.01
+    },
+    {
+      "name": "root-types",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 71.98
+    },
+    {
+      "name": "hd-build",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:build"
+      ],
+      "exitCode": 0,
+      "seconds": 104.42
+    },
+    {
+      "name": "hd-types",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:typecheck"
+      ],
+      "exitCode": 0,
+      "seconds": 97.16
+    },
+    {
+      "name": "hd-test",
+      "command": [
+        "npm",
+        "run",
+        "hd2d:test"
+      ],
+      "exitCode": 0,
+      "seconds": 394.58
+    }
+  ],
+  "rootTests": 42,
+  "hd2dTests": 65,
+  "pipelineFullSuite": {
+    "passed": 36,
+    "reportedBy": "cavern_view_support explicit sol_worker",
+    "basis": "Perspective runtime frozen before parent removes unused Cutaway button"
+  },
+  "postControlCleanup": {
+    "focusedTests": 8,
+    "dedicatedPipelineTypecheck": "passed",
+    "actualBrowserCheck": "viewer-check.json"
+  },
+  "captures": {
+    "count": 8,
+    "networkRequests": 0,
+    "pageErrors": 0,
+    "manifestSha256": "a6546aa331737be8b316471bc1f5dd2aca1d76c44bf50c06850b2128be318ac3"
+  },
+  "geometryAudit": "topology-check.json",
+  "fieldRayAudit": "interior-check.json",
+  "exportVerification": "artifacts.json",
+  "skillPackaging": "quick_validate.py passed",
+  "diffCheck": "passed",
+  "artDecision": "defer; inside-camera exposure repair accepted narrowly"
+}

@@ -1,0 +1,26 @@
+{
+  "request": "Commit approved12. Fix pedestrian path/area first; allow dramatic nonwalkable layers, steep and overhanging walls, curved wall-to-ceiling junctions, and low camera foreground framing.",
+  "checkpoint": "ef264d0",
+  "scope": "Shape/camera only. Same default camera/free/reset, textures/light. New13 case; old12 frozen. No automatic object removal.",
+  "hypothesis": "Explicit supported route and headroom constraints allow rock cross-sections outside them to vary strongly. Height-dependent polygon offsets create overhangs and curved coves within the same closed cave field. Low foreground rocks frame without obscuring stage.",
+  "representation": "Cave walkways with terrain support or clearance-only for bridge/stairs/altar; rockMass.section controls offset over bottom-to-top height. AI authors semantic feature data, subsequent mesh/projection is deterministic.",
+  "acceptance": [
+    "Approved12 committed before new edits",
+    "Declared paths connect both banks, stairs, altar; sample actual generated floor/props and headroom across path width",
+    "Bridge reaches both banks; clearance-only constraints do not fill the waterway",
+    "Route support and headspace remain valid under dramatic off-route masses",
+    "Steep cliffs and at least one actual overhang/curved upper wall visible in normal/oblique renders",
+    "Multiple off-route strata can overlap and remain outside playable graph",
+    "Low foreground appears at lower edges, below camera, with stage landmarks and route still readable",
+    "Camera inside at authored pose; no section/cutaway/backstage; free camera/reset retained",
+    "Native PC/portrait images and independent review; continuity test alone not art proof"
+  ],
+  "repairLimit": "One finite visual/route repair after first pixels, then review. Fix concrete runtime/QA bugs independently.",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "baseline": "target-12 user approved",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-13",
+  "skillSha256": "a67cc0cc597c601c936dc509c8bd08392d13507fa4b0ab5195e783ada1aa5976",
+  "firstPixelFinding": "Curved coves, overhangs, separated upper rock strata and low foreground visible. Actual support samples found approach/main lane edges cutting across side of stair at two/three tread height, excessive lateral step.",
+  "compositionRepair": "Move stair approach z17.05→16.65 and route main path around front of stair through x18.3 before turning behind to main bank. Keep all dramatic geometry/foreground as rendered. One finite visual/route repair.",
+  "correctnessRepair": "Full generated-mesh audit found coarse-grid triangles undercutting lane edges despite valid scalar support. Widen terrain protection1.8→4 while retaining declared pedestrian lane1. Move bridge lamp toz19.25 to clear lane. Investigate topology welding precision before altering mesher. This is required correctness work, not another art-score retry. Exact coordinate audit confirms a real tangency at foreground-left bottom y=-5 against the riverbed. Extend its bottom to-10 so rock overlaps solid ground; retain mesher unchanged."
+}

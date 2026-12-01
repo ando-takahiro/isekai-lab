@@ -1,0 +1,15 @@
+{
+  "baseline": ".local/artifacts/terrain-shape-target-20/landscape-full.png",
+  "baselineSha256": "4fe43f4e1313caeff1e35bf81c7b99bc3b41ee65c60c84dcbfa7996b384fc022",
+  "baselineHtmlSha256": "cf747e7f0c93cb881a8a7feee295c295b17d2603ba0bb918d18685afa4890a11",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "question": "Does reducing the broad green floor and sparse plant geometry restore a subterranean feeling while keeping the worn path legible?",
+  "conditions": "Use the target-20 path mask and compiled target-17 geology, the same lights and camera, and both original view sizes.",
+  "acceptance": [
+    "Most open floor reads as earth and rock. Moss remains in broken pockets, principally along damp banks.",
+    "The walk route can still be identified from the terrain material. Low plant clusters are sparse and only selected flower tips carry a pale accent.",
+    "The prior variant is available in the comparison and terrain, mask, and camera diagnostics pass."
+  ]
+}

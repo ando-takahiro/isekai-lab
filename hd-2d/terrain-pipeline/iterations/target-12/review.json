@@ -1,0 +1,10 @@
+{
+  "cameraDecision": "自由カメラ・右下リセットを採用",
+  "shapeCapabilityDecision": "側壁・底とつながる共通岩体の生成を採用",
+  "artDecision": "目標画像に対する岩棚・遠景の造形は保留",
+  "summary": "中央の空隙と中景の岩量は増えたが、遠景はまだ大面の後壁に突起が付いたように見える。5つの棚に可視点があることと、絵として奥行きが分離して読めることは異なる。",
+  "independentReview": "independent-review.json",
+  "baseline": "11の内部カメラ構図はユーザー承認済み。以前の採否記録は変更しない。",
+  "nextBoundedTask": "後壁の大面を減らし、主経路から見て大きな棚・開口・支持岩の輪郭と空隙が深さ順に分離する構成を設計する。",
+  "scope": "Same11default camera; free developer controls; no textures/light changes; old11 preserved."
+}

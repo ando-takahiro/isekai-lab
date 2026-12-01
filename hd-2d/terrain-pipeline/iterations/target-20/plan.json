@@ -1,0 +1,16 @@
+{
+  "baseline": ".local/artifacts/terrain-shape-target-19/landscape-full.png",
+  "baselineSha256": "7db49db81b5b8e24bbd39e26a99675199d437144f3807b0c8a08ec4ce394ab9e",
+  "baselineHtmlSha256": "a13933b494f86b6a9e083e729662eb74e23e04d640840a0b805b148f7bf7b30d",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "research": "hd-2d/terrain-pipeline/iterations/target-20/research.json",
+  "question": "Can a continuous height-aware walk wear mask expose the route in a mossy cave before adding foliage geometry?",
+  "conditions": "Keep target-17 physical compilation and camera. Compare target-19 and all three target-20 modes at 1280x720 and 393x852 with the fixed cave lights.",
+  "acceptance": [
+    "Bare material exposes the footpath on both banks, and the edges of moss and low grass respond to the same graded wear field.",
+    "The mask is independent of close surface detail, sampled at the floor's height, and does not project bridge clearance onto the floor below.",
+    "Build and capture a standalone preview. Record the total added geometry, texture bytes, and actual HTML byte delta."
+  ]
+}

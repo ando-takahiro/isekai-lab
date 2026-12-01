@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "scope": "Actual cavity meshes combined across role/material/chunk boundaries; architecture/water excluded. Exact IEEE-number keys are authoritative; rounded audits diagnose weld-key false positives.",
+  "triangles": 830768,
+  "roles": {
+    "floor": 211199,
+    "wall": 393838,
+    "ceiling": 225731
+  },
+  "uniqueGeometricVertices": 415382,
+  "openEdges": 0,
+  "nonmanifoldEdges": 0,
+  "degenerateTriangles": 0,
+  "connectedSurfaceComponents": 1,
+  "openEdgeExamples": [],
+  "nonmanifoldEdgeExamples": [],
+  "precisionAudits": {
+    "exact": {
+      "uniqueGeometricVertices": 415382,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "degenerateTriangles": 0,
+      "connectedSurfaceComponents": 1,
+      "openEdgeExamples": [],
+      "nonmanifoldEdgeExamples": []
+    },
+    "digits6": {
+      "uniqueGeometricVertices": 415382,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "degenerateTriangles": 0,
+      "connectedSurfaceComponents": 1,
+      "openEdgeExamples": [],
+      "nonmanifoldEdgeExamples": []
+    },
+    "digits8": {
+      "uniqueGeometricVertices": 415382,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "degenerateTriangles": 0,
+      "connectedSurfaceComponents": 1,
+      "openEdgeExamples": [],
+      "nonmanifoldEdgeExamples": []
+    },
+    "digits12": {
+      "uniqueGeometricVertices": 415382,
+      "openEdges": 0,
+      "nonmanifoldEdges": 0,
+      "degenerateTriangles": 0,
+      "connectedSurfaceComponents": 1,
+      "openEdgeExamples": [],
+      "nonmanifoldEdgeExamples": []
+    }
+  },
+  "authoredBoundaryHints": []
+}

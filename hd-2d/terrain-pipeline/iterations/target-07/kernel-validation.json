@@ -1,0 +1,14 @@
+{
+  "scope": "terrain-pipeline compiler bottomCap",
+  "status": "passed",
+  "checks": {
+    "pipelineTests": "19 passed",
+    "bottomCap": [
+      "unprofiled slabs receive downward-facing per-cell bases",
+      "holes remain open",
+      "omitted and false preserve legacy output",
+      "profile, invalid flag, and zero-thickness combinations are rejected"
+    ]
+  },
+  "typecheck": "started but did not return output before the 30-second command-window limit"
+}

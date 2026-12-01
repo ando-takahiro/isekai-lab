@@ -1,0 +1,12 @@
+{
+  "question": "Can the existing cave boundary describe a single rock mass from the path shoulder to the waterline using only the current map data?",
+  "baseline": "../cave-bank-01/validation.json",
+  "condition": "Same target-17 source, floor vegetation preset, camera, contrast lighting, fog, and water as the shelf experiment. Build with bankStudy=continuous and compare in clay and finish at both fixed viewports.",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "acceptance": [
+    "In clay, the bank and its landward shoulder read as one mass without a row of attached slabs.",
+    "Existing surface topology and coincident vertices are preserved. The protected lane remains flat and bridge and stair entries remain clear.",
+    "In finish, the central edge gains readable relief at the existing light levels. Record any remaining loss of relief or clarity.",
+    "Preserve the original and shelf outputs and keep this experiment opt-in."
+  ]
+}

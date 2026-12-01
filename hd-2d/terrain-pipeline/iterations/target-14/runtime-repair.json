@@ -1,0 +1,58 @@
+{
+  "nativeRun": "pre-lifecycle-fix-captures/manifest.json",
+  "status": "failed actual entry-rebuild resource check",
+  "passed": [
+    "main physicalgeometry/object/spec SHA same13",
+    "bridgeends/stairtops/pillarbounds tolerance1e-5",
+    "18lookswitches stablemainresourcecounts",
+    "alllook modes/portrait/freecamera/reset no pageerrors"
+  ],
+  "failure": {
+    "entryRebuildTextureCounts": [
+      21,
+      26,
+      31,
+      36
+    ],
+    "meshes": [
+      115,
+      115,
+      115,
+      115
+    ],
+    "materials": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "geometries": [
+      115,
+      115,
+      115,
+      115
+    ]
+  },
+  "hypothesis": "Proceduraltexture clone allocations in entry caveMats later rebound from metadata byupdateMode; orphanedclone5 perrebuild. Mustconfirm/fixwithowner.",
+  "additionalPixelIssue": "Mixed altar upward plane didnotshowacceptedfloorpalette; distinguish sampler/effect binding issue fromsource overlapping mesh.",
+  "scope": "Correctness fixes only, keep naturalmaterial/shape/camera/light and oneauthorizedstoneartrepair frozen.",
+  "resolution": {
+    "status": "passed finalnative",
+    "confirmedCauses": [
+      "Texture-bearing clone inentry allocated5 proceduraltexturecopies laterreplaced bymodebinding",
+      "Natural/source-masonry/mixedplugin inheritedsamegetClassName andsharedBabylon effectcache define"
+    ],
+    "fixes": [
+      "Detachslots beforeclone, restoresource, shareownedtexture explicitly",
+      "Distinctshaderplugin classidentity anddefines forroles"
+    ],
+    "entryRebuildTextureCounts": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "mixedFloorAndWall": "actualfinalnativepalette top/masonryside visuallyverified",
+    "finalManifest": ".local/artifacts/terrain-material-integration-14/final-captures/manifest.json"
+  }
+}

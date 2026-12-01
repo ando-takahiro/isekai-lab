@@ -1,0 +1,415 @@
+{
+  "status": "passed",
+  "version": "v4",
+  "baselineInputSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "baselineHtmlBytes": 25124243,
+  "priorPrototypeHtmlBytes": 25160063,
+  "htmlBytes": 25160807,
+  "htmlSha256": "7aee40de3cd75814bc2247feebf990239831c60807670dcbfc4e6a84dc40bc18",
+  "errors": [],
+  "blockedNetwork": [],
+  "views": [
+    {
+      "file": "landscape-off.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "sha256": "54e5d5d4adf97aab27516b639172873637f8dcb59f7fbc8af68a7c8be588e602",
+      "vegetation": {
+        "mode": "off",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 0,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    },
+    {
+      "file": "landscape-surface.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "sha256": "61487f5c6985a1b9b68d4d9b780a21d9a8f1b107941ef8a5bd054ade6686b9f8",
+      "vegetation": {
+        "mode": "surface",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 0,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    },
+    {
+      "file": "landscape-full.png",
+      "viewport": [
+        1280,
+        720
+      ],
+      "sha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37",
+      "vegetation": {
+        "mode": "full",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 5,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    },
+    {
+      "file": "portrait-off.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "sha256": "338ed36ba3e4f060af3f021fd251765707a6f19d5bbc29c521bcef2a7e473498",
+      "vegetation": {
+        "mode": "off",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 0,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    },
+    {
+      "file": "portrait-surface.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "sha256": "e13a087d8191b55aa6f6551f9e38df55125cf266a7dd6b18ed91bee70e6b50c1",
+      "vegetation": {
+        "mode": "surface",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 0,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    },
+    {
+      "file": "portrait-full.png",
+      "viewport": [
+        393,
+        852
+      ],
+      "sha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d",
+      "vegetation": {
+        "mode": "full",
+        "surfaceTextureBytes": 519814,
+        "batches": 5,
+        "visibleBatches": 5,
+        "triangles": 1298,
+        "count": {
+          "tuft": 5,
+          "vine": 9,
+          "bone": 1,
+          "trailScatter": 64
+        },
+        "trailMask": {
+          "atlasWidth": 362,
+          "atlasHeight": 312,
+          "slices": 7,
+          "bytes": 112944
+        }
+      },
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sameCompile": true
+    }
+  ],
+  "checks": {
+    "rendersAllModes": true,
+    "noRecompile": true,
+    "sameCamera": true,
+    "acceptedBaselinePngMatches": true,
+    "changedFromPriorPrototype": true,
+    "hasTrailMask": true
+  },
+  "readySeconds": 128.26458754200002,
+  "scene": {
+    "stats": {
+      "vertices": 498515,
+      "triangles": 804470,
+      "terrainCells": 72,
+      "exposedCliffs": 36,
+      "waterCells": 295,
+      "objects": 11
+    },
+    "appearanceErrors": [],
+    "invariants": {
+      "compileArraysUnchanged": true,
+      "sourceTransformsUnchanged": true,
+      "supportDescriptorUnchanged": true,
+      "lookSwitchCompiles": 0,
+      "fixedEndRingMaxDelta": 0,
+      "stairTopHeightMaxDelta": 8.392333983309186e-8,
+      "pillarBoundsMaxDelta": 7.629394538355427e-7
+    },
+    "resources": {
+      "meshes": 1109,
+      "materials": 22,
+      "geometries": 1109,
+      "textures": 15
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  }
+}

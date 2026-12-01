@@ -1,0 +1,18 @@
+{
+  "question": "Can local lantern light improve the path and stairs, and do a color ramp and haze further improve the reading of the rock shelves?",
+  "baseline": "hd-2d/terrain-pipeline/iterations/target-21/landscape-full.png",
+  "baselineLandscapeSha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37",
+  "baselinePortraitSha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d",
+  "baselineSpecSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "conditions": "Target-17 compiled geometry with target-21 cave-understory-v4. Same camera and material options in all modes. Chrome Metal, DPR 1, static view, 1280 × 720 and 393 × 852.",
+  "modes": ["current", "local", "ramp", "fog"],
+  "acceptance": [
+    "Current matches the frozen image in both formats. Switching lighting leaves the compile result, camera and vegetation unchanged.",
+    "In landscape, warm light opens a readable route from the stairs toward the bridge. Portrait crops the stairs and bridge, so assess the visible walking band there. Rock blocks the light and unlit regions retain readable tones.",
+    "Compare the added tonal response and haze independently. The distant rock shelves should separate without flattening the travel lane or obscuring the staircase.",
+    "The standalone viewer works offline. Validate the controls, one small camera movement, and exact baseline restoration."
+  ]
+}

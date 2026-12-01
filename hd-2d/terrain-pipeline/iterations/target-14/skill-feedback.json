@@ -1,0 +1,22 @@
+{
+  "versionBefore": "0.13",
+  "versionAfter": "0.13",
+  "sha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "decision": "retain version; no cross-keyword art generalization claim",
+  "helped": [
+    "Frozen camera/light/shape basis isolated material effects",
+    "Physicaldensity andatlas/tiling boundary prevented arbitrary rockatlas misuse",
+    "Nativeimage inspection caught shader-readiness andUV-role errors not coveredby structural tests"
+  ],
+  "observedImplementationFailures": [
+    "TerrainworldUV transform incorrectly sharedwithauthoredstonepatchUV",
+    "Shader plugins withsamebaseclass identity reusedeffectcode acrossmaterialroles",
+    "Texture-bearing materialclone allocatedorphantextures whenrebound duringmodeupdate"
+  ],
+  "persistentEngineeringLessons": [
+    "Separateworldterrain, builtinprop, andauthoredpatch samplercontracts",
+    "Useuniquepluginclass/defines; visuallycheckfloorandwall inactualGPU output",
+    "Awaitshader-ready andrenderframes, nottextureloadalone; testactualentryrebuilds"
+  ],
+  "nextSkillTest": "A different authoredlayout/keyword is needed before claiming this material adaptation generalizes."
+}

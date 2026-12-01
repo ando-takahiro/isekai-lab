@@ -1,0 +1,26 @@
+{
+  "question": "Does weaker haze and ambient light, together with local stone relief and lamp highlights, widen the value range around the stairs?",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "baselineLandscapeSha256": "74e9da33d2114902367510433ecfe449b57684b711f60d9aedbca9060697ad37",
+  "baselinePortraitSha256": "d7c0220ff554e710f64917e3520a8c41ee88bf92f0cd21be37e04b1c42d1be5d",
+  "baselineSpecSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "previous": {
+    "landscape": "b119e878a2934b1c34ef4e47193be50ca91f2a6af302ed3d555b1408cd57f8b0",
+    "portrait": "5ca3e8b396c972873ea757339800f148cff66be18591570aa1078d27269e9d22"
+  },
+  "conditions": "Keep the target-21 compile, walkway, bridge, stairs, existing plant placement, and camera. Chrome Metal, DPR 1, 1280 × 720 and 393 × 852. Compare the previous fog render with revised local light, relief, thin fog, and focused lamp glow in sequence.",
+  "acceptance": [
+    "Foreground is darker than the previous lighting trial. Fog has less influence on the central rift, while the rock silhouettes remain visible.",
+    "The lantern pool has a wider luminance range than the previous trial, local ground highlights are broken up by grain and darker gaps, and the near staircase is readable.",
+    "The lamp has a pale core and small soft halo. The halo remains localized and the existing relief does not shimmer visibly in a short camera movement.",
+    "Mode switching leaves the terrain compile, camera, and plant placement fixed, and restores the target-21 baseline exactly in both viewports. The standalone viewer runs offline."
+  ],
+  "landscapeRegions": {
+    "lampFloor": [533, 413, 675, 475],
+    "stairs": [342, 350, 429, 434],
+    "rift": [606, 144, 716, 298],
+    "foreground": [50, 595, 220, 689]
+  }
+}

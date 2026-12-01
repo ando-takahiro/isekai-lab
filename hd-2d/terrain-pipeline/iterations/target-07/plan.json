@@ -1,0 +1,11 @@
+{
+ "request":"Commit approved rounded cave checkpoint, then make a simple multilayer structure near the altar.",
+ "checkpointCommit":"de0e2f4",
+ "scope":"Functional multilayer geometry test, not target-art improvement. Existing cave6 remains the default example; add a separate full-cave test and isolated fixture.",
+ "structure":"Adjacent to the stone landing: lower stone floor at~2.8, four grid-derived support posts, upper slab5.05..5.30, side stair from existing landing to upper floor. Interior air gap~2.25.",
+ "kernelAddition":"Opt-in bottomCap on unprofiled architectural terrain. Downward faces close floor underside; no displaced-rock cap claim.",
+ "acceptance":["upper/lower floors overlap in XZ but remain separated by air","columns contact slab and lower floor","stairs visually meet landing and upper floor","underside visible from below and holes preserved in kernel test","layer visibility toggles reveal lower level","original approved cave appearance stays available"],
+ "camera":"Default oblique plus explicit under view for isolated structure. Same old default camera; no texture/light change.",
+ "skill":"Retain0.7: this is a functional topology test, not an art-skill quality claim.",
+ "artifactRoot":".local/artifacts/terrain-shape-target-07"
+}

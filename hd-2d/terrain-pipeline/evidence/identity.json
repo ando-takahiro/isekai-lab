@@ -1,0 +1,96 @@
+{
+  "sourceFiles": [
+    {
+      "path": "src/compile.ts",
+      "sha256": "94c2ab9fb3f63f3ca1329ca083758c793b615a6edea00d9fe3bd14b47126cd66"
+    },
+    {
+      "path": "src/contracts.ts",
+      "sha256": "cd8206d4c1626921b8d0275f299b46550a391554cd040fdc773af43568cb3800"
+    },
+    {
+      "path": "src/entry.ts",
+      "sha256": "8c1404210b00d95fb91705b8ee3b1316ad930e71e131c63b6c811588087fe416"
+    },
+    {
+      "path": "src/textures.ts",
+      "sha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "sha256": "8601264be643c41f46499eb6e6f7ae542268df6a3b286c2daf264f2321696c4e"
+    },
+    {
+      "path": "scripts/capture.mjs",
+      "sha256": "6c4145d5be7e0f9fc54b479690868d29d8c78c2c968a2dba7fcce3a5994470c5"
+    },
+    {
+      "path": "scripts/compile.mjs",
+      "sha256": "2957a3209122f3b11097aa0ee1e74e1b684b7c0a4ce18313a799a0b2d5e4780d"
+    },
+    {
+      "path": "scripts/run.mjs",
+      "sha256": "7fd4cdfca968b0598b89037f5f457c7e5a1bc45093e68d59f68e29d6fec8ba97"
+    },
+    {
+      "path": "scripts/verify-artifacts.mjs",
+      "sha256": "da1a25688a82691fe39addc629c7fe76f7de46641177374b27157dab099a80e2"
+    },
+    {
+      "path": "scripts/verify-offline.mjs",
+      "sha256": "5af5ba508960907f0f011d6e3c935380e650f03f1725e9050f927b5dccfa58af"
+    },
+    {
+      "path": "tests/compile.test.ts",
+      "sha256": "0b99e60aa28a2f244eb6aa14330836fdf50f1cbc344c0495057fd33673a8900d"
+    },
+    {
+      "path": "examples/cave.agent.json",
+      "sha256": "f85a2fbd02880dcfc4727e746fb3b4a4480f9c996b21fee90d80d4beea08d5fa"
+    },
+    {
+      "path": "examples/stacked.agent.json",
+      "sha256": "74c97896920fe33400819c87b9779c2c6de162bdc6aa190a8196d3dd1fe45d81"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "generated/viewer.html",
+      "sha256": "af498867f05ec83cfcec98ae8afd7232c607937a2b04a21810b265438ac738f4"
+    },
+    {
+      "path": "generated/scene.meshes.json",
+      "sha256": "11ecd9e3e10ff8cf05528426cd000cf309c735f9f8e32f6b166e61fe4ea4322c"
+    },
+    {
+      "path": "generated/terrain.obj",
+      "sha256": "b0f12a19b6222ea067823bcff716a2c1fbe4dbef58be6cb47e985fe417b23274"
+    },
+    {
+      "path": "generated/manifest.json",
+      "sha256": "ff69551f4dc690e7e5a5a9e770c4125b9ed4bc60dd4db8c65811a99bedba9519"
+    },
+    {
+      "path": "evidence/landscape.png",
+      "sha256": "f076da3d6a4e439c77fbc9cdd72ca5b73063d9e4936f06f555b570f2974be81e"
+    },
+    {
+      "path": "evidence/portrait.png",
+      "sha256": "4f91d8625925f077c8825fb82cfc9114fe10faf058f90439485a130789d43777"
+    },
+    {
+      "path": "evidence/capture.json",
+      "sha256": "5c099d7bc1e34b550fa8b73a7d9b2f4149ad6b52e922c3df4a0b6ce622e8c74e"
+    },
+    {
+      "path": "evidence/offline.json",
+      "sha256": "e3531470871d51a63a02d8c79f17d91cb386841e6d7023b951d4b966aaa79536"
+    },
+    {
+      "path": "evidence/offline-stacked.json",
+      "sha256": "65d3fa0d6b87eb03bc62356b8df0013f3a52c2e1f161d40265c61e4c66274ece"
+    }
+  ],
+  "standaloneHtmlBytes": 7541761,
+  "distributionMatchesGenerated": true
+}

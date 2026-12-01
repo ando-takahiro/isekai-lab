@@ -1,0 +1,354 @@
+{
+  "status": "failed",
+  "scope": "Generated upward mesh faces plus analytic bridge/stair deck support; sampled 1-unit lane, actual mesh ceiling and source headroom above authored floor. Not a character controller or continuous swept-capsule navigation proof.",
+  "samples": 969,
+  "paths": [
+    {
+      "id": "walk-left-approach",
+      "samples": 141,
+      "minimumClearance": 9.890999999999998,
+      "maxStep": 0.02391304347826051,
+      "maxHeightError": 0.2349999999999987
+    },
+    {
+      "id": "walk-main-bank",
+      "samples": 351,
+      "minimumClearance": 9.740999999999998,
+      "maxStep": 0.4095906499119609,
+      "maxHeightError": 0.3899993110662717
+    },
+    {
+      "id": "walk-near-bank",
+      "samples": 117,
+      "minimumClearance": 9.740999999999998,
+      "maxStep": 0.15684944415641722,
+      "maxHeightError": 0.10999999999999999
+    },
+    {
+      "id": "walk-bridge",
+      "samples": 168,
+      "minimumClearance": 9.740999999999998,
+      "maxStep": 0.1208548050552396,
+      "maxHeightError": 0.1208548050552396
+    },
+    {
+      "id": "walk-stairs",
+      "samples": 159,
+      "minimumClearance": 7.684358333333333,
+      "maxStep": 0.25499999999999967,
+      "maxHeightError": 0.19357142857142828
+    },
+    {
+      "id": "walk-altar",
+      "samples": 33,
+      "minimumClearance": 7.68263,
+      "maxStep": 0.00773400000000013,
+      "maxHeightError": 0.0736004789599578
+    }
+  ],
+  "connections": [
+    {
+      "a": "walk-left-approach",
+      "b": "walk-main-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-bridge",
+      "gap": 0
+    },
+    {
+      "a": "walk-bridge",
+      "b": "walk-near-bank",
+      "gap": 0
+    },
+    {
+      "a": "walk-main-bank",
+      "b": "walk-stairs",
+      "gap": 0
+    },
+    {
+      "a": "walk-stairs",
+      "b": "walk-altar",
+      "gap": 0
+    }
+  ],
+  "errorCount": 44,
+  "errorTypes": {
+    "surface too far from authored floor": 23,
+    "no actual mesh/prop support": 14,
+    "prop obstruction": 5,
+    "excessive step": 2
+  },
+  "errors": [
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 18.647004703804765,
+      "z": 16.2720899031218,
+      "expected": 0.65,
+      "foot": 0.2600006889337283
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 18.747004703804762,
+      "z": 16.32890808493998,
+      "expected": 0.65,
+      "foot": 0.27145952164961984
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 18.847004703804764,
+      "z": 16.385726266758162,
+      "expected": 0.65,
+      "foot": 0.2829183543655128
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 20.99500111919486,
+      "z": 17.42087199386292,
+      "expected": 0.65,
+      "foot": 0.26250620052323687
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.113368466133636,
+      "z": 17.42597403467925,
+      "expected": 0.65,
+      "foot": 0.2640026010685553
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.23173581307241,
+      "z": 17.431076075495575,
+      "expected": 0.65,
+      "foot": 0.26742452370306496
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.350103160011187,
+      "z": 17.4361781163119,
+      "expected": 0.65,
+      "foot": 0.2708464463375746
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.468470506949963,
+      "z": 17.44128015712823,
+      "expected": 0.65,
+      "foot": 0.2730974583518575
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.58683785388874,
+      "z": 17.446382197944555,
+      "expected": 0.65,
+      "foot": 0.27164178468062605
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.705205200827514,
+      "z": 17.45148423876088,
+      "expected": 0.65,
+      "foot": 0.2701861110093947
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.82357254776629,
+      "z": 17.45658627957721,
+      "expected": 0.65,
+      "foot": 0.2687304373381658
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 21.941939894705065,
+      "z": 17.461688320393534,
+      "expected": 0.65,
+      "foot": 0.2672747636669345
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.06030724164384,
+      "z": 17.46679036120986,
+      "expected": 0.65,
+      "foot": 0.2684161286575987
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.178674588582616,
+      "z": 17.47189240202619,
+      "expected": 0.65,
+      "foot": 0.27205776283741445
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.297041935521392,
+      "z": 17.476994442842514,
+      "expected": 0.65,
+      "foot": 0.2756993970172277
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.415409282460168,
+      "z": 17.48209648365884,
+      "expected": 0.65,
+      "foot": 0.279341031197041
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.533776629398943,
+      "z": 17.48719852447517,
+      "expected": 0.65,
+      "foot": 0.2813821882468215
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.65214397633772,
+      "z": 17.492300565291494,
+      "expected": 0.65,
+      "foot": 0.281131896544891
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.770511323276494,
+      "z": 17.49740260610782,
+      "expected": 0.65,
+      "foot": 0.2808816048429603
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 22.88887867021527,
+      "z": 17.502504646924148,
+      "expected": 0.65,
+      "foot": 0.2806313131410324
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 23.007246017154046,
+      "z": 17.507606687740473,
+      "expected": 0.65,
+      "foot": 0.28063000290277174
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 23.12561336409282,
+      "z": 17.5127087285568,
+      "expected": 0.65,
+      "foot": 0.28444694905924006
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "surface too far from authored floor",
+      "x": 23.243980711031597,
+      "z": 17.517810769373128,
+      "expected": 0.65,
+      "foot": 0.2882638952157111
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 23.599082751847924,
+      "z": 17.533116891822104,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 23.717450098786696,
+      "z": 17.538218932638433,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 23.83581744572547,
+      "z": 17.543320973454758,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 23.954184792664247,
+      "z": 17.548423014271084,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 24.6643888742969,
+      "z": 17.579035259169043,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 24.782756221235676,
+      "z": 17.584137299985372,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 24.90112356817445,
+      "z": 17.589239340801697,
+      "expected": 0.65
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "prop obstruction",
+      "object": "bridge-light",
+      "x": 24.858060105294935,
+      "z": 18.588311679606463
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "prop obstruction",
+      "object": "bridge-light",
+      "x": 24.97642745223371,
+      "z": 18.593413720422788
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "prop obstruction",
+      "object": "bridge-light",
+      "x": 25.094794799172487,
+      "z": 18.598515761239117
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "prop obstruction",
+      "object": "bridge-light",
+      "x": 25.213162146111262,
+      "z": 18.603617802055442
+    },
+    {
+      "path": "walk-main-bank",
+      "type": "no actual mesh/prop support",
+      "x": 25.374592955929554,
+      "z": 17.609647504067002,
+      "expected": 0.65
+    }
+  ],
+  "appearanceNotChanged": true
+}

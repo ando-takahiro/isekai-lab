@@ -1,0 +1,14 @@
+{
+  "source": "target13 frozen compiled output",
+  "geometrySha256": "96def8601ae346c8ce861bac82486b91d3e2e1da1185ae15707fc8642ba13e68",
+  "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+  "meshCount": 801,
+  "stats": {
+    "vertices": 126491,
+    "triangles": 205566,
+    "terrainCells": 72,
+    "exposedCliffs": 36,
+    "waterCells": 295,
+    "objects": 11
+  }
+}

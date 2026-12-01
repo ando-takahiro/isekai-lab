@@ -1,0 +1,9 @@
+{
+  "decision": "reject pending repair",
+  "scope": "shape only",
+  "visibleFinding": "Vertical missing-face slots occur at concave boundary segments in actual landscape material and height views. New wall rings and authored region layout exist, but broken cliff skin blocks acceptance.",
+  "suspectedCause": "Global centroid is invalid for deciding outside of concave terrain and holes. Must use oriented semantic boundary normal.",
+  "nextTask": "Repair local contour normal/winding, preserve shared endpoints, then render same candidate and second hole fixture.",
+  "source": "parent actual-image review",
+  "textures": "unchanged snapshot; no appearance improvement claim"
+}

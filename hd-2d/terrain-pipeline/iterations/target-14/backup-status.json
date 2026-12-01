@@ -1,0 +1,9 @@
+{
+  "observedDate": "2026-11-29 JST",
+  "source": ".local/artifacts/terrain-material-integration-14",
+  "registration": "queued",
+  "externalCopy": "pending",
+  "command": "npm run backup:experiments -- enqueue .local/artifacts/terrain-material-integration-14",
+  "statusSummary": "complete=133 pending=1; thisartifactpending",
+  "scope": "Point-in-time registration receipt; not a completed externalcopy claim. Canonical ledger trackedby backup tool."
+}

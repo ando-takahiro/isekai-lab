@@ -1,0 +1,22 @@
+{
+  "request": "Camera must photograph from inside an enclosing cavern; hide backstage below foreground river, lower camera and flatter angle, compose the cave for the shot. Stop external cut-model presentation.",
+  "scope": "Shape/camera only; frozen appearance/light, preserve stage altar/stair/bridge, no arbitrary rock scatter. New11case, previous06/08/09/10 unchanged.",
+  "hypothesis": "Perspective rays sharing an eye inside a much larger closed cavern will hit foreground ground and interior walls first. A lower oblique camera and complete front chamber remove exposed underside without section/cutaway masks.",
+  "cameraProposal": "Perspective eye at hero -18*F andy8; target hero +5*F,y.7; alpha heading-2, verticalFOV.7 (~40deg), pitch~18deg. Locked camera, no section/cutaway.",
+  "caveProposal": "Expand main room around/behind eye: localu+/-24,d-30..14, floor.65 ceiling10.5. Domain[-18,-17,-25]..[58,20,66], voxel~.85. Keep receding secondary rooms/rifts and stage props.",
+  "acceptance": [
+    "Actual runtime eye has negative airfield value and clear nearclip margin",
+    "No automatic hidden meshes or section material planes",
+    "Every sampled viewport ray hits an interior surface before domain/far limit",
+    "Foreground river underside/external model boundary never visible in screenshots",
+    "Camera surrounded by ground/walls/ceiling rather than viewing a floating diorama",
+    "Stage altar/stair/bridge recognizable; farther cave spaces recede",
+    "Actual landscape/portrait and independent review; tests alone not art adoption"
+  ],
+  "basis": "New interior perspective composition; explicitly not pixel matched to previous orthographic camera. Same target and appearance sources.",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-11",
+  "skillSha256": "719f5d138110f4062d94b31ab6a2879ff57a4577ba153bb9e0c06f8e474a16cc",
+  "repairLimit": "One composition repair after first pixels if needed, then explicit review/decision.",
+  "firstPixelFinding": "Inside camera removes foreground underside; central fracture too narrow and rear main wall blocks receding rooms.",
+  "compositionRepair": "Widen main central fracture from3.1to5.5; start atlocaldepth7 rather than5 to retain hero landing; centre y-3 withverticalradius12 opensfarwall up toy9. Keep outsidewall/roof. One finite repair."
+}

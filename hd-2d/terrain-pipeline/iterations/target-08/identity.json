@@ -1,0 +1,365 @@
+{
+  "targetSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "textureSha256": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+  "inputs": {
+    "cave-control.agent.json": "92a65a207de986afa55f6d7d532b371666ac2f6070ee872cd27f2ce458d2d160",
+    "cave-descending.agent.json": "d0d23f183934bc8683e506f368d1b86ca31ef16af81c06c66cf3cc3ecd4ab80b",
+    "cave-enclosed.agent.json": "274cc6efe786f9a62f597944682480d2a7f5b57ae93b0c483a6abf3a35556c35"
+  },
+  "sources": {
+    "textures.ts": "c4dcf26c3ad1dd5bc4ab4081490b6237ce231a71aa73a3b2f8994d121893f814",
+    "contour.ts": "2e6434914b2d348d8049feb7bb512d95f2233f4451de2593fbf24cd24b03aad4",
+    "heightfield.ts": "8c7af10d65db1f6fce53402a12988b993b7423c8407d55c222ab1d54f638e437",
+    "contracts.ts": "76859029fe9feea30402e78e5f6421acc2fc55d108357cdcef3a3c3b81e932a9",
+    "entry.ts": "522cab474daac247c54dad38172e5a70323b4f680937cd636c774e53998dcab2",
+    "compile.ts": "47ea2ba0b41da4bc28983ea81909bed48fd194ecb8f44a1e910db988a2454c4c",
+    "boundary-runs.ts": "beed826378fef9e60e50df07143ed3883e51478e2b8b83a5433b573ab5404db6",
+    "view.ts": "b2f338cd9b90a8afc0d19ae5df173d8a4856a6b037838e1c736b25d4237b9299",
+    "rim.ts": "026b656d084a774547fab75aaa3d6c3a580cb26b3d89c5952b43f7fd32e6d4fc"
+  },
+  "candidateHtmlSha256": "63951240253b48563800adc33225a741aad96be61a75778bb8201d3dccbac379",
+  "capture": {
+    "basis": "geometry-only; frozen texture source; existing unlit/height/wire modes",
+    "htmlSha256": "63951240253b48563800adc33225a741aad96be61a75778bb8201d3dccbac379",
+    "requestedCutaway": "on",
+    "requestedView": "oblique",
+    "requestedRenderer": "native Metal",
+    "status": "passed",
+    "captures": [
+      {
+        "name": "landscape",
+        "mode": "material",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-material.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "height",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-height.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "normal",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-normal.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "landscape",
+        "mode": "wire",
+        "viewport": [
+          1280,
+          720
+        ],
+        "file": "landscape-wire.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          1280,
+          720
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "material",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-material.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "height",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-height.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "normal",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-normal.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      },
+      {
+        "name": "portrait",
+        "mode": "wire",
+        "viewport": [
+          393,
+          852
+        ],
+        "file": "portrait-wire.png",
+        "stats": {
+          "vertices": 455034,
+          "triangles": 759316,
+          "terrainCells": 5448,
+          "exposedCliffs": 20194,
+          "waterCells": 283,
+          "objects": 11
+        },
+        "cutawayHiddenLayers": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "cutawayActive": true,
+        "renderedMeshes": 63,
+        "bounds": {
+          "min": [
+            -0.18,
+            -14.000000000000004,
+            1.3200439697837352
+          ],
+          "max": [
+            47.199734556783696,
+            22.3,
+            54.17995603021626
+          ]
+        },
+        "canvas": [
+          393,
+          852
+        ],
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+      }
+    ],
+    "errors": [],
+    "networkRequests": []
+  },
+  "archive": ".local/artifacts/terrain-shape-target-08",
+  "sourceFreeze": "3 final",
+  "compilerSha256": "92cd35ef35d1303e179a65255119734434984147b6e8c1c94c5c3435eccf3214",
+  "servedHtmlSha256": "63951240253b48563800adc33225a741aad96be61a75778bb8201d3dccbac379"
+}

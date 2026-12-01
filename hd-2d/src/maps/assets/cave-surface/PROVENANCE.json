@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-11-28T06:21:42.336073+00:00",
+  "tool": "built-in image_gen",
+  "origin": "New original generated material images, using only original project-generated materialpaintover/paving as reference; no proprietary game art input",
+  "reference": "hd-2d/results/2026-11-28/cave-material-sandwich-01/current-material-paintover-v1.png",
+  "promptSet": "hd-2d/results/2026-11-28/cave-surface-02/image-prompts.json",
+  "files": [
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/masonry-v1.png",
+      "sha256": "4ea1496213b5e75fbe9837060b860d07516edbe249e2c92efcee07b095d524a2"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/paving-v1.png",
+      "sha256": "cde8986bbed239add9b199cd48a1194ad0f2e5587eb6f725705102c3a1f555f7"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v1.png",
+      "sha256": "ed282a15ca12d9895696ae74fcf7809bb00f0e910a357fb38fb13187a3d7bcea"
+    },
+    {
+      "path": "hd-2d/src/maps/assets/cave-surface/wood-v2.png",
+      "sha256": "567842f7152cdf791f0138fdc9be2b4ef805420221e79134166cca40f2ec1d00",
+      "role": "One bounded repair: broader readableintrinsicgrain; ownwood-v1 and fixedownpaintover asrefs"
+    }
+  ],
+  "limitations": "Flat illumination requested, but local painted crevice/facet marks remain; strict physical albedo/seamless guarantee not claimed; no normal/height/displacement images created."
+}

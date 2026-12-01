@@ -1,0 +1,30 @@
+{
+  "rootBuild": "passed",
+  "rootTypecheck": "passed",
+  "rootTests": {
+    "passed": 42,
+    "total": 42
+  },
+  "hd2dBuild": "passed",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": {
+    "passed": 65,
+    "total": 65
+  },
+  "kernelTypecheck": "passed dedicated terrain-pipeline tsconfig",
+  "kernelTests": {
+    "passed": 14,
+    "total": 14
+  },
+  "totalTests": 121,
+  "render": "8 selected views (landscape/portrait, material/height/normal/wire) passed; Metal, DPR1; no page errors or external requests",
+  "offline": "passed file URL; input deep-equal; no errors or external requests",
+  "exports": "10 height PNG roundtrips, exact occupancy masks, valid OBJ positions/UVs/normals/faces",
+  "skillPackaging": "quick_validate passed version0.6",
+  "notMeasured": [
+    "real phone performance",
+    "gameplay/navmesh connectivity",
+    "full volumetric remeshing"
+  ],
+  "scope": "shape only; frozen texture source; other-session materials untouched"
+}

@@ -1,0 +1,14 @@
+# Derived meshes/viewers: regenerate from committed source + map JSON.
+/generated/
+/iterations/**/*.obj
+/iterations/**/scene.meshes.json
+/iterations/**/generated*/
+/iterations/**/*.html
+!/iterations/**/index.html
+/iterations/**/*.log
+# Raw capture sets live in the experiment archives; retain curated representatives.
+/iterations/**/capture*/
+/iterations/**/*-capture/
+/iterations/**/control-capture/
+*.obj
+*.log

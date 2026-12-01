@@ -1,0 +1,9 @@
+{
+  "from": "0.4",
+  "to": "0.5",
+  "reason": "Observed centroid-normal failure on concavities and holes; user clarified grid as semantic design field and shape/material ownership split.",
+  "change": "Conditional shape-from-cells reference; no universal noise/scatter recipe, no model/delegation override.",
+  "validation": "frontmatter validator; actual old-kernel repair checked on cave and different hole fixture. New region-contour method has a pending actual-image gate.",
+  "skillAfterSha256": "824f024cfb94dafeb502f449e3eb54803a888640e2dd64866c75a48a5d5ca993",
+  "claim": "No measured general skill-quality improvement or target parity."
+}

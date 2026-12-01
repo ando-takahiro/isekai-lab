@@ -1,0 +1,28 @@
+{
+  "request": "Checkpoint approved interior shot; free developer camera with corner reset; create receding ledges/openings toward fixed target.",
+  "checkpoint": {
+    "code": "da2e24b",
+    "workflow": "d7efb1d"
+  },
+  "scope": "Shape/camera only. Same textures/light; preserve altar/stair/bridge, no cutaway or section. New12 data; keep11 frozen.",
+  "hypothesis": "Retain enclosing near cavity and carve a longer deep hall. Keep designed rock spurs joined to the side walls, with asymmetric polygon silhouettes and decreasing elevations. One shared boundary produces supported cliffs and open gaps rather than independent slabs.",
+  "camera": "Exact11 authored eye/target/FOV default; free controls, persistent reset even with clean=1. Diagnostics/captures start at authored default.",
+  "sourceProposal": "Optional polygon-footprint solid rock masses subtracted from shared air field. Feature ids, bottom/top, bevel, base expansion. Not individual runtime objects.",
+  "acceptance": [
+    "Checkpoint committed before edits",
+    "Default camera unchanged and starts inside; reset restores complete pose after orbit/pan/zoom with no inertia",
+    "Reset visible at corner with clean query and touch-sized; free camera operates by default",
+    "No cutaway/section/hidden chunks at authored view; foreground outside remains hidden",
+    "At least three discernible cliff/ledge groups with descending authored top heights and different silhouettes",
+    "Cave rock spurs are side-supported and combined cavity closed/manifold; no floating slabs",
+    "Landmark route retained; actual PC/portrait images and independent visual review",
+    "Required builds/typechecks/tests and standalone no external requests"
+  ],
+  "repairLimit": "One finite shape/composition repair after first pixels, then review; camera bug fixes independent.",
+  "artifactRoot": ".local/artifacts/terrain-shape-target-12",
+  "target": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "baseline": "target-11",
+  "skillSha256": "b3a30d603990ba171b925cee601450a45cfd6b687bc9da4c6a505ce48a0f0b95",
+  "firstPixelFinding": "Two broad ledges read, but original near-room floor occludes lower intermediate ledges; far portal too tall.",
+  "compositionRepair": "Carve hall fromdepth6 rather10; retain right river divide as continuous anchored rock, preventing water-flood connection. Raise first shelf -2→-1, lower distant opening top2.5→-3. Five display shelves retain descending tops. Single finite repair."
+}

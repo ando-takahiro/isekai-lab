@@ -1,0 +1,21 @@
+{
+  "basis": {
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "baseline": ".local/artifacts/terrain-material-integration-14/final-captures/landscape-baseline.png",
+    "candidate": ".local/artifacts/terrain-material-integration-14/final-captures/{landscape-surface,landscape-crafted,portrait-crafted,altar-crafted,bridge-crafted}.png",
+    "comparisonCondition": "baseline と candidate は同一の固定光・カメラ。target-13 の旧無照明表示とは比較しない。"
+  },
+  "decision": "defer",
+  "evidence": [
+    "landscape-surface は baseline の高コントラストな反復ストライプを抑え、床・壁・天井を静かな土／岩の材質群として分ける。前景から祭壇・階段・橋への支持と囲いも読み取れる。",
+    "altar-crafted と bridge-crafted では、石段・石積みと灰褐色の板橋が大きさを保って着地し、橋の細かい橙色格子は落ち着いた板方向へ改善している。",
+    "しかし landscape-crafted は地形の大半が黒く消え、階段・橋などの人工物だけが残る。portrait-crafted と寄りでは材質が見えるが、全景 crafted の役割分担・囲い・支持をこの画像から確認できないため、全洞窟への材質統合の視覚的採用根拠にはならない。",
+    "surface が見える全景でも、広い後壁、板状の棚、直線的で狭い水路は形状由来の限界として残る。固定参照の多層で不規則な岩塊・深い遠景には未達。"
+  ],
+  "remainingPriority": "同じ固定カメラ／光で、地形・壁・天井・人工物がすべて可視な crafted 全景を再現可能にし、その後に自然地形の role 境界と物理スケールを比較する。形状側では平板棚と大きな後壁、水路の直線性を別の比較で扱う。",
+  "limits": [
+    "この判断は実画像の可視性についてであり、mesh SHA、資源安定性、walk/support の技術検証を再評価しない。",
+    "固定光での素材比較であり、最終照明、実機性能、衝突／ナビゲーション、美術完成を示さない。",
+    "portrait-crafted は祭壇と橋を同時に含まず、モバイル全経路の可読性を証明しない。"
+  ]
+}

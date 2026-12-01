@@ -1,0 +1,27 @@
+{
+  "basis": {
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "baseline": ".local/artifacts/terrain-material-integration-14/final-captures/landscape-baseline.png",
+    "candidate": ".local/artifacts/terrain-material-integration-14/final-captures/{landscape-surface,landscape-crafted,portrait-crafted,altar-crafted,bridge-crafted}.png",
+    "verifiedLandscapeCrafted": {
+      "path": ".local/artifacts/terrain-material-integration-14/verified-fb2412f89259.png",
+      "sha256": "fb2412f89259407fb2ed6925921eb81d3b5e39658d50cdc82d2acf0f915c8d79",
+      "dimensions": "1280x720"
+    },
+    "comparisonCondition": "baseline と candidate は同一の固定光・カメラ。target-13 の旧無照明表示とは比較しない。"
+  },
+  "decision": "defer",
+  "evidence": [
+    "landscape-surface は baseline の高コントラストな反復ストライプを抑え、床・壁・天井を静かな土／岩の材質群として分ける。前景から祭壇・階段・橋への支持と囲いも読み取れる。",
+    "altar-crafted と bridge-crafted では、石段・石積みと灰褐色の板橋が大きさを保って着地し、橋の細かい橙色格子は落ち着いた板方向へ改善している。",
+    "訂正: 上記SHA-256の検証コピーを再表示したところ、landscape-crafted では床・壁・天井、祭壇・階段・橋の全てが可視で、地形が黒く消えてはいない。囲い・水路・橋端の支持も全景で確認でき、材質統合の可視性は保たれている。先の『地形の大半が黒く消える』記述は表示対象の取り違えによる誤りとして撤回する。",
+    "surface が見える全景でも、広い後壁、板状の棚、直線的で狭い水路は形状由来の限界として残る。固定参照の多層で不規則な岩塊・深い遠景には未達。"
+  ],
+  "remainingPriority": "形状側で平板棚と大きな後壁、水路の直線性を別の比較で扱う。素材側は、自然地形の role 境界と物理スケールを同じ固定光で維持確認する。",
+  "limits": [
+    "この判断は実画像の可視性についてであり、mesh SHA、資源安定性、walk/support の技術検証を再評価しない。",
+    "固定光での素材比較であり、最終照明、実機性能、衝突／ナビゲーション、美術完成を示さない。",
+    "portrait-crafted は祭壇と橋を同時に含まず、モバイル全経路の可読性を証明しない。",
+    "この訂正は検証済みの1枚の表示事実に限定し、目標美術の完成判定を変更しない。"
+  ]
+}

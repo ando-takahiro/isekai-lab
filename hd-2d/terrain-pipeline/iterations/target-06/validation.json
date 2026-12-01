@@ -1,0 +1,30 @@
+{
+  "rootBuild": "passed",
+  "rootTypecheck": "passed",
+  "rootTests": {
+    "passed": 42,
+    "total": 42
+  },
+  "hd2dBuild": "initial existing build-lock contention; retry passed",
+  "hd2dTypecheck": "passed",
+  "hd2dTests": {
+    "passed": 65,
+    "total": 65
+  },
+  "kernelTypecheck": "passed dedicated terrain-pipeline tsconfig",
+  "kernelTests": {
+    "passed": 17,
+    "total": 17
+  },
+  "totalTests": 124,
+  "render": "8 selected views plus2 hole fixture views passed native Metal,DPR1; no page errors/external requests",
+  "offline": "passed file URL and input deep equality on native Metal, renderer recorded. Initial SwiftShader navigation timed out; retained in artifact offline-swiftshader.json.",
+  "exports": "10 input height PNG roundtrips, exact occupancy masks, valid OBJ vertices/UV/normals/faces",
+  "comparison": "6 embedded images loaded in landscape/portrait; normal/material mode toggle passed; both local HTTP URLs200",
+  "notMeasured": [
+    "real phone performance",
+    "internal coplanar material blend",
+    "full volumetric cave topology"
+  ],
+  "scope": "shape only; frozen texture source; other-session appearance unchanged"
+}

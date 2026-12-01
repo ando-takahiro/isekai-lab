@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29 JST",
+  "queries": [
+    "OCTOPATH TRAVELER 初代 洞窟 ダンジョン スクリーンショット 岩 天井 Nintendo Square Enix アクワイア マップ アート",
+    "OCTOPATH TRAVELER original 2018 cave dungeon screenshot underground cavern cliffs rock trestle lantern Square Enix ACQUIRE game",
+    "site:docswell.com EpicGamesJapan オクトパストラベラー アクワイア MAP 地形 ブロック的 モジュラー 2018",
+    "site:dinosaur.pref.fukui.jp 霧穴 斜洞 断層 洞壁 断面 cave 紀要"
+  ],
+  "references": [
+    {
+      "url": "https://blog.lhyeung.net/uploads/2018/06/octopath.traveler_07.jpg",
+      "observed": "A large unlit void divides the lit walking platforms. The ceiling, near ledges and opposite rock column overlap at different depths. A few short bright fracture edges describe scale.",
+      "adaptation": "Give the rear fault different silhouettes before detailing it, keep a dark gap between short rock lips, and keep the walk route legible through the foreground."
+    },
+    {
+      "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p61",
+      "observed": "ACQUIRE's slide identifies the blockiness of editor geometry and shows modular terrain around an authored route.",
+      "adaptation": "Treat the walk floor and the sculpted non-walking fault walls as separate design inputs."
+    },
+    {
+      "url": "https://www.dinosaur.pref.fukui.jp/archive/memoir/memoir006-035.pdf",
+      "observed": "The field study describes a sloping cave along a fault and a contact between different rock beds.",
+      "adaptation": "Use inclined overlapping cuts and offset elevations as a visual hypothesis, with no claim to geological simulation."
+    }
+  ],
+  "negativeFinding": "Nintendo's brochure overview identifies a cave panel, but the page could not be rendered through the research tool. The actual game screenshot and ACQUIRE's art slide were inspected instead.",
+  "characterSkillTransfer": "Keep structure and silhouette readable at gameplay scale before adding small accents. Character art and scores are read-only."
+}

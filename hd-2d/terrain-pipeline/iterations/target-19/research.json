@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29 JST",
+  "baseline": ".local/artifacts/terrain-shape-target-18/landscape-full.png",
+  "baselineSha256": "a65829f040eac06034ce4c34da601d5291b6024fa28bcadc30cd0f64553abe2d",
+  "benchmark": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "benchmarkSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "queries": [
+    "草 植物 背景 イラスト シルエット 塊 ハイライト 描き方 制作者 いちあっぷ 日本",
+    "蔦 葉 背景 イラスト シルエット 描き方 パルミー いちあっぷ 日本 メイキング",
+    "Guerrilla The Vegetation of Horizon Zero Dawn GDC foliage clumps silhouette art Gilbert Sanders"
+  ],
+  "sources": [
+    {
+      "url": "https://ichi-up.net/2016/114",
+      "observed": "有馬憲吾の実演では、草の面を濃淡のかたまりとして描き、地面を露出させ、注目箇所の細い草と明るい色を選ぶ。",
+      "adaptation": "岸の地色を静かに保ち、葉と穂が重なる箇所を橋と祭壇の脇に置く。"
+    },
+    {
+      "url": "https://oekaki-zukan.com/articles/13913",
+      "observed": "よー清水の解説は、視線を集める箇所の輪郭を選び、影とハイライトをシャープに描く。",
+      "adaptation": "岩棚の縁で垂れの輪郭を作り、明るい面と暗い面を各葉の材質色で分ける。"
+    }
+  ],
+  "negativeFinding": "Guerrillaの講演PDFは取得上限を超え、手法の根拠に使わなかった。",
+  "hypothesis": "照明とカメラを固定し、白粒と水際の反射を抑えた岩肌の上に、長短・葉形・彩度の異なる房を置けば、植物がゲーム画面の大きさで読める。",
+  "evaluation": "横長と縦長で洞窟18の全表示、洞窟19の岩肌、全表示を比較する。断層と歩行帯の読み、葉や草の輪郭、HTML容量を確認する。"
+}

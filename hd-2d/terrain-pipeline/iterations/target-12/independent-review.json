@@ -1,0 +1,16 @@
+{
+  "reviewer": "independent-shape-review",
+  "basis": {
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "baseline": "hd-2d/terrain-pipeline/iterations/target-11/landscape-material.png",
+    "candidate": ".local/artifacts/terrain-shape-target-12/final-captures/"
+  },
+  "decision": "defer",
+  "evidence": [
+    "landscape-material では11の一枚の後壁が中景の岩塊と左右の張り出しで分かれ、奥へ続く空隙を少し読める。前景下の舞台裏は露出せず、川、祭壇、階段、橋も保たれている。",
+    "ただし実景では遠景の棚群は明確な段階として分離せず、巨大な平坦な後壁に茶色い多角形の突起を貼ったように見える。参照のような不規則に後退する複数の岩棚には達していない。",
+    "normal で見える大きな遠方開口と鋭い岸縁は、material では自然な洞窟の負空間より人工的な大ポータル／切断面として強い。明白な浮遊破綻はないが、支持とシルエットの説得力は不足する。",
+    "portrait は祭壇と橋の全体を同時に示せず、主経路と遠景の関係を確認できない。"
+  ],
+  "remainingPriority": "奥壁をさらに突起で飾るのではなく、主経路から順に読める少数の大きな棚・開口・支持岩を深さ順に設計し、後壁の大面と反復する鋭い岸縁を解消する。"
+}

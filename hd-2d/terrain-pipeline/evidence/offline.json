@@ -1,0 +1,16 @@
+{
+  "mode": "file URL; no server",
+  "status": "passed",
+  "pageErrors": [],
+  "networkRequests": [],
+  "inputMatches": true,
+  "stats": {
+    "vertices": 2646,
+    "triangles": 2546,
+    "terrainCells": 779,
+    "exposedCliffs": 350,
+    "waterCells": 144,
+    "objects": 22
+  },
+  "renderedMeshes": 62
+}

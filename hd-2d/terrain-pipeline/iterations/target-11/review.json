@@ -1,0 +1,21 @@
+{
+  "viewerDecision": "内部カメラと拡大した前景空洞は採用",
+  "artDecision": "洞窟全体の造形は保留",
+  "summary": "手前川の下に見えていた模型の外側を、削除ではなく洞窟内部の地面で隠せた。低い視点と天井・側壁の囲まれ感は成立。奥には大きな壁面が残り、目標の遠景の段差と開口には未到達。",
+  "independentReview": "independent-review.json",
+  "scope": "形状とカメラのみ。質感・照明は固定。",
+  "camera": {
+    "eye": [
+      13.5094,
+      8,
+      0.6326
+    ],
+    "verticalFovRadians": 0.7,
+    "pitchDegrees": 17.60897,
+    "section": false,
+    "cutaway": false,
+    "locked": true
+  },
+  "portrait": "中央の切り取りで、祭壇と橋の両方は収まらない。横画面を主構図とする実験。",
+  "nextBoundedTask": "内部カメラを保ち、奥の大面壁を段階的な開口と岩棚に置き換える。遠方への投影上の隙間・重なりを先に設計する。"
+}

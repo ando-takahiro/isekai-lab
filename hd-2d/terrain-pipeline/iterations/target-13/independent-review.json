@@ -1,0 +1,16 @@
+{
+  "reviewer": "independent-shape-review",
+  "basis": {
+    "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+    "baseline": "hd-2d/terrain-pipeline/iterations/target-12/landscape-material.png",
+    "candidate": ".local/artifacts/terrain-shape-target-13/final-captures/"
+  },
+  "decision": "defer",
+  "evidence": [
+    "修復後の landscape-material では、低い前景土塊の奥に祭壇・階段・狭い川・橋が残り、川岸から床が欠ける視覚的な隙間は見えない。舞台裏や前景下の外部面も露出せず、前景は主舞台を覆わない。",
+    "左右の上部棚、中景の張り出し、前景の低い塊により複数層と一部の張り出しが実景で読める。normal では壁から天井へ回り込む丸い断面も確認でき、profile/cove の能力は有効。",
+    "しかし material では多くの棚が同じ厚さの平板に見え、後壁は依然として広く平坦である。左上の長い棚は支持が弱く見え、自然な岩塊より浮いた板に近い。",
+    "遠景の開口と深さは弱く、portrait は祭壇・橋の全体を同時に示さない。川岸の鋭い反復も残り、固定参照の不規則な包囲・後退層には未達。"
+  ],
+  "remainingPriority": "profile を増やす前に、主経路を囲む少数の大きな支持岩と遠景開口を明確に構図化する。平行な板状棚と後壁の大面、反復する鋭い川岸を減らし、棚ごとに支持・終端・奥行きの役割を分ける。"
+}

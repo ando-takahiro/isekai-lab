@@ -1,0 +1,71 @@
+{
+  "accessDate": "2026-11-29 JST",
+  "queries": [
+    "site:cgworld.jp 背景 岩 洞窟 Houdini ディテール 形状 ノイズ",
+    "site:area.autodesk.jp 岩 背景 大中小 メイキング",
+    "site:ichi-up.net 岩 シルエット 大小",
+    "site:blankcoin.com 岩 描き方 亀裂 面",
+    "オクトパストラベラー 公式 スクリーンショット 洞窟 ダンジョン スクウェア エニックス 岩 アクワイア 背景 CEDEC",
+    "OCTOPATH TRAVELER original Square Enix dungeon cave rocks screenshot Undertow Cavern official",
+    "アクワイア オクトパストラベラー 背景 洞窟 岩 パーツ CEDEC HD-2D 制作講演 UE4"
+  ],
+  "sources": [
+    {
+      "url": "https://area.autodesk.jp/column/tutorial/maya_atoz/kind_of_edge/",
+      "type": "Japanese Autodesk official creator tutorial",
+      "method": "Separate silhouette/volume-defining edges from smoothing/detail edges.",
+      "adaptation": "Small attached hangingmasses/ribs mustbreak roof/wall outline; refinement/noise only serves thosevolumes.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://ichi-up.net/2016/165",
+      "type": "Japanese original rockdrawing tutorial",
+      "method": "Build silhouette andbroadlight then progressively smaller convex/concave planechanges.",
+      "adaptation": "Use clusteredchips/lenses andquiet intervals plusbounded finegeometric relief, ratherthan uniform jitter.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://ichi-up.net/2018/049",
+      "type": "Japanese creator original rockmaking process",
+      "method": "Treat complex scenery as groupedmasses before smallcracks.",
+      "adaptation": "Preserve the3D viewcore; letrockgroupsrepeat in variedsmallsizes aroundit.",
+      "decision": "adopt"
+    },
+    {
+      "url": "https://blankcoin.com/?p=835",
+      "type": "Japanese backgroundartist own rocklesson",
+      "method": "Major silhouette andfacets carryform; smaller directional marks andshadow reinforce them.",
+      "adaptation": "Keepangular fractures androundededge transitions; avoidboiledsurface madeonlybysmoothnoise.",
+      "decision": "adopt"
+    }
+  ],
+  "negativeFindings": [
+    "FirstHoudini cave search mostlyreturned news/procedural toolsummaries, not usablecreator constraints. No unseenproduction recipes inferred."
+  ],
+  "referenceObservation": "Ourfrozenbenchmark has many small uneven rockribs/brokenledgeends/hangingpieces around a clear middle corridor. Currentlarge smoothceiling loops andhugeflatcaps underprovide thismedium/smallscale rhythm.",
+  "characterTransfer": "Read PIXELv4 read-only; transfer silhouette/large-to-small hierarchy andsmallview checks, notbitmapworkflow qualityclaims. No characterassets modified.",
+  "newTechniqueIsProjectInference": true,
+  "dungeonReferenceReview": {
+    "date": "2026-11-29 JST",
+    "references": [
+      {
+        "url": "https://blog.lhyeung.net/2018/07/25/octopath-traveler-review/",
+        "image": "https://blog.lhyeung.net/uploads/2018/06/octopath.traveler_07.jpg",
+        "role": "Actual game screenshot inspected for visual comparison",
+        "observation": "Short broken ledge lips and narrow stalactites form irregular groups at different elevations. Lanterns reveal individual edges while large shadowed gaps keep the open path legible."
+      },
+      {
+        "url": "https://www.docswell.com/s/EpicGamesJapan/KXPWY5-UE4_UFE2018_ACQUIRE_OCTOPATHTRAVELER#p61",
+        "role": "Primary production talk by ACQUIRE, hosted by Epic Games Japan; inspected slide 61",
+        "observation": "The slide identifies blocky terrain as a map-editor drawback and shows walkable ground dressed with modular terrain assets."
+      }
+    ],
+    "adaptation": "Use concave recesses to interrupt straight roof bands, attach several sizes of rock ribs and chips to the same solid boundary, stagger their heights and spacing, and retain a three-dimensional open corridor. Break the lips of the largest visible shelves before applying finer relief.",
+    "rejected": [
+      "Applying the same small relief everywhere without shaping the silhouette produced a repetitive faceted pattern in the checkpoint image.",
+      "Large root-middle-tip forms spaced evenly would recreate the plate-stack effect.",
+      "The press hub and developer interview are context; CDN image requests returned 403, so those images were not used as visual evidence."
+    ],
+    "copyrightAssetsInOutput": false
+  }
+}

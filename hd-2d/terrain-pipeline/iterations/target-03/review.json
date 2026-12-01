@@ -1,0 +1,19 @@
+{
+  "geometryCapabilityDecision": "adopt narrowly as working checkpoint",
+  "targetArtDecision": "defer",
+  "independentReviewer": "terra_worker, read-only actual-image review",
+  "observedGain": [
+    "Nonvertical tapered planes and locally recessed/overhung sections are visible in normals",
+    "Horizontal ledge transitions create geometric depth beyond perimeter smoothing",
+    "Fixture retains continuous opening and support mass"
+  ],
+  "remainingDefects": [
+    "Repeated collars, tapered pillars and horizontal bands reveal the rule",
+    "Broad flat slab-like masses remain",
+    "Connected cavern enclosure and depth hierarchy remain insufficient"
+  ],
+  "nextBoundedRule": "Partition exposed boundaries into semantic runs at major corners, concavities and height-region junctions. Apply one broad shelf or recessed buttress on qualifying runs and plain nonvertical descent elsewhere.",
+  "parentDecision": "Use section-capable geometry as the default working prototype; do not claim target art acceptance or generalized skill-quality gain.",
+  "materialScope": "No texture/light edits; fixed texture source hash matches target01 baseline.",
+  "comparisonLimit": "Previous rounds changed data resolution/backend. Same-height control prepared for section comparison; no ordinal score or same-pixel gain metric."
+}

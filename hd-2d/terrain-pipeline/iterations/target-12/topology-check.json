@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "scope": "Actual cavity meshes combined across role/material/chunk boundaries; architecture/water excluded.",
+  "triangles": 166304,
+  "roles": {
+    "floor": 37687,
+    "wall": 85443,
+    "ceiling": 43174
+  },
+  "uniqueGeometricVertices": 83152,
+  "openEdges": 0,
+  "nonmanifoldEdges": 0,
+  "degenerateTriangles": 0,
+  "connectedSurfaceComponents": 1
+}

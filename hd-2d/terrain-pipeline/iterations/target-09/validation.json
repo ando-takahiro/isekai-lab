@@ -1,0 +1,70 @@
+{
+  "rootBuild": "passed",
+  "rootTest": "42/42 passed",
+  "rootTypecheck": "passed",
+  "hd2dBuild": "passed",
+  "hd2dTest": "65/65 passed",
+  "hd2dTypecheck": "passed",
+  "pipelineTypecheck": "passed, dedicated terrain-pipeline tsconfig, worker evidence",
+  "pipelineTests": "30/30 passed, worker evidence (24 legacy +5volume +1columns)",
+  "legacyExactSha": "passed",
+  "finalGeometry": {
+    "status": "passed",
+    "scope": "Actual cavity meshes combined across role/material/chunk boundaries; architecture/water excluded.",
+    "triangles": 136696,
+    "roles": {
+      "floor": 34171,
+      "wall": 67689,
+      "ceiling": 34836
+    },
+    "uniqueGeometricVertices": 68332,
+    "openEdges": 0,
+    "nonmanifoldEdges": 0,
+    "degenerateTriangles": 0,
+    "connectedSurfaceComponents": 1
+  },
+  "artifactVerification": {
+    "heightPngRoundtripLayers": [
+      "03-supported-stone-landing"
+    ],
+    "obj": {
+      "v": 80812,
+      "vt": 80812,
+      "vn": 80812,
+      "f": 137648
+    },
+    "status": "passed"
+  },
+  "appearance": "Frozen texture/source hashes unchanged. New cave surfaces use geometry-specific two-sided clones; legacy material/light constants untouched.",
+  "projection": "3172 sampled columns,1696 contain air, max3 vertical intervals,3 Tiled objectgroups. Original source retained; spatial sampling loss; Tiled editor import not tested.",
+  "performance": "137648 total triangles; below approximately150k target. Native headless Metal screenshots only; no phone performance acceptance.",
+  "art": "deferred; manifold success is not visual adoption.",
+  "browser": {
+    "status": "passed",
+    "errors": [],
+    "network": [],
+    "checks": [
+      {
+        "standaloneInputExact": true
+      },
+      {
+        "cutawayOnOffRestore": true,
+        "fullPhysicalGeometryExported": true,
+        "hiddenMeshCount": 56,
+        "triangles": 137648
+      },
+      {
+        "rotationReevaluates": true,
+        "rotatedHiddenCount": 31
+      },
+      {
+        "manualHideAuthoritative": true
+      },
+      {
+        "underViewButton": true,
+        "portraitResize": true
+      }
+    ]
+  },
+  "skillValidation": "passed0.9"
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "sampler probe before first pixels",
+  "input": "cave-volume.agent.json, blend=.45",
+  "observed": "sampleCaveAir hero and outside returned NaN",
+  "cause": "smoothMin initialized from Infinity multiplied by zero",
+  "action": "Repair finite union initialization and test positive blend before first capture",
+  "artDecision": "Not rendered or scored."
+}

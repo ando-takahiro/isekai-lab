@@ -1,0 +1,15 @@
+{
+  "before": "skill-before.md",
+  "afterSha256": "b3a30d603990ba171b925cee601450a45cfd6b687bc9da4c6a505ce48a0f0b95",
+  "version": "0.11",
+  "evidence": [
+    "independent-review.json",
+    "interior-check.json",
+    "topology-check.json",
+    "landscape-material.png",
+    "landscape-normal.png"
+  ],
+  "lesson": "Author enclosed volume around actual eye before cutting. A valid inside camera fixes exterior exposure but does not prove receding composition; verify successive visible gaps.",
+  "generalization": "Not established; one cave/camera layout only.",
+  "packagingValidation": "quick_validate.py passed"
+}

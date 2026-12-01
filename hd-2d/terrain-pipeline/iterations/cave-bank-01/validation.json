@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "baselines": {
+    "landscape-clay.png": "6b67fcf3a7f37d0b77e1263a626489e89b3815bcf5ec494b90881e63621fad1f",
+    "landscape-finish.png": "294975345ef129bb2d877ba420358d92fa1e85238fefe7220bf68dca91264dd0",
+    "portrait-clay.png": "a361c8a1d2e47e7ef9a310345d5c4bab0b43bcc9099300402e82667f6ad21bc5",
+    "portrait-finish.png": "3fba5a331684c49c23485c9e7e481809293b5b37feff0b71213eeaf9aa1fd1c8"
+  },
+  "errors": [],
+  "blockedNetwork": [],
+  "shots": [
+    {
+      "name": "landscape-clay.png",
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sha256": "65765706bdb598667432bd659c2e73807cb2934dac1afac5640418bf7e7055cc",
+      "changed": true
+    },
+    {
+      "name": "portrait-clay.png",
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sha256": "916f3d7cad0307dae87234825393c26fca1b80e6f5ce5a377b7432d42f86e107",
+      "changed": true
+    },
+    {
+      "name": "landscape-finish.png",
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sha256": "371c328254d2207d359a5a832d0397bdeaacd959fcb0f4f9ac721772832695f0",
+      "changed": true
+    },
+    {
+      "name": "portrait-finish.png",
+      "camera": {
+        "alpha": -1.9999958755044673,
+        "beta": 1.2634618212886737,
+        "radius": 24.13070651472932,
+        "position": [
+          13.509400000000003,
+          8,
+          0.6326000000000036
+        ],
+        "target": [
+          23.0807,
+          0.7,
+          21.5465
+        ],
+        "projection": "perspective",
+        "mode": 0,
+        "fov": 0.7,
+        "near": 0.15,
+        "far": 200,
+        "ortho": {
+          "left": null,
+          "right": null,
+          "top": null,
+          "bottom": null
+        },
+        "inertia": {
+          "alpha": 0,
+          "beta": 0,
+          "radius": 0,
+          "panX": 0,
+          "panY": 0
+        }
+      },
+      "sha256": "89f6bd1b917da9c89af47ab788ba3d2afdbe083856f01eefb7e86c7bd7bf4747",
+      "changed": true
+    }
+  ],
+  "htmlSha256": "b01059fb0aaadc34e474ea05428813d955020f5ee57cd352e41428e31640e9d1",
+  "readySeconds": 117.04000091700001,
+  "scene": {
+    "compiledSha256": "ef71116411eabd6a6b972c7b1472ea150b3830028b69bd2277d9836c0cc92e2c",
+    "camera": {
+      "alpha": -1.9999958755044673,
+      "beta": 1.2634618212886737,
+      "radius": 24.13070651472932,
+      "position": [
+        13.509400000000003,
+        8,
+        0.6326000000000036
+      ],
+      "target": [
+        23.0807,
+        0.7,
+        21.5465
+      ],
+      "projection": "perspective",
+      "mode": 0,
+      "fov": 0.7,
+      "near": 0.15,
+      "far": 200,
+      "ortho": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      },
+      "inertia": {
+        "alpha": 0,
+        "beta": 0,
+        "radius": 0,
+        "panX": 0,
+        "panY": 0
+      }
+    },
+    "bank": {
+      "routeId": "walk-main-bank",
+      "waterLayerId": "river-water",
+      "candidateSites": 8,
+      "groundedSites": 8,
+      "skippedNoFloor": 0,
+      "skippedLane": 0,
+      "laneClearance": 0.66,
+      "minRockToLane": 1.0270560580711,
+      "shoreFaces": 8,
+      "shoulderSlabs": 4,
+      "deterministic": true,
+      "notes": [
+        "Derived from water-mask boundary and walk-main-bank; source MapSpec and compiled result are not modified.",
+        "8 anchored bank groups / 8 water-descending faces / 4 shallow shoulder slabs; roots penetrate sampled floor by 0.075–0.11 world units."
+      ]
+    }
+  },
+  "checks": {
+    "baseMeshUnchanged": true,
+    "bankAndShoulders": true,
+    "clearWalkLane": true,
+    "samePreviousCamera": true,
+    "changedImages": true,
+    "offline": true
+  }
+}

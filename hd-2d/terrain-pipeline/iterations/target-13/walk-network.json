@@ -1,0 +1,215 @@
+{
+  "kind": "authored-walk-network-v1",
+  "actorHeight": 1.8,
+  "sampledLaneWidth": 1,
+  "maximumStep": 0.3,
+  "paths": [
+    {
+      "id": "walk-left-approach",
+      "points": [
+        [
+          11,
+          0.65,
+          16.65
+        ],
+        [
+          16.5,
+          0.65,
+          16.65
+        ]
+      ],
+      "width": 4,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "terrain"
+    },
+    {
+      "id": "walk-main-bank",
+      "points": [
+        [
+          16.5,
+          0.65,
+          16.65
+        ],
+        [
+          18.3,
+          0.65,
+          16.65
+        ],
+        [
+          20.5,
+          0.65,
+          17.9
+        ],
+        [
+          26.3,
+          0.65,
+          18.15
+        ],
+        [
+          29.3,
+          0.65,
+          18.3
+        ]
+      ],
+      "width": 4,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "terrain"
+    },
+    {
+      "id": "walk-near-bank",
+      "points": [
+        [
+          26.3,
+          0.65,
+          11.6
+        ],
+        [
+          30.8,
+          0.65,
+          11.4
+        ]
+      ],
+      "width": 4,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "terrain"
+    },
+    {
+      "id": "walk-bridge",
+      "points": [
+        [
+          26.3,
+          0.76,
+          18.15
+        ],
+        [
+          26.3,
+          0.76,
+          11.6
+        ]
+      ],
+      "width": 1.4,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "clearance"
+    },
+    {
+      "id": "walk-stairs",
+      "points": [
+        [
+          16.5,
+          0.65,
+          16.65
+        ],
+        [
+          16.5,
+          0.865,
+          17.375
+        ],
+        [
+          16.5,
+          1.08,
+          17.625
+        ],
+        [
+          16.5,
+          1.295,
+          17.875
+        ],
+        [
+          16.5,
+          1.51,
+          18.125
+        ],
+        [
+          16.5,
+          1.725,
+          18.375
+        ],
+        [
+          16.5,
+          1.94,
+          18.625
+        ],
+        [
+          16.5,
+          2.155,
+          18.875
+        ],
+        [
+          16.5,
+          2.37,
+          19.125
+        ],
+        [
+          16.5,
+          2.585,
+          19.375
+        ],
+        [
+          16.5,
+          2.8,
+          19.625
+        ],
+        [
+          16.5,
+          2.84,
+          20.5
+        ]
+      ],
+      "width": 1.4,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "clearance"
+    },
+    {
+      "id": "walk-altar",
+      "points": [
+        [
+          16.5,
+          2.84,
+          20.5
+        ],
+        [
+          15.4,
+          2.84,
+          20.65
+        ]
+      ],
+      "width": 1.2,
+      "laneWidth": 1,
+      "headroom": 2.8,
+      "surface": "clearance"
+    }
+  ],
+  "connections": [
+    [
+      "walk-left-approach",
+      "walk-main-bank"
+    ],
+    [
+      "walk-main-bank",
+      "walk-bridge"
+    ],
+    [
+      "walk-bridge",
+      "walk-near-bank"
+    ],
+    [
+      "walk-main-bank",
+      "walk-stairs"
+    ],
+    [
+      "walk-stairs",
+      "walk-altar"
+    ]
+  ],
+  "support": {
+    "walk-bridge": "river-crossing",
+    "walk-stairs": "landing-stairs",
+    "walk-altar": "03-supported-stone-landing"
+  },
+  "note": "Design/support validation only; no new character controller or navigation gameplay is introduced."
+}

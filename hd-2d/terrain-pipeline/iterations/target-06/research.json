@@ -1,0 +1,8 @@
+{
+ "accessed":"2026-11-28",
+ "queries":["岩 モデリング ベベル 角 丸み 地形 CGWORLD","Houdini 地形 岩 土 境界 マスク 丸み 制作","岩 ベベル モデリング メイキング CGWORLD 角 丸み"],
+ "sources":[
+ {"url":"https://cgworld.jp/terms/%E3%83%99%E3%83%99%E3%83%AB.html","author":"CGWORLD / example credited to 林田宏之","technique":"Edge geometry may use straight or curved bevels to describe small edge radius and physical scale.","adaptation":"Round only an exposed physical rim band while retaining authored large planes and intentional masonry edges.","decision":"Adopt as local geometry hypothesis. This source primarily discusses hard surfaces; it does not establish natural-rock quality or our distance-field implementation."},
+ {"url":"https://www.sidefx.com/ja/docs/houdini/heightfields/masking.html","author":"SideFX official technical documentation; Japanese localization, not evidence of a Japanese creator identity","technique":"Masks bound where terrain effects act and allow smooth transitions in effect strength.","adaptation":"Bound displacement to an inward rim-distance band. Keep the interior and shared boundary positions invariant.","decision":"Adopt locality/control principle, not Houdini/VDB functionality. No texture or material shader edits."}],
+ "negative":"Search also returned paid tutorial descriptions and general bevel explainers. They were not used as evidence of unviewed rock-production methods. No bitmap source art imported."
+}

@@ -1,0 +1,15 @@
+{
+ "selectedInput":"hd-2d/terrain-pipeline/iterations/target-05/cave-masses.agent.json",
+ "defaultExample":"hd-2d/terrain-pipeline/examples/cave.agent.json",
+ "viewer":"hd-2d/dist/terrain-pipeline.html",
+ "mesh":".local/artifacts/terrain-shape-target-05/generated/scene.meshes.json",
+ "heightAndOccupancyManifest":".local/artifacts/terrain-shape-target-05/generated/manifest.json",
+ "coordinates":"Babylon left-handed, Y up, X/Z world units; height JSON is exact input, 16-bit PNG uses manifest min/range",
+ "geometry":"Connected top surfaces and cliff sections, per-material meshes; positions/normals/UVs/indices and layer IDs. Object descriptors remain procedural, expanded bridge/stair geometry is viewer-only.",
+ "materials":"0 empty,1 rock,2 stone,3 dirt,4 moss,5 wood; separate water material. Frozen texture source unchanged in this geometry study.",
+ "ownership":"This session owns shape/topology. Other session owns textures/materials/lighting. Use supported connected regions and shared boundaries for geometry changes; do not hide shape defects with arbitrary geology object scatter.",
+ "decision":"adopt shape direction narrowly; target art incomplete",
+ "remaining":"Long extruded walls and periodic vertical scallops. Missing connected ceiling and deeper interrupted overhang/recess language.",
+ "futureUserIdeas":"Sub-cell continuous noise with rock/soil softness; material boundary integration. Not implemented. Shared positions/support and material appearance must be coordinated.",
+ "pathBasis":"repository root"
+}

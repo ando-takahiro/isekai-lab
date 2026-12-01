@@ -1,0 +1,14 @@
+{
+  "before": "skill-before.md",
+  "afterVersion": "0.12",
+  "afterSha256": "a67cc0cc597c601c936dc509c8bd08392d13507fa4b0ab5195e783ada1aa5976",
+  "lesson": "Numeric decreasing heights and visible cap samples are insufficient; require projected silhouettes and gaps to separate in actual native images.",
+  "evidence": [
+    "independent-review.json",
+    "ledge-check.json",
+    "landscape-material.png",
+    "landscape-normal.png"
+  ],
+  "generalization": "Not established; same cave/layout family only.",
+  "packagingValidation": "passed"
+}

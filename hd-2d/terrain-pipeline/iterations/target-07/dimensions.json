@@ -1,0 +1,25 @@
+{
+  "checkpoint": "de0e2f4",
+  "lowerFloor": "matches altar corner heightfield (~2.8)",
+  "upperTop": 5.3,
+  "upperBottom": 5.05,
+  "slabThickness": 0.25,
+  "clearHeightAtConstantDatum": 2.25,
+  "postBase": 2.7,
+  "postTop": 5.1,
+  "stairs": {
+    "base": [
+      6.5,
+      2.7623,
+      10.5
+    ],
+    "top": [
+      9.5,
+      5.3,
+      10.5
+    ],
+    "run": 3,
+    "rise": 2.5377
+  },
+  "scope": "geometry test; no navigation/collision claim; original cave/layers/11 structures unchanged"
+}

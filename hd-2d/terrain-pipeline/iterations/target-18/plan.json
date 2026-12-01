@@ -1,0 +1,18 @@
+{
+  "baseline": "../target-17/cave-fault.agent.json",
+  "baselineMapSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "baselineHtmlSha256": "a8d1f0a1c95362ab24f58130c8594c102f3e8afb189392240d7cc88b59b98e40",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "reference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "research": "hd-2d/terrain-pipeline/iterations/target-18/research.json",
+  "question": "Can scattered flecks in a shared rock material carry the fine visual detail, with sparse plant silhouettes supplying depth locally?",
+  "views": [[1280, 720], [393, 852]],
+  "modes": ["off", "surface", "full"],
+  "acceptance": [
+    "Broken accents appear at the shore and at different rock shelf elevations without competing with the fault or the path.",
+    "Only near silhouettes and focal props add mesh geometry. Geometry contacts match the rock or altar.",
+    "All modes share the same compiled cave and camera. Check HTML byte delta and actual vegetation geometry counts locally."
+  ],
+  "artifactRoot": ".local/artifacts/terrain-shape-target-18"
+}

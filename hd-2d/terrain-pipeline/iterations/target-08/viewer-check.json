@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "errors": [],
+  "network": [],
+  "checks": [
+    {
+      "cutawayOnOffRestore": true,
+      "automaticHideRetainsPhysicalExport": true,
+      "before": {
+        "hidden": [
+          "30-roof-left",
+          "31-roof-near-centre",
+          "32-roof-right"
+        ],
+        "active": true,
+        "triangles": 759316,
+        "roofInExport": true
+      },
+      "off": {
+        "hidden": [],
+        "active": false,
+        "triangles": 759316,
+        "roofInExport": true
+      }
+    },
+    {
+      "rotationReevaluates": true,
+      "rotated": {
+        "hidden": [
+          "33-roof-left-back",
+          "35-far-arch"
+        ],
+        "active": true,
+        "triangles": 759316,
+        "roofInExport": true
+      }
+    },
+    {
+      "manualHideSurvivesAutomaticRestore": true,
+      "manual": {
+        "hidden": [],
+        "active": false,
+        "triangles": 712704,
+        "roofInExport": false
+      }
+    },
+    {
+      "underViewButton": true,
+      "portraitResize": true
+    }
+  ]
+}

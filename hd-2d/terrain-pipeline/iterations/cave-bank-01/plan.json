@@ -1,0 +1,14 @@
+{
+  "question": "Can the water-tile boundary, floor heights and protected route generate a faceted riverbank and legible shoulders in the current cave?",
+  "reference": "../cave-lighting-02/validation.json",
+  "skillSha256": "15dcbc036af0a09cc6ecdaa2d154bf83b719d0b0edccf3084ca65f50e15a26d1",
+  "shapeSourceSha256": "f6148fa9a13df373333ae301684fcb647cf1c82db7cd14bcebfa8240e24e83ef",
+  "baseCompiledSha256": "ef71116411eabd6a6b972c7b1472ea150b3830028b69bd2277d9836c0cc92e2c",
+  "conditions": "Target-17 cave volume and target-21 vegetation, same camera and water level, contrast lighting-02, fixed DPR 1, Chrome Metal. Opt-in riverbank geometry uses the established MapSpec water mask and sampled floor, with texture and fill adjustments enabled only in that trial.",
+  "acceptance": [
+    "In clay mode, the existing bank silhouette gains angular, grounded rock masses and the shoulders show shallow variation.",
+    "The base compiled cave, headings of the walkways, water level and bridge placement stay fixed. Added geometry stays off the protected walk lane and bridge entry.",
+    "In finish mode, the previous round pebble repetition recedes and near/far rock forms become readable with the warm lamp pool retained.",
+    "Capture both fixed viewports and retain existing outputs. This experiment is scoped to the local bank and is based on the established tile-like MapSpec."
+  ]
+}

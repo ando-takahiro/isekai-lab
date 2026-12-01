@@ -1,0 +1,8 @@
+{
+  "decision": "accept local topology repair as checkpoint; art target deferred",
+  "evidence": ["capture-02/landscape-height.png", "capture-02/landscape-normal.png", "fixture-repair-capture/landscape-normal.png"],
+  "finding": "Observed vertical missing-face slots are gone in the target map and a different concave/hole fixture. Normals reveal remaining cell-column rhythm and stepped silhouette.",
+  "verifiedRule": "Use locally oriented contour exterior normals for wall winding and displacement. Region centroids do not define outside for concave regions or holes.",
+  "scope": "Geometry only, original texture source retained exactly; no material or lighting gain claimed.",
+  "next": "Connected-region smoothing beyond cell corners and local-normal averaging over a useful physical length; preserve holes and supports."
+}

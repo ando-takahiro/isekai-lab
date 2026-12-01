@@ -1,0 +1,6 @@
+{
+  "observed": "Initial canvas PNG bytes changed after pointer input; camera pose was not exposed, so the cause was not established.",
+  "repair": "Live cameraPose getter; clear all ArcRotate inertia before locking; avoid duplicate control attachment.",
+  "evidence": "Code inspection found inertia can carry over from a prior free view, but did not prove it caused initial PNG difference.",
+  "validation": "Use exact live pose invariance under drag/wheel, not binary PNG equality; actual final browser result recorded separately."
+}

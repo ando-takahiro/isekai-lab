@@ -1,0 +1,30 @@
+{
+  "geometrySha256": "1e05b5beb14c0d0b966797a120199914889abae543b804fd00c7d41d9640bb00",
+  "geometryCanonicalSha256": "a458a6f50b2952f849c75b573069da8578a994112bdea2cdf359b5c77fe2af56",
+  "geometryIdentity": {
+    "method": "decimal-fixed",
+    "decimalPlaces": 10,
+    "quantizationStep": 1e-10,
+    "includes": [
+      "id",
+      "positions",
+      "normals",
+      "uvs",
+      "colors",
+      "indices"
+    ]
+  },
+  "objectsSha256": "502980c1c3c2ebf595f9803cb7123c22fc7924317b8de84f70f85d67691663d2",
+  "stats": {
+    "vertices": 510965,
+    "triangles": 831574,
+    "terrainCells": 72,
+    "exposedCliffs": 36,
+    "waterCells": 295,
+    "objects": 11
+  },
+  "compileSeconds": 51.41063125,
+  "peakProcessRssBytes": 1273348096,
+  "inputSha256": "f33d1047d3f4622d614f3bf156d077e9efdfcbaa18779f8ba640158ae07dc995",
+  "note": "Node CLI timing and memory reflect this local run. Canonical identity rounds positions, normals and UVs to ten decimal places. Topology, IDs, colors and indices are also covered by the digest."
+}

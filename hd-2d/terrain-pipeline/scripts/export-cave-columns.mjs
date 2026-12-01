@@ -1,0 +1,14 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {resolve,basename} from 'node:path';
+import {createHash} from 'node:crypto';
+import {projectCaveColumns,caveColumnsToTiled} from '../src/cave-columns.ts';
+const [inputArg,outputArg,cellArg]=process.argv.slice(2);if(!inputArg||!outputArg)throw Error('usage: export-cave-columns.mjs map.json output-directory [cell-size]');
+const input=resolve(inputArg),output=resolve(outputArg),raw=await readFile(input,'utf8'),spec=JSON.parse(raw),layers=spec.layers.filter(l=>l.type==='cave-volume');
+if(layers.length!==1)throw Error('Column export currently requires exactly one cave-volume layer');
+const field=projectCaveColumns(layers[0],spec.seed,cellArg===undefined?1:Number(cellArg)),tiled=caveColumnsToTiled(field,basename(input));
+await mkdir(output,{recursive:true});
+await writeFile(resolve(output,'cave.columns.json'),JSON.stringify(field));
+await writeFile(resolve(output,'cave.tmj'),JSON.stringify(tiled));
+await writeFile(resolve(output,basename(input)),raw);
+const report={inputSha256:createHash('sha256').update(raw).digest('hex'),cellSize:field.cellSize,columns:field.columns.length,nonempty:field.columns.filter(c=>c.air.length).length,maxIntervals:Math.max(...field.columns.map(c=>c.air.length)),tiledLayers:tiled.layers.length,sourcePreserved:basename(input),loss:'Column-centre projection has spatial sampling loss; original cave source remains authoritative.'};
+await writeFile(resolve(output,'columns-manifest.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

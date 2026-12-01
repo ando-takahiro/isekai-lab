@@ -1,0 +1,12 @@
+{
+  "baselineCommit": "cbbd373",
+  "baseline": "target-15",
+  "fixedReference": "hd-2d/results/2026-11-28/cave-octopath-study/paintover-v1.png",
+  "referenceSha256": "667d43db6fa5c00897d215d742074c66e32cb56842098f34af015c26669a3720",
+  "question": "Does a tilted cavity above and behind the walking route replace the rectangular rear opening with a readable ravine?",
+  "fixed": ["Authored target-15 perspective, 1280 × 720 and 393 × 852 at DPR 1", "Materials, lighting, water, props, and walking constraints"],
+  "firstCandidate": "A sheared trapezoidal wedge opens upward and to one side. An offset rear ellipsoid produces a second visible cavity. Two attached rock shelves have staggered depths and heights.",
+  "alternatives": "If the wedge reads as a constructed shaft, compare two overlapping, offset elongated ellipsoids. Judge both in material and untextured shape views.",
+  "adoption": ["Foreground walking strip and bridge still read clearly", "Rear gap breaks the rectangular rim", "Two separated visible shelf edges and a rising opening", "Rock remains between the carved cavity and exterior, and the cave has one closed manifold boundary"],
+  "artifactRoot": ".local/artifacts/terrain-shape-target-16"
+}

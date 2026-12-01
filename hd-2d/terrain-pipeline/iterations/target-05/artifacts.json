@@ -1,0 +1,21 @@
+{
+  "heightPngRoundtripLayers": [
+    "01-near-connected-ridge",
+    "02-continuous-walking-shelf",
+    "03-supported-stone-landing",
+    "04-left-connected-face",
+    "04b-left-rising-spine",
+    "05-left-receding-shelf",
+    "06-right-recessed-wall",
+    "06b-right-upper-spine",
+    "07-right-reaching-shelf",
+    "08-distant-neck"
+  ],
+  "obj": {
+    "v": 67706,
+    "vt": 67706,
+    "vn": 67706,
+    "f": 99656
+  },
+  "status": "passed"
+}

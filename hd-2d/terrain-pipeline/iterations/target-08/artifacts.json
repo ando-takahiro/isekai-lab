@@ -1,0 +1,30 @@
+{
+  "heightPngRoundtripLayers": [
+    "01-near-connected-ridge",
+    "02-continuous-walking-shelf",
+    "03-supported-stone-landing",
+    "04-left-connected-face",
+    "07-right-reaching-shelf",
+    "11-far-left-shoulder",
+    "12-far-right-shoulder",
+    "13-far-left-step",
+    "14-far-right-step",
+    "15-distant-turn",
+    "16-farthest-turn",
+    "20-left-enclosing-wall",
+    "21-right-enclosing-wall",
+    "30-roof-left",
+    "31-roof-near-centre",
+    "32-roof-right",
+    "33-roof-left-back",
+    "34-roof-right-back",
+    "35-far-arch"
+  ],
+  "obj": {
+    "v": 455034,
+    "vt": 455034,
+    "vn": 455034,
+    "f": 759316
+  },
+  "status": "passed"
+}
