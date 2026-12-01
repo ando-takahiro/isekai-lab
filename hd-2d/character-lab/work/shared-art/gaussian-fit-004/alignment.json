@@ -1,0 +1,68 @@
+{
+  "front-right": {
+    "scale": 0.5514701333274574,
+    "offset_xy": [
+      -19.929898487779326,
+      7.016732966601637
+    ],
+    "iou": 0.9330795865369927,
+    "contour_p90_px": 5.830951894845301,
+    "contour_mean_px": 2.517571347710706,
+    "generation_sha256": "2f5d5fd5e50859167592d68342fa8aeb242dbd6c808e40fa8c76ef5c5b4a0975"
+  },
+  "back-right": {
+    "scale": 0.5321693664349626,
+    "offset_xy": [
+      -12.14586217960698,
+      10.26973928270138
+    ],
+    "iou": 0.9074066951292998,
+    "contour_p90_px": 7.0710678118654755,
+    "contour_mean_px": 3.407477148793297,
+    "generation_sha256": "9bbc9181d291976b4fee79e908f4f1e00f337a31707eb4ed442a9c0b43a3bcdf"
+  },
+  "back-left": {
+    "scale": 0.530652897843612,
+    "offset_xy": [
+      -9.562641329810049,
+      4.656791680240758
+    ],
+    "iou": 0.9317076268495587,
+    "contour_p90_px": 5.0,
+    "contour_mean_px": 2.531710658997595,
+    "generation_sha256": "bdb9b346fdc77661655ccaaac65cd21e4fa33ba0b479af6e34cafcb6e10bc6ad"
+  },
+  "front-left": {
+    "scale": 0.5580626980745309,
+    "offset_xy": [
+      -25.061223801820233,
+      1.36016166124233
+    ],
+    "iou": 0.9263262783481748,
+    "contour_p90_px": 5.830951894845301,
+    "contour_mean_px": 2.7088238654945442,
+    "generation_sha256": "4dfc16508aaf5475344bdb31faddfd6cf697b54f06f71679f39d69d4d63f8660"
+  },
+  "above": {
+    "scale": 0.5007071327462312,
+    "offset_xy": [
+      1.6474694309954998,
+      36.55435849142384
+    ],
+    "iou": 0.9061936259771497,
+    "contour_p90_px": 6.708203932499369,
+    "contour_mean_px": 3.109648957136908,
+    "generation_sha256": "c2e4ec822f67e32ad94d54d42f1fb9e1f47cbe63305a7eaadf25a0b78be78c00"
+  },
+  "below": {
+    "scale": 0.4946104473913645,
+    "offset_xy": [
+      3.3379274788249518,
+      17.302715304974697
+    ],
+    "iou": 0.882662300612736,
+    "contour_p90_px": 9.0,
+    "contour_mean_px": 3.920078889862921,
+    "generation_sha256": "8f2e97dd940b3412d8e7cfb4a35d31d29b98de5dbe5862dc74764519e4e8dfdd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "right_pixel_scale": 546.9219970703125,
+  "right_pixel_origin": 354.5606570682012,
+  "sections": [
+    {"part":"ground",   "z":-0.55,  "rest_u_px":269,"target_u_px":280,"depth_factor":0.98,"pitch_deg":0},
+    {"part":"sole",     "z":-0.493, "rest_u_px":269,"target_u_px":280,"depth_factor":0.98,"pitch_deg":0},
+    {"part":"boot",     "z":-0.456, "rest_u_px":270,"target_u_px":279,"depth_factor":0.97,"pitch_deg":0},
+    {"part":"ankle",    "z":-0.397, "rest_u_px":284,"target_u_px":286,"depth_factor":0.99,"pitch_deg":0},
+    {"part":"shin",     "z":-0.343, "rest_u_px":289,"target_u_px":287,"depth_factor":0.98,"pitch_deg":0},
+    {"part":"knee",     "z":-0.238, "rest_u_px":284,"target_u_px":286,"depth_factor":0.97,"pitch_deg":0},
+    {"part":"thigh",    "z":-0.155, "rest_u_px":285,"target_u_px":284,"depth_factor":0.97,"pitch_deg":0},
+    {"part":"pelvis",   "z":-0.066, "rest_u_px":287,"target_u_px":281,"depth_factor":0.95,"pitch_deg":2},
+    {"part":"waist",    "z":-0.016, "rest_u_px":286,"target_u_px":278,"depth_factor":0.95,"pitch_deg":3},
+    {"part":"chest",    "z": 0.065, "rest_u_px":292,"target_u_px":280,"depth_factor":0.97,"pitch_deg":5},
+    {"part":"shoulder", "z": 0.117, "rest_u_px":297,"target_u_px":286,"depth_factor":0.98,"pitch_deg":4},
+    {"part":"neck",     "z": 0.171, "rest_u_px":302,"target_u_px":288,"depth_factor":1.00,"pitch_deg":1.5},
+    {"part":"jaw",      "z": 0.207, "rest_u_px":296,"target_u_px":280,"depth_factor":1.00,"pitch_deg":0},
+    {"part":"head",     "z": 0.245, "rest_u_px":313,"target_u_px":295,"depth_factor":1.00,"pitch_deg":0},
+    {"part":"crown",    "z": 0.55,  "rest_u_px":313,"target_u_px":295,"depth_factor":1.00,"pitch_deg":0}
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "source_camera_sha256": "e118a35a74bc971fb64d784d4fe4ac17f7dd1749408b5d5f1e1986783f16faee",
+  "original_model_sha256": "2c33a93dd7168458bc051536a003837bf84a9ff1ec5882128ed293f6f2f4415c",
+  "previous_model_sha256": "da5aaa24a1c149bd70ffbdab5a5d49bd1b6b21cea8902c27486d2b15b20f4bc7",
+  "disks": 256194,
+  "geometry": {
+    "moved_disks": 241313,
+    "min_tangent_area_ratio": 0.37274980068053787,
+    "regularized_normal_count": 0,
+    "view_contours": {
+      "front": {
+        "matched_contour_pixels": 4700,
+        "before": {
+          "iou": 0.887299035369775,
+          "contour_mean_px": 3.71309206790403,
+          "contour_p95_px": 7.615773105863909
+        },
+        "after": {
+          "iou": 0.9105871200900527,
+          "contour_mean_px": 2.800033170610012,
+          "contour_p95_px": 6.708203932499369
+        }
+      },
+      "right": {
+        "matched_contour_pixels": 2794,
+        "before": {
+          "iou": 0.785491798851299,
+          "contour_mean_px": 7.7147313463794704,
+          "contour_p95_px": 17.313069675367295
+        },
+        "after": {
+          "iou": 0.834682400663778,
+          "contour_mean_px": 5.680283792947341,
+          "contour_p95_px": 13.892443989449804
+        }
+      },
+      "back": {
+        "matched_contour_pixels": 4940,
+        "before": {
+          "iou": 0.8163408131526327,
+          "contour_mean_px": 6.2317361678193235,
+          "contour_p95_px": 12.206555615733702
+        },
+        "after": {
+          "iou": 0.8482328721434405,
+          "contour_mean_px": 4.891821713394167,
+          "contour_p95_px": 11.045361017187261
+        }
+      },
+      "left": {
+        "matched_contour_pixels": 2770,
+        "before": {
+          "iou": 0.8124124727446774,
+          "contour_mean_px": 6.852060409561447,
+          "contour_p95_px": 16.492422502470642
+        },
+        "after": {
+          "iou": 0.867035157665821,
+          "contour_mean_px": 4.63891503897545,
+          "contour_p95_px": 11.661903789690601
+        }
+      }
+    },
+    "max_displacement_px": 17.714209811080057
+  },
+  "eye_depth": {
+    "moved_eye_disks": 4435,
+    "max_eye_lift_px": 16.306097694073316,
+    "median_moved_eye_lift_px": 4.458056644624524
+  },
+  "shape_strength": 1.0,
+  "eye_strength": 1.12,
+  "refined_model_sha256": "ec97f4065d88387857e9b7cff4d81b2bbfd4fa9050eaf432c849beb0eebd554b",
+  "side_eye_paint_shift_px": {
+    "front": [
+      0.0,
+      0.0
+    ],
+    "right": [
+      4.300000000000011,
+      0.0
+    ],
+    "back": [
+      0.0,
+      0.0
+    ],
+    "left": [
+      -3.0299999999999727,
+      0.0
+    ]
+  },
+  "eye_centers_shared": false,
+  "clean_oblique_cheek": true,
+  "eye_decals": true,
+  "clean_eye_fringe": true,
+  "fringe_strength": 1.0,
+  "hair_geometry": {
+    "moved_disks": 53576,
+    "min_tangent_area_ratio": 0.5389069409303122,
+    "regularized_normal_count": 0,
+    "view_contours": {
+      "front": {
+        "matched_contour_pixels": 861,
+        "before": {
+          "iou": 0.9100452196382429,
+          "contour_mean_px": 3.402666103035417,
+          "contour_p95_px": 8.602325267042627
+        },
+        "after": {
+          "iou": 0.9074344417410111,
+          "contour_mean_px": 3.3749665112834073,
+          "contour_p95_px": 8.0
+        }
+      },
+      "right": {
+        "matched_contour_pixels": 750,
+        "before": {
+          "iou": 0.818968761761385,
+          "contour_mean_px": 6.915985164569985,
+          "contour_p95_px": 16.278820596099706
+        },
+        "after": {
+          "iou": 0.8293700986592462,
+          "contour_mean_px": 6.233595044616102,
+          "contour_p95_px": 15.652475842498529
+        }
+      },
+      "back": {
+        "matched_contour_pixels": 874,
+        "before": {
+          "iou": 0.8505035669324381,
+          "contour_mean_px": 5.787611638453516,
+          "contour_p95_px": 13.0
+        },
+        "after": {
+          "iou": 0.8568932655654383,
+          "contour_mean_px": 5.427104388307066,
+          "contour_p95_px": 12.806248474865697
+        }
+      },
+      "left": {
+        "matched_contour_pixels": 765,
+        "before": {
+          "iou": 0.8554451933309685,
+          "contour_mean_px": 5.964269457854571,
+          "contour_p95_px": 12.577622707954404
+        },
+        "after": {
+          "iou": 0.8755231376300371,
+          "contour_mean_px": 4.959904050013696,
+          "contour_p95_px": 11.040824915468534
+        }
+      }
+    },
+    "max_displacement_px": 10.120935799507999
+  },
+  "chart_provenance": {
+    "front": {
+      "alignment_scale": 1.0082873975177016,
+      "alignment_offset": [
+        0.502174799990371,
+        -19.131053414525866
+      ],
+      "preserved_raw_pixels": 45281,
+      "fallback_pixels": 40953,
+      "eye_landmarks": {
+        "camera_left": {
+          "box": [
+            273,
+            143,
+            308,
+            185
+          ],
+          "center": [
+            290,
+            165
+          ]
+        },
+        "camera_right": {
+          "box": [
+            339,
+            144,
+            371,
+            185
+          ],
+          "center": [
+            355,
+            165
+          ]
+        }
+      }
+    },
+    "right": {
+      "alignment_scale": 1.0464781218810986,
+      "alignment_offset": [
+        -4.508105616053001,
+        -34.36691645628622
+      ],
+      "preserved_raw_pixels": 22414,
+      "fallback_pixels": 30131,
+      "eye_landmarks": {
+        "visible_eye": {
+          "box": [
+            248,
+            146,
+            309,
+            194
+          ],
+          "center": [
+            278,
+            170
+          ]
+        }
+      }
+    },
+    "back": {
+      "alignment_scale": 1.0210808591389464,
+      "alignment_offset": [
+        -5.692198063186481,
+        -22.31362233651072
+      ],
+      "preserved_raw_pixels": 26718,
+      "fallback_pixels": 59713,
+      "eye_landmarks": {}
+    },
+    "left": {
+      "alignment_scale": 1.036425651276511,
+      "alignment_offset": [
+        -24.21307920264843,
+        -27.82074488709486
+      ],
+      "preserved_raw_pixels": 24998,
+      "fallback_pixels": 27345,
+      "eye_landmarks": {
+        "visible_eye": {
+          "box": [
+            316,
+            146,
+            378,
+            194
+          ],
+          "center": [
+            347,
+            170
+          ]
+        }
+      }
+    }
+  },
+  "views": [
+    "front",
+    "front-right-40",
+    "right",
+    "back",
+    "left",
+    "azimuth--75",
+    "azimuth--60",
+    "azimuth--40",
+    "azimuth--20",
+    "azimuth-+20",
+    "azimuth-+60",
+    "azimuth-+75"
+  ],
+  "elapsed_s": 53.86
+}
